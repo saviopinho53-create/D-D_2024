@@ -1,0 +1,1020 @@
+{
+  "fonte": "xanathar",
+  "magias": [
+    {
+      "nome": "Controlar Chamas",
+      "circulo": 0,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "S",
+      "duracao": "Instantânea ou 1 hora",
+      "descricao": "Você escolhe uma chama não mágica visível no alcance que caiba em um cubo de 1,5 metro. Você pode expandi-la em 1,5 metro, apagá-la instantaneamente, dobrar ou reduzir pela metade sua luz, mudar sua cor ou criar formas simples na chama por até 1 hora (até três efeitos não instantâneos simultâneos).",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Criar Fogueira",
+      "circulo": 0,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você cria uma fogueira mágica no solo em um espaço de 1,5 metro no alcance. Qualquer criatura no espaço ao conjurar, ou que entre ou termine o turno lá, faz uma salvaguarda de Destreza, sofrendo 1d8 de dano de Fogo em uma falha. O dano aumenta em 1d8 nos níveis 5 (2d8), 11 (3d8) e 17 (4d8).",
+      "classes": [
+        "Artífice",
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Infestação",
+      "circulo": 0,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "V, S, M (uma pulga viva)",
+      "duracao": "Instantânea",
+      "descricao": "Uma nuvem de ácaros e parasitas envolve uma criatura visível no alcance. O alvo faz uma salvaguarda de Constituição; em uma falha, sofre 1d6 de dano Venenoso e se move 1,5 metro em uma direção aleatória (1d4) sem provocar Ataques de Oportunidade. O dano aumenta em 1d6 nos níveis 5, 11 e 17.",
+      "classes": [
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Lufada",
+      "circulo": 0,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você manipula o ar no alcance para produzir um efeito: empurrar uma criatura Média ou menor em até 1,5 metro (salvaguarda de Força anula); mover um objeto solto de até 2,5 kg por 3 metros; ou criar uma brisa sensorial inofensiva.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Moldar Água",
+      "circulo": 0,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "S",
+      "duracao": "Instantânea ou 1 hora",
+      "descricao": "Você manipula água visível que caiba em um cubo de 1,5 metro: movê-la até 1,5 metro, moldá-la em formas animadas por 1 hora, alterar sua cor ou opacidade por 1 hora, ou congelá-la por 1 hora (se não houver criaturas dentro). Até dois efeitos não instantâneos simultâneos.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Moldar Terra",
+      "circulo": 0,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "S",
+      "duracao": "Instantânea ou 1 hora",
+      "descricao": "Você manipula terra solta ou pedra que caiba em um cubo de 1,5 metro: escavar e depositar terra solta a até 1,5 metro; criar formas, cores ou marcas na pedra/terra por 1 hora; ou tornar o terreno Difícil (ou normal) por 1 hora. Até dois efeitos não instantâneos simultâneos.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Mordida Gélida",
+      "circulo": 0,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você provoca um frio congelante em uma criatura visível no alcance. O alvo faz uma salvaguarda de Constituição; em uma falha, sofre 1d6 de dano de Frio e tem Desvantagem na próxima jogada de ataque com arma que fizer antes do fim do próximo turno dele. O dano aumenta em 1d6 nos níveis 5, 11 e 17.",
+      "classes": [
+        "Artífice",
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Pedra Mágica",
+      "circulo": 0,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Toque",
+      "componentes": "V, S",
+      "duracao": "1 minuto",
+      "descricao": "Você toca de um a três seixos e os imbuí com magia. Você ou outra criatura pode arremessá-los (18 m) ou dispará-los com funda usando um ataque mágico à distância com seu modificador de conjuração. Em um acerto, o alvo sofre 1d6 + seu modificador de atributo de conjuração de dano Contundente.",
+      "classes": [
+        "Artífice",
+        "Bruxo",
+        "Druida"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Selvageria Primal",
+      "circulo": 0,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "S",
+      "duracao": "Instantânea",
+      "descricao": "Seus dentes ou unhas se alongam temporariamente com ácido primal. Faça um ataque mágico corpo a corpo contra uma criatura a até 1,5 metro. Em um acerto, o alvo sofre 1d10 de dano Ácido. O dano aumenta em 1d10 nos níveis 5 (2d10), 11 (3d10) e 17 (4d10).",
+      "classes": [
+        "Druida"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Absorver Elementos",
+      "circulo": 1,
+      "escola": "Abjuração",
+      "tempo_conjuracao": "Reação (ao sofrer dano Ácido, Elétrico, de Fogo, de Frio ou Trovejante)",
+      "alcance": "Pessoal",
+      "componentes": "S",
+      "duracao": "1 rodada",
+      "descricao": "A magia captura parte da energia recebida. Você ganha Resistência ao tipo de dano que ativou a reação até o início do seu próximo turno. Além disso, da primeira vez que acertar um ataque corpo a corpo no seu próximo turno, o alvo sofre 1d6 de dano extra daquele mesmo tipo.",
+      "classes": [
+        "Artífice",
+        "Druida",
+        "Feiticeiro",
+        "Guardião",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano extra aumenta em 1d6 para cada círculo acima do 1º."
+    },
+    {
+      "nome": "Catapulta",
+      "circulo": 1,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "S",
+      "duracao": "Instantânea",
+      "descricao": "Escolha um objeto solto de 0,5 kg a 2,5 kg no alcance que não esteja sendo vestido ou carregado. Ele voa em linha reta até 27 metros. Se atingir uma criatura, ela faz uma salvaguarda de Destreza; em uma falha, o objeto e a criatura sofrem 3d8 de dano Contundente.",
+      "classes": [
+        "Artífice",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O peso máximo aumenta em 2,5 kg e o dano em 1d8 para cada círculo acima do 1º."
+    },
+    {
+      "nome": "Causar Medo",
+      "circulo": 1,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você desperta pavor em uma criatura visível no alcance (Construtos e Mortos-Vivos são imunes). O alvo faz uma salvaguarda de Sabedoria; em uma falha, fica Amedrontado em relação a você pela duração, podendo repetir a salvaguarda no fim de cada um dos turnos dele.",
+      "classes": [
+        "Bruxo",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "Você pode escolher uma criatura adicional para cada círculo acima do 1º."
+    },
+    {
+      "nome": "Cerimônia",
+      "circulo": 1,
+      "escola": "Abjuração",
+      "tempo_conjuracao": "1 hora (Ritual)",
+      "alcance": "Toque",
+      "componentes": "V, S, M (pó de prata no valor de 25 PO, consumido)",
+      "duracao": "Instantânea",
+      "descricao": "Você realiza uma cerimônia religiosa especial em uma criatura tocada: Expiação (restaura alinhamento), Bênção da Água (cria 1 frasco de água benta), Maioridade (+1d4 em testes por 24 h), Dedicação (+1d4 em salvaguardas por 24 h), Rito Fúnebre (impede virar morto-vivo por 7 dias) ou Casamento (+2 na CA quando a 9 m do cônjuge por 7 dias).",
+      "classes": [
+        "Clérigo",
+        "Paladino"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Golpe do Zéfiro",
+      "circulo": 1,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "V",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você se move como o vento: seu movimento não provoca Ataques de Oportunidade pela duração. Uma vez antes do fim da magia, você pode conceder Vantagem em uma jogada de ataque com arma no seu turno; em um acerto, causa 1d8 de dano de Energia extra e seu deslocamento aumenta em 9 metros até o fim daquele turno.",
+      "classes": [
+        "Guardião"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Laço",
+      "circulo": 1,
+      "escola": "Abjuração",
+      "tempo_conjuracao": "1 minuto",
+      "alcance": "Toque",
+      "componentes": "S, M (7,5 metros de corda, consumidos)",
+      "duracao": "8 horas",
+      "descricao": "Você cria uma armadilha mágica quase invisível de 1,5 metro de raio no solo. A primeira criatura Pequena, Média ou Grande que pisar nela faz uma salvaguarda de Destreza; em uma falha, é içada a 1 metro do chão e fica Contida até escapar com uma salvaguarda de Destreza no fim do turno.",
+      "classes": [
+        "Artífice",
+        "Druida",
+        "Guardião",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Raio do Caos",
+      "circulo": 1,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você lança uma massa instável de energia caótica em uma criatura no alcance. Faça um ataque mágico à distância; em um acerto, causa 2d8 + 1d6 de dano de um tipo escolhido a partir dos d8 (1 Ácido, 2 Frio, 3 Fogo, 4 Energia, 5 Elétrico, 6 Venenoso, 7 Psíquico, 8 Trovejante). Se ambos os d8 caírem iguais, o raio salta para outra criatura a até 9 metros.",
+      "classes": [
+        "Feiticeiro"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "Cada alvo sofre 1d6 de dano extra para cada círculo acima do 1º."
+    },
+    {
+      "nome": "Tremor de Terra",
+      "circulo": 1,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "3 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você causa um tremor no solo no alcance. Cada criatura além de você na área faz uma salvaguarda de Destreza; em uma falha, sofre 1d6 de dano Contundente e fica Caída. Se o solo for terra solta ou pedra, torna-se Terreno Difícil.",
+      "classes": [
+        "Bardo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d6 para cada círculo acima do 1º."
+    },
+    {
+      "nome": "Chama de Aganazzar",
+      "circulo": 2,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "V, S, M (uma escama de dragão vermelho)",
+      "duracao": "Instantânea",
+      "descricao": "Uma linha de fogo rugidora de 9 metros de comprimento e 1,5 metro de largura irrompe de você. Cada criatura na linha faz uma salvaguarda de Destreza, sofrendo 3d8 de dano de Fogo em uma falha ou metade em um sucesso.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 2º."
+    },
+    {
+      "nome": "Lâmina Sombria",
+      "circulo": 2,
+      "escola": "Ilusão",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você tece fios de sombra em uma espada sólida na sua mão. Ela conta como arma simples corpo a corpo com Acuidade, Leve e Arremesso (6/18 m), causando 2d8 de dano Psíquico. Em Penumbra ou Escuridão, você tem Vantagem nos ataques com ela. Pode invocá-la de volta à mão com Ação Bônus.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta para 3d8 (3º/4º círculo), 4d8 (5º/6º) ou 5d8 (7º+)."
+    },
+    {
+      "nome": "Nuvem de Poeira",
+      "circulo": 2,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (um punhado de pó)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você conjura um redemoinho de ar de 1,5 metro de raio no alcance. Qualquer criatura que termine o turno a até 1,5 metro dele faz uma salvaguarda de Força, sofrendo 1d8 de dano Contundente e sendo empurrada 3 metros em uma falha (metade do dano em sucesso). Com Ação Bônus você pode movê-lo 9 metros.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 2º."
+    },
+    {
+      "nome": "Pirotecnia",
+      "circulo": 2,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Escolha uma chama não mágica em um cubo de 1,5 metro no alcance; ela se apaga e produz Fogos de Artifício (criaturas a 3 m fazem salvaguarda de Constituição ou ficam Cegas até o fim do próximo turno) ou Fumaça (nuvem de 6 m de raio de Escuridão Pesada por 1 minuto).",
+      "classes": [
+        "Artífice",
+        "Bardo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Prisão Terrestre de Maximilian",
+      "circulo": 2,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "V, S, M (uma mão em miniatura esculpida em argila)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Uma mão Média de solo compactado emerge e agarra uma criatura a 1,5 metro dela. O alvo faz uma salvaguarda de Força; em uma falha, sofre 2d6 de dano Contundente e fica Contido. Com sua Ação você pode esmagar o alvo novamente (2d6) ou mover a mão para outro alvo.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Sopro de Neve de Snilloc",
+      "circulo": 2,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V, S, M (um pedaço de gelo ou pedra branca)",
+      "duracao": "Instantânea",
+      "descricao": "Uma rajada de bolas de neve mágicas explode em uma esfera de 1,5 metro de raio em um ponto no alcance. Cada criatura na esfera faz uma salvaguarda de Destreza, sofrendo 3d6 de dano de Frio em uma falha ou metade em um sucesso.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d6 para cada círculo acima do 2º."
+    },
+    {
+      "nome": "Vento Protetor",
+      "circulo": 2,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Um vento forte gira em um raio de 3 metros ao seu redor: deixa você Surdo, apaga chamas desprotegidas, dispersa gases/névoas, torna a área Terreno Difícil para outras criaturas e impõe Desvantagem a ataques com armas à distância que passem pela área.",
+      "classes": [
+        "Bardo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Vínculo Terrestre",
+      "circulo": 2,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "90 metros",
+      "componentes": "V",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Escolha uma criatura visível no alcance. Tiras amarelas de energia mágica a envolvem. O alvo faz uma salvaguarda de Força; em uma falha, seu deslocamento de voo (se houver) é reduzido a 0 pela duração e ela desce suavemente a 18 metros por rodada até o solo.",
+      "classes": [
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Erupção Terrestre",
+      "circulo": 3,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (um pedaço de obsidiana)",
+      "duracao": "Instantânea",
+      "descricao": "Um gêiser de terra e rochas irrompe em um cubo de 6 metros no solo no alcance. Cada criatura na área faz uma salvaguarda de Destreza, sofrendo 3d12 de dano Contundente em uma falha ou metade em um sucesso. A área vira Terreno Difícil até ser limpa.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d12 para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Flechas Flamejantes",
+      "circulo": 3,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Toque",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 hora",
+      "descricao": "Você toca uma aljava contendo flechas ou virotes. Quando um alvo é atingido por um ataque à distância usando até 12 dessas munições, sofre 1d6 de dano de Fogo extra e a magia acaba naquela peça.",
+      "classes": [
+        "Artífice",
+        "Druida",
+        "Feiticeiro",
+        "Guardião",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O número de munições encantadas aumenta em 2 para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Inimigos Abundam",
+      "circulo": 3,
+      "escola": "Encantamento",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você penetra a mente de uma criatura no alcance (imune se imune a Amedrontado). Em uma falha na salvaguarda de Inteligência, o alvo perde a capacidade de distinguir aliados de inimigos, considerando todas as criaturas como hostis e atacando alvos aleatórios. Repete a salvaguarda ao sofrer dano.",
+      "classes": [
+        "Bardo",
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Meteoros Minúsculos de Melf",
+      "circulo": 3,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (salitre, enxofre e resina de pinho)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Você cria seis pequenos meteoros orbitando sua cabeça. Ao conjurar e com Ação Bônus em turnos seguintes, pode lançar 1 ou 2 meteoros até 36 metros; cada um explode em 1,5 metro de raio, causando 2d6 de dano de Fogo (salvaguarda de Destreza reduz à metade).",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "Você cria 2 meteoros extras para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Muralha de Água",
+      "circulo": 3,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (uma gota de água)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Você ergue uma muralha de água de até 9 m de comprimento, 3 m de altura e 30 cm de espessura (ou anel de 6 m de diâmetro). Ataques à distância através dela têm Desvantagem, dano de Fogo é reduzido à metade e dano de Frio congela a seção atingida.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Muralha de Areia",
+      "circulo": 3,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V, S, M (um punhado de areia)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Você ergue uma muralha de areia rodopiante de até 9 m de comprimento, 3 m de altura e 3 m de espessura. Ela bloqueia linha de visão, cega criaturas dentro dela e custa 3 metros de movimento para cada 1 metro percorrido.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Onda de Maré",
+      "circulo": 3,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (uma gota de água)",
+      "duracao": "Instantânea",
+      "descricao": "Uma onda de água de até 9 m de comprimento, 3 m de largura e 3 m de altura desaba em uma área no alcance. Criaturas na área fazem salvaguarda de Destreza; em uma falha, sofrem 4d8 de dano Contundente e ficam Caídas (metade do dano e sem cair em sucesso). Apaga chamas desprotegidas.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Passo Trovejante",
+      "circulo": 3,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V",
+      "duracao": "Instantânea",
+      "descricao": "Você se teleporta para um espaço desocupado visível no alcance (podendo levar 1 criatura voluntária adjacente). Um estrondo irrompe no ponto de partida: criaturas a até 3 metros de onde você saiu fazem salvaguarda de Constituição, sofrendo 3d10 de dano Trovejante em uma falha ou metade em um sucesso.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d10 para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Soneca",
+      "circulo": 3,
+      "escola": "Encantamento",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "S, M (uma pitada de areia)",
+      "duracao": "10 minutos",
+      "descricao": "Até três criaturas voluntárias no alcance caem inconscientes pela duração. Se permanecerem inconscientes pelos 10 minutos inteiros, ganham os benefícios de um Descanso Curto (uma criatura só pode se beneficiar novamente após um Descanso Longo).",
+      "classes": [
+        "Artífice",
+        "Bardo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "Você pode escolher uma criatura voluntária adicional para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Transferência de Vida",
+      "circulo": 3,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você sacrifica parte da sua vitalidade para curar outra criatura. Você sofre 4d8 de dano Necrótico (não pode ser reduzido) e uma criatura visível no alcance recupera Pontos de Vida iguais ao dobro do dano sofrido.",
+      "classes": [
+        "Clérigo",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Esfera Aquosa",
+      "circulo": 4,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V, S, M (uma gotícula de água)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você conjura uma esfera de água de 1,5 metro de raio no alcance. Criaturas no espaço fazem salvaguarda de Força ou ficam Contidas dentro dela (até 4 Médias ou 1 Grande), sofrendo asfixia se precisarem respirar. Com sua Ação você pode mover a esfera até 9 metros.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Esfera de Tempestade",
+      "circulo": 4,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "45 metros",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Uma esfera de ar rodopiante de 6 metros de raio surge no alcance. Criaturas na área ao conjurar ou que terminem o turno lá fazem salvaguarda de Força ou sofrem 2d6 de dano Contundente. Com Ação Bônus você dispara um relâmpago do centro até 18 metros (ataque mágico à distância, 4d6 Elétrico).",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano de cada efeito aumenta em 1d6 para cada círculo acima do 4º."
+    },
+    {
+      "nome": "Guardião da Natureza",
+      "circulo": 4,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "V",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você assume uma forma primal: Fera Primal (+3 m deslocamento, Visão no Escuro 36 m, Vantagem em ataques de Força e +1d6 de Energia em ataques corpo a corpo) OU Grande Árvore (+10 PV temporários, Vantagem em salvaguardas de Constituição e ataques de Des/Sab, e terreno difícil em 4,5 m para inimigos).",
+      "classes": [
+        "Druida",
+        "Guardião"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Sombra de Moil",
+      "circulo": 4,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (um globo ocular de morto-vivo em uma gema de 150 PO)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Chamas sombrias envolvem você, deixando-o Fortemente Obscurecido para outros e transformando luz plena em penumbra num raio de 3 metros. Você ganha Resistência a dano Radiante e qualquer criatura a até 3 metros que acertar um ataque contra você sofre 2d8 de dano Necrótico.",
+      "classes": [
+        "Bruxo"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Amanhecer",
+      "circulo": 5,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (um pingente solar de 100 PO)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Um cilindro de luz solar de 9 metros de raio e 12 metros de altura brilha no alcance. Cada criatura na área ao surgir ou que termine o turno lá faz salvaguarda de Constituição, sofrendo 4d10 de dano Radiante em uma falha ou metade em um sucesso. Com Ação Bônus você pode mover o cilindro até 18 metros.",
+      "classes": [
+        "Clérigo",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Arma Sagrada",
+      "circulo": 5,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Toque",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 hora",
+      "descricao": "Você imbuí uma arma tocada com poder sagrado: ela emite luz plena (9 m), conta como mágica e causa 2d8 de dano Radiante extra em acertos. Com Ação Bônus você pode encerrar a magia em uma explosão de luz (9 m de raio): criaturas à escolha fazem salvaguarda de Constituição ou sofrem 4d8 Radiante e ficam Cegas por 1 minuto.",
+      "classes": [
+        "Clérigo",
+        "Paladino"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Dança Macabra",
+      "circulo": 5,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 hora",
+      "descricao": "Você anima até cinco cadáveres Pequenos ou Médios no alcance como Esqueletos ou Zumbis sob seu controle. Eles adicionam seu modificador de atributo de conjuração às jogadas de ataque e dano. Com Ação Bônus você comanda todos eles.",
+      "classes": [
+        "Bruxo",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "Você anima 2 cadáveres extras para cada círculo acima do 5º."
+    },
+    {
+      "nome": "Imolação",
+      "circulo": 5,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Chamas envolvem uma criatura visível no alcance. O alvo faz salvaguarda de Destreza, sofrendo 8d6 de dano de Fogo em uma falha (e incendeia pela duração) ou metade em um sucesso. Enquanto incendiado, sofre 4d6 de Fogo no fim de cada turno até passar em uma salvaguarda de Destreza.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Ira da Natureza",
+      "circulo": 5,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você desperta espíritos da natureza em um cubo de 18 metros: gramíneas criam Terreno Difícil, árvores atacam inimigos próximos (4d6 Cortante), raízes tentam Conter inimigos e rochas podem ser arremessadas com Ação Bônus (3d8 Contundente e Caído).",
+      "classes": [
+        "Druida",
+        "Guardião"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Maelstrom",
+      "circulo": 5,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (papel ou folha em funil)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Um redemoinho de 9 metros de raio e 1,5 metro de profundidade surge em um ponto no alcance. A área é Terreno Difícil; criaturas que iniciem o turno lá fazem salvaguarda de Força ou sofrem 6d6 de dano Contundente e são puxadas 3 metros para o centro.",
+      "classes": [
+        "Druida"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Muralha de Luz",
+      "circulo": 5,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (um espelho de mão)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Você cria uma parede cintilante de luz de até 18 m de comprimento, 3 m de altura e 1,5 m de espessura. Criaturas na área ao surgir fazem salvaguarda de Constituição ou sofrem 4d8 Radiante e ficam Cegas por 1 minuto. Com sua Ação você dispara um raio de luz da muralha (18 m, 4d8 Radiante), encolhendo-a em 3 m.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 5º."
+    },
+    {
+      "nome": "Passo Distante",
+      "circulo": 5,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "V",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você se teleporta até 18 metros para um espaço desocupado visível. Em cada um dos seus turnos antes do fim da magia, pode usar uma Ação Bônus para se teleportar novamente dessa forma.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Transmutar Rocha",
+      "circulo": 5,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (argila e água)",
+      "duracao": "Até ser dissipada",
+      "descricao": "Em um cubo de 12 metros no alcance, você transforma Rocha em Lama (criaturas fazem salvaguarda de Força ou ficam Contidas) OU Lama em Rocha (criaturas na lama fazem salvaguarda de Destreza ou ficam Contidas na pedra sólida).",
+      "classes": [
+        "Artífice",
+        "Druida",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Dispersão",
+      "circulo": 6,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "9 metros",
+      "componentes": "V",
+      "duracao": "Instantânea",
+      "descricao": "O ar tremula ao redor de até cinco criaturas visíveis no alcance. Criaturas involuntárias fazem salvaguarda de Sabedoria. Você teleporta cada alvo afetado para um espaço desocupado visível no chão ou em um piso a até 36 metros.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Gaiola de Almas",
+      "circulo": 6,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Reação (quando um humanoide morre a até 18 m)",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (uma pequena gaiola de prata de 100 PO)",
+      "duracao": "8 horas",
+      "descricao": "Você aprisiona a alma do humanoide na gaiola e pode explorá-la até 6 vezes antes do fim da magia: Roubar Vida (Ação Bônus, recupera 2d8 PV), Consultar Alma (1 pergunta verdadeira), Pegar Experiência (Vantagem em 1 teste/ataque/salvaguarda) ou Olhos dos Mortos (sensor invisível no local que o alvo conhecia).",
+      "classes": [
+        "Bruxo",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Investidura das Chamas",
+      "circulo": 6,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Chamas inofensivas envolvem seu corpo: você ganha Imunidade a Fogo, Resistência a Frio, emite luz plena (9 m), criaturas que terminem o turno a 1,5 m sofrem 1d10 de Fogo e com sua Ação você lança uma linha de fogo de 4,5 m (4d8 de Fogo, salvaguarda de Destreza reduz à metade).",
+      "classes": [
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Investidura do Gelo",
+      "circulo": 6,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Gelo cristalino recobre seu corpo: Imunidade a Frio, Resistência a Fogo, ignora Terreno Difícil de gelo/neve e com sua Ação você exala um cone de 4,5 m de ar congelante (4d6 de Frio e metade do deslocamento até seu próximo turno, salvaguarda de Constituição reduz à metade).",
+      "classes": [
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Investidura da Pedra",
+      "circulo": 6,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Pedaços de rocha orbitam você: Resistência a dano Contundente, Perfurante e Cortante de ataques não mágicos, atravessa terra/pedra como se fosse ar (sem terminar dentro) e com sua Ação provoca um tremor em 4,5 m (salvaguarda de Destreza ou Caído).",
+      "classes": [
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Investidura do Vento",
+      "circulo": 6,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Ventos giram ao seu redor: ataques à distância contra você têm Desvantagem, você ganha deslocamento de voo de 18 metros e com sua Ação cria um cubo de vento de 4,5 m a até 18 m (2d10 Contundente e empurra 3 m, salvaguarda de Constituição reduz à metade).",
+      "classes": [
+        "Bruxo",
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Prisão Mental",
+      "circulo": 6,
+      "escola": "Ilusão",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você prende a mente de uma criatura visível no alcance em uma cela ilusória. Em uma falha na salvaguarda de Inteligência, sofre 5d10 de dano Psíquico e fica Contida pela ilusão (metade do dano e magia acaba em sucesso). Se tentar atravessar a cela ou atacar através dela, sofre 10d10 Psíquico e a magia termina.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Coroa de Estrelas",
+      "circulo": 7,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "1 hora",
+      "descricao": "Sete motes estelares orbitam sua cabeça. Com uma Ação Bônus você pode disparar um mote contra uma criatura a até 36 metros (ataque mágico à distância, 4d12 de dano Radiante). Enquanto restarem 4 ou mais motes, você emite luz plena em 9 metros.",
+      "classes": [
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar",
+      "circulo_superior": "Você cria 2 motes extras para cada círculo acima do 7º."
+    },
+    {
+      "nome": "Redemoinho",
+      "circulo": 7,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "90 metros",
+      "componentes": "V, M (um pedaço de palha)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Um ciclone de 3 metros de raio e 9 metros de altura surge no alcance (você pode movê-lo 9 m por rodada). Criaturas que entrem ou iniciem o turno lá fazem salvaguarda de Destreza ou sofrem 10d6 de dano Contundente (metade em sucesso) e, se Médias ou menores, falham em Força e ficam Contidas girando no ar.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Dragão Ilusório",
+      "circulo": 8,
+      "escola": "Ilusão",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você cria uma ilusão parcialmente real de um dragão Enorme. Criaturas que o vejam fazem salvaguarda de Sabedoria ou ficam Amedrontadas. Com Ação Bônus você move o dragão 18 m e dispara seu sopro em um cone de 18 m (7d6 do tipo elemental escolhido, salvaguarda de Inteligência reduz à metade).",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Escuridão Enlouquecedora",
+      "circulo": 8,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "45 metros",
+      "componentes": "V, M (uma gota de piche e mercúrio)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Escuridão mágica com sussurros insanos preenche uma esfera de 18 metros de raio. Criaturas que iniciem o turno nela fazem salvaguarda de Sabedoria, sofrendo 8d8 de dano Psíquico em uma falha ou metade em um sucesso.",
+      "classes": [
+        "Bruxo",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Murchamento Horrendo de Abi-Dalzim",
+      "circulo": 8,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "45 metros",
+      "componentes": "V, S, M (um pedaço de esponja)",
+      "duracao": "Instantânea",
+      "descricao": "Você drena toda a umidade em um cubo de 9 metros no alcance. Cada criatura na área faz salvaguarda de Constituição (Plantas e Elementais de Água têm Desvantagem; Construtos e Mortos-Vivos são imunes), sofrendo 12d8 de dano Necrótico em uma falha ou metade em um sucesso.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Grito Psíquico",
+      "circulo": 9,
+      "escola": "Encantamento",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "S",
+      "duracao": "Instantânea",
+      "descricao": "Você libera o poder da sua mente para estilhaçar o intelecto de até dez criaturas visíveis no alcance (criaturas com Inteligência 2 ou menos são imunes). Cada alvo faz salvaguarda de Inteligência; em uma falha, sofre 14d6 de dano Psíquico e fica Atordoado (repetindo a salvaguarda no fim de cada turno); em sucesso, sofre metade do dano.",
+      "classes": [
+        "Bardo",
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Invulnerabilidade",
+      "circulo": 9,
+      "escola": "Abjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (um pequeno pedaço de adamante de 500 PO, consumido)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Você ganha Imunidade a todos os tipos de dano até a magia terminar.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    },
+    {
+      "nome": "Polimorfia em Massa",
+      "circulo": 9,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (um casulo de lagarta)",
+      "duracao": "Concentração, até 1 hora",
+      "descricao": "Você transforma até dez criaturas visíveis no alcance em feras cujo ND seja igual ou menor ao nível/ND de cada alvo (salvaguarda de Sabedoria nega para alvos involuntários), concedendo Pontos de Vida temporários iguais aos PV da forma escolhida.",
+      "classes": [
+        "Bardo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "xanathar"
+    }
+  ]
+}

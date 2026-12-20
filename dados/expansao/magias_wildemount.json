@@ -1,0 +1,194 @@
+{
+  "fonte": "wildemount",
+  "magias": [
+    {
+      "nome": "Ampliar Gravidade",
+      "circulo": 1,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S",
+      "duracao": "1 rodada",
+      "descricao": "A gravidade em uma esfera de 3 metros de raio aumenta subitamente. Cada criatura na área faz salvaguarda de Constituição; em uma falha, sofre 2d8 de dano de Energia e tem seu deslocamento reduzido à metade até o fim do próximo turno dela (metade do dano em sucesso).",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 1º."
+    },
+    {
+      "nome": "Presente da Vivacidade",
+      "circulo": 1,
+      "escola": "Adivinhação",
+      "tempo_conjuracao": "1 minuto",
+      "alcance": "Toque",
+      "componentes": "V, S",
+      "duracao": "8 horas",
+      "descricao": "Você toca uma criatura voluntária. Pela duração, o alvo pode adicionar 1d8 às suas jogadas de Iniciativa.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount"
+    },
+    {
+      "nome": "Bolso Dimensional",
+      "circulo": 2,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação (Ritual)",
+      "alcance": "Pessoal",
+      "componentes": "S",
+      "duracao": "Concentração, até 1 hora",
+      "descricao": "Você faz um objeto de até 2,5 kg que esteja segurando desaparecer em um bolso extradimensional. Com uma Ação você pode trazê-lo de volta à sua mão ou devolvê-lo ao bolso.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount"
+    },
+    {
+      "nome": "Favor da Fortuna",
+      "circulo": 2,
+      "escola": "Adivinhação",
+      "tempo_conjuracao": "1 minuto",
+      "alcance": "Toque",
+      "componentes": "V, S, M (uma pérola branca de 100 PO, consumida)",
+      "duracao": "1 hora",
+      "descricao": "Você concede boa sorte a uma criatura tocada. Uma vez antes do fim da magia, quando o alvo fizer um ataque, teste de atributo ou salvaguarda (ou sofrer um ataque), pode rolar um d20 adicional e escolher qual resultado usar.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "Você pode afetar uma criatura adicional para cada círculo acima do 2º."
+    },
+    {
+      "nome": "Objeto Imóvel",
+      "circulo": 2,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Toque",
+      "componentes": "V, S, M (pó de ouro de 25 PO, consumido)",
+      "duracao": "1 hora",
+      "descricao": "Você toca um objeto de até 5 kg e o fixa magicamente no lugar, desafiando a gravidade. Ele suporta até 2.000 kg; criaturas designadas por você podem movê-lo normalmente, enquanto outras precisam passar em um teste de Força contra sua CD de magia.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "Com 4º/5º círculo dura 24 horas (CD +5); com 6º+ é permanente até ser dissipado (CD +10)."
+    },
+    {
+      "nome": "Onda de Pulso",
+      "circulo": 3,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você libera uma onda de pressão gravitacional em um cone de 9 metros. Cada criatura na área faz salvaguarda de Constituição; em uma falha, sofre 6d6 de dano de Energia e é puxada ou empurrada 4,5 metros (à sua escolha). Em sucesso, sofre metade e não é movida.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "O dano aumenta em 1d6 e a distância em 1,5 metro para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Fosso Gravitacional",
+      "circulo": 4,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (uma bolinha preta)",
+      "duracao": "Instantânea",
+      "descricao": "Uma esfera de gravidade esmagadora de 6 metros de raio surge em um ponto no alcance. Cada criatura na área faz salvaguarda de Constituição; em uma falha, sofre 5d10 de dano de Energia e é puxada em linha reta para o centro da esfera (metade do dano em sucesso).",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "O dano aumenta em 1d10 para cada círculo acima do 4º."
+    },
+    {
+      "nome": "Desvio Temporal",
+      "circulo": 5,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Reação (quando uma criatura visível a 36 m faz um ataque ou conjura uma magia)",
+      "alcance": "36 metros",
+      "componentes": "V, S",
+      "duracao": "1 rodada",
+      "descricao": "Você projeta a criatura alvo para um ponto futuro no tempo. Em uma falha na salvaguarda de Sabedoria, o ataque ou magia falha e o alvo desaparece, reaparecendo no início do próximo turno dele no espaço desocupado mais próximo.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "Você pode escolher uma criatura adicional para cada círculo acima do 5º."
+    },
+    {
+      "nome": "Fissura Gravitacional",
+      "circulo": 6,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (um punhado de limalha de ferro)",
+      "duracao": "Instantânea",
+      "descricao": "Você rasga uma linha de energia gravitacional de 30 metros de comprimento e 1,5 metro de largura. Criaturas na linha fazem salvaguarda de Constituição (8d8 de Energia, metade em sucesso). Criaturas a até 3 metros da linha também fazem a salvaguarda ou sofrem 8d8 e são puxadas para dentro dela.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 6º."
+    },
+    {
+      "nome": "Amarra Essencial",
+      "circulo": 7,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (um cordão de platina de 250 PO, consumido)",
+      "duracao": "Concentração, até 1 hora",
+      "descricao": "Duas criaturas visíveis no alcance fazem salvaguarda de Constituição; se ambas falharem (ou forem voluntárias), suas forças vitais ficam ligadas: quando uma sofre dano ou recupera PV, a outra sofre o mesmo dano ou recebe a mesma cura.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount"
+    },
+    {
+      "nome": "Estrela Negra",
+      "circulo": 8,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "45 metros",
+      "componentes": "V, S, M (um caco de ônix e uma gota do sangue do conjurador)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Uma esfera de 12 metros de raio de gravidade esmagadora e escuridão mágica silencia sons e cria Terreno Difícil. Criaturas que entrem ou iniciem o turno na área fazem salvaguarda de Constituição, sofrendo 8d10 de dano de Energia em uma falha ou metade em um sucesso. Criaturas mortas na área são desintegradas.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount"
+    },
+    {
+      "nome": "Quebra de Realidade",
+      "circulo": 8,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (um prisma de cristal)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você estilhaça as barreiras entre linhas do tempo ao redor de uma criatura no alcance. Em uma falha na salvaguarda de Sabedoria, o alvo não pode usar Reações e sofre um efeito caótico no início de cada turno (role 1d10: Visão do Reino Distante 6d12 Psíquico, Fenda Gélida 8d12 Frio, Verme Faminto 10d12 Ácido ou Fenda Dimensional aleatória).",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount"
+    },
+    {
+      "nome": "Fúria do Tempo",
+      "circulo": 9,
+      "escola": "Necromancia",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V, S, M (uma ampulheta cheia de pó de diamante de 5.000 PO, consumido)",
+      "duracao": "Instantânea",
+      "descricao": "Você acelera brutalmente o tempo sobre uma criatura visível no alcance. Em uma falha na salvaguarda de Constituição, ela sofre 10d12 de dano Necrótico e envelhece até restarem apenas 30 dias de vida natural (Desvantagem em ataques, testes e salvaguardas; deslocamento pela metade), reversível apenas por Desejo ou Restauração Maior de 9º círculo.",
+      "classes": [
+        "Mago"
+      ],
+      "fonte": "wildemount"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "total": 17,
+  "total": 32,
   "antecedentes": [
     {
       "nome": "Acólito",
@@ -394,6 +394,381 @@
       "ferramenta": "Veículos Terrestres",
       "equipamento": "Escolha A ou B: (A) Equipamento de atleta, roupas de viajante, 20 PO; ou (B) 50 PO.",
       "descricao": "Você treinou nas arenas e jogos atléticos de Theros, aperfeiçoando corpo e reflexos para a competição (Odisseia Mítica de Theros adaptado para 5.5e)."
+    },
+    {
+      "nome": "Encontrado por Gigantes",
+      "valores_atributo": "Força, Constituição, Sabedoria",
+      "talento": "Golpe dos Gigantes",
+      "pericias": "Intimidação, Sobrevivência",
+      "ferramentas": "Suprimentos de Cervejeiro",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Mochila, Roupas de Viajante, Saco de Dormir, Suprimentos de Cervejeiro, Amuleto Gigante, 10 PO; ou (B) 50 PO",
+      "descricao": "Você foi criado entre gigantes ou sobreviveu em suas terras colossais, absorvendo força física e um traço de magia primordial.",
+      "fonte": "bigby"
+    },
+    {
+      "nome": "Esculpidor de Runas",
+      "valores_atributo": "Inteligência, Sabedoria, Carisma",
+      "talento": "Modelador de Runas",
+      "pericias": "História, Percepção",
+      "ferramentas": "Ferramentas de Pedreiro",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Ferramentas de Pedreiro, Cinzel Rúnico, Roupas de Viajante, 3 pedras lisas, 15 PO; ou (B) 50 PO",
+      "descricao": "Você dedicou anos ao estudo das runas ancestrais dos gigantes, aprendendo a gravar fragmentos de poder mágico em pedra, metal e madeira.",
+      "fonte": "bigby"
+    },
+    {
+      "nome": "Estudante de Lorehold",
+      "valores_atributo": "Força, Inteligência, Sabedoria",
+      "talento": "Iniciado de Strixhaven",
+      "pericias": "História, Religião",
+      "ferramentas": "Suprimentos de Calígrafo",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Suprimentos de Calígrafo, Lanterna Coberta, Livro de História Antiga, Uniforme Escolar, 15 PO; ou (B) 50 PO",
+      "descricao": "Como aprendiz da Faculdade de Arqueomancia de Lorehold, você explora ruínas antigas e invoca ecos do passado para desvendar verdades esquecidas.",
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Estudante de Prismari",
+      "valores_atributo": "Destreza, Inteligência, Carisma",
+      "talento": "Iniciado de Strixhaven",
+      "pericias": "Acrobacia, Atuação",
+      "ferramentas": "Suprimentos de Pintor",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Suprimentos de Pintor, Roupas Finas, Uniforme Escolar, 15 PO; ou (B) 50 PO",
+      "descricao": "Na Faculdade de Artes Elementais de Prismari, você aprendeu a moldar fogo, gelo, vento e relâmpago como expressões artísticas de pura emoção.",
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Estudante de Quandrix",
+      "valores_atributo": "Constituição, Inteligência, Sabedoria",
+      "talento": "Iniciado de Strixhaven",
+      "pericias": "Arcanismo, Natureza",
+      "ferramentas": "Ferramentas de Cartógrafo",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Ferramentas de Cartógrafo, Ábaco, Livro de Teoremas, Uniforme Escolar, 15 PO; ou (B) 50 PO",
+      "descricao": "Estudante de Numeromancia em Quandrix, você enxerga a magia e o universo através de padrões matemáticos, fractais e equações arcanas.",
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Estudante de Silverquill",
+      "valores_atributo": "Inteligência, Sabedoria, Carisma",
+      "talento": "Iniciado de Strixhaven",
+      "pericias": "Intimidação, Persuasão",
+      "ferramentas": "Suprimentos de Calígrafo",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Suprimentos de Calígrafo, Tinta Especial, Roupas Finas, Uniforme Escolar, 15 PO; ou (B) 50 PO",
+      "descricao": "Formado em Eloquência em Silverquill, você empunha palavras, poesia e tinta mágica com precisão afiada para inspirar aliados ou silenciar rivais.",
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Estudante de Witherbloom",
+      "valores_atributo": "Constituição, Inteligência, Sabedoria",
+      "talento": "Iniciado de Strixhaven",
+      "pericias": "Natureza, Sobrevivência",
+      "ferramentas": "Kit de Herbalismo",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Kit de Herbalismo, Frasco de Vidro (3), Roupas de Viajante, Uniforme Escolar, 15 PO; ou (B) 50 PO",
+      "descricao": "Estudioso dos Estudos Essenciais em Witherbloom, você estuda o equilíbrio entre vida e decomposição nos pântanos, preparando poções e extratos arcanos.",
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Assombrado",
+      "valores_atributo": "Constituição, Sabedoria, Carisma",
+      "talento": "Vigoroso",
+      "pericias": "Arcanismo, Investigação",
+      "ferramentas": "Kit de Herbalismo",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Pé de Cabra, Martelo, Estacas de Madeira (3), Símbolo Sagrado, Água Benta, Lanternas, Roupas Comuns, 10 PO; ou (B) 50 PO",
+      "descricao": "Um evento terrível marcou sua vida para sempre. Endurecido pelo terror, você carrega cicatrizes invisíveis e uma determinação sombria para enfrentar a escuridão.",
+      "fonte": "ravenloft"
+    },
+    {
+      "nome": "Investigador",
+      "valores_atributo": "Destreza, Inteligência, Sabedoria",
+      "talento": "Alerta",
+      "pericias": "Investigação, Intuição",
+      "ferramentas": "Kit de Disfarce",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Lupa, Kit de Disfarce, Lanterna Furta-Fogo, Caderno de Anotações, Roupas de Viajante, 15 PO; ou (B) 50 PO",
+      "descricao": "Você ganha a vida desvendando mistérios, crimes e conspirações ocultas nas sombras das cidades, sempre atento ao menor detalhe fora do lugar.",
+      "fonte": "ravenloft"
+    },
+    {
+      "nome": "Agente da Casa",
+      "valores_atributo": "Destreza, Inteligência, Carisma",
+      "talento": "Habilidoso",
+      "pericias": "Investigação, Persuasão",
+      "ferramentas": "Suprimentos de Alquimista",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Suprimentos de Alquimista, Papéis de Identificação, Roupas Finas, 20 PO; ou (B) 50 PO",
+      "descricao": "Você serve a uma grande casa mercantil ou guilda de artífices, executando missões diplomáticas, comerciais ou secretas em nome de seus patronos.",
+      "fonte": "eberron"
+    },
+    {
+      "nome": "Veterano da Última Guerra",
+      "valores_atributo": "Força, Constituição, Sabedoria",
+      "talento": "Atacante Selvagem",
+      "pericias": "Atletismo, Intimidação",
+      "ferramentas": "Kit de Jogos",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Insígnia de Patente, Kit de Jogos, Kit de Primeiros Socorros, Roupas de Viajante, 15 PO; ou (B) 50 PO",
+      "descricao": "Você sobreviveu às trincheiras e batalhas arcanas de uma guerra continental. Mesmo em tempos de paz, seus instintos de sobrevivência nunca baixam a guarda.",
+      "fonte": "eberron"
+    },
+    {
+      "nome": "Caçador de Recompensas Urbano",
+      "valores_atributo": "Força, Destreza, Sabedoria",
+      "talento": "Alerta",
+      "pericias": "Furtividade, Intuição",
+      "ferramentas": "Ferramentas de Ladrão",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Ferramentas de Ladrão, Algemas, Roupas Escuras com Capuz, 20 PO; ou (B) 50 PO",
+      "descricao": "Você rastreia fugitivos pelos becos, telhados e tavernas das grandes metrópoles, conhecendo tão bem o submundo quanto os guardas da cidade.",
+      "fonte": "scag"
+    },
+    {
+      "nome": "Cavaleiro da Ordem",
+      "valores_atributo": "Força, Constituição, Carisma",
+      "talento": "Vigoroso",
+      "pericias": "História, Persuasão",
+      "ferramentas": "Ferramentas de Ferreiro",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Roupas de Viajante, Sinete ou Estandarte da Ordem, Ferramentas de Ferreiro, 15 PO; ou (B) 50 PO",
+      "descricao": "Você jurou lealdade a uma ordem de cavalaria, defendendo seus códigos de honra e representando sua bandeira diante de nobres e plebeus.",
+      "fonte": "scag"
+    },
+    {
+      "nome": "Viajante Distante",
+      "valores_atributo": "Destreza, Sabedoria, Carisma",
+      "talento": "Músico",
+      "pericias": "Intuição, Percepção",
+      "ferramentas": "Instrumento Musical",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Instrumento Musical, Roupas de Viajante, Mapas de Terras Distantes, Lembrança Exótica, 15 PO; ou (B) 50 PO",
+      "descricao": "Você veio de muito além das fronteiras conhecidas, trazendo costumes, canções e perspectivas incomuns que despertam curiosidade por onde passa.",
+      "fonte": "scag"
+    },
+    {
+      "nome": "Espião Volstrucker",
+      "valores_atributo": "Destreza, Inteligência, Carisma",
+      "talento": "Sortudo",
+      "pericias": "Enganação, Furtividade",
+      "ferramentas": "Kit de Envenenamento",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Kit de Envenenamento, Roupas Comuns Escuras, Capuz, 15 PO; ou (B) 50 PO",
+      "descricao": "Treinado em segredo como agente de operações ocultas, você executa missões de infiltração, espionagem e eliminação de ameaças políticas sem deixar rastros.",
+      "fonte": "wildemount"
     }
   ]
 }

@@ -54,6 +54,16 @@
       "id": "monstros",
       "nome": "Manual dos Monstros (2024)",
       "sigla": "MM 24"
+    },
+    {
+      "id": "strixhaven",
+      "nome": "Strixhaven: Curriculum of Chaos (adaptado 5.5e)",
+      "sigla": "SCC"
+    },
+    {
+      "id": "scag",
+      "nome": "Costa da Espada: Guia para Aventureiros (adaptado 5.5e)",
+      "sigla": "SCAG"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "total": 75,
+  "total": 103,
   "por_categoria": {
     "de Origem": [
       {
@@ -163,6 +163,53 @@
         "prerequisito": "",
         "beneficios": [],
         "descricao": "Seus Pontos de Vida máximos aumentam em um valor igual ao dobro do seu nível de personagem ao obter este talento. Sempre que você alcança um nível de personagem depois disso, seus Pontos de Vida máximos aumentam em 2 Pontos de Vida adicionais."
+      },
+      {
+        "nome": "Golpe dos Gigantes",
+        "categoria": "de Origem",
+        "prerequisito": "",
+        "beneficios": [
+          {
+            "nome": "Golpe Elemental",
+            "descricao": "Uma vez por turno, ao acertar um ataque com arma corpo a corpo ou arma de arremesso, você pode imbuí-lo com o golpe do tipo de gigante escolhido (Colina: +1d6 e Caído; Fogo: +1d10 Fogo; Gelo: +1d6 Frio e deslocamento 0; Nuvem: +1d4 Trovejante e fica Invisível contra o alvo; Pedra: +1d6 Energia e empurra 3 m; Tempestade: +1d6 Trovejante e Desvantagem nos ataques do alvo). Você pode usar este benefício um número de vezes igual ao seu Bônus de Proficiência por Descanso Longo."
+          }
+        ],
+        "descricao": "Você absorveu magia primordial associada aos gigantes e adquire os seguintes benefícios.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Modelador de Runas",
+        "categoria": "de Origem",
+        "prerequisito": "",
+        "beneficios": [
+          {
+            "nome": "Compreender Idiomas",
+            "descricao": "Você sempre tem a magia Compreender Idiomas preparada e pode conjurá-la uma vez por Descanso Longo sem gastar espaço de magia."
+          },
+          {
+            "nome": "Magia Rúnica",
+            "descricao": "Você conhece um número de runas igual ao seu Bônus de Proficiência (como Nuvem/Nuvem de Névoa, Fogo/Mãos Flamejantes, Gelo/Armadura de Agathys, Colina/Bom Fruto, Pedra/Santuário, Tempestade/Onda Trovejante). Ao terminar um Descanso Longo, inscreve runas em objetos para conjurar cada magia associada 1 vez sem gastar espaço de magia."
+          }
+        ],
+        "descricao": "Você estudou a magia rúnica dos gigantes e adquire os seguintes benefícios.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Iniciado de Strixhaven",
+        "categoria": "de Origem",
+        "prerequisito": "",
+        "beneficios": [
+          {
+            "nome": "Truques da Faculdade",
+            "descricao": "Você aprende dois truques da lista da sua faculdade escolhida (Lorehold: Luz/Chama Sagrada/Taumaturgia; Prismari: Raio de Fogo/Prestidigitação/Raio de Gelo; Quandrix: Arte Druídica/Orientação/Mãos Mágicas; Silverquill: Chama Sagrada/Taumaturgia/Zombaria Perversa; Witherbloom: Toque Necrótico/Acudir os Moribundos/Chicote de Espinhos)."
+          },
+          {
+            "nome": "Magia da Faculdade",
+            "descricao": "Escolha uma magia de 1º círculo da lista da sua faculdade (Int, Sab ou Car como atributo de conjuração). Você sempre a tem preparada e pode conjurá-la uma vez por Descanso Longo sem gastar espaço de magia."
+          }
+        ],
+        "descricao": "Você estudou em uma das cinco faculdades arcanas de Strixhaven (Lorehold, Prismari, Quandrix, Silverquill ou Witherbloom).",
+        "fonte": "strixhaven"
       }
     ],
     "Geral": [
@@ -1009,6 +1056,487 @@
           }
         ],
         "descricao": "Você adquire os seguintes benefícios."
+      },
+      {
+        "nome": "Adepto Metamágico",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, característica Conjuração ou Magia de Pacto",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Opções de Metamagia",
+            "descricao": "Você aprende duas opções de Metamagia da classe Feiticeiro. Pode usar apenas uma por magia, salvo indicação contrária."
+          },
+          {
+            "nome": "Pontos de Feitiçaria",
+            "descricao": "Você ganha 2 Pontos de Feitiçaria (somados aos que já possui) para gastar em Metamagia, recuperados em um Descanso Longo."
+          }
+        ],
+        "descricao": "Você aprendeu a dobrar a trama arcana à sua vontade.",
+        "fonte": "tasha"
+      },
+      {
+        "nome": "Adepto Místico",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, característica Conjuração ou Magia de Pacto",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Invocação Mística",
+            "descricao": "Você aprende uma opção de Invocação Mística da classe Bruxo à sua escolha (cumprindo eventuais pré-requisitos de nível ou classe). Pode trocá-la ao subir de nível."
+          }
+        ],
+        "descricao": "Estudando saberes ocultos, você desbloqueou um segredo místico.",
+        "fonte": "tasha"
+      },
+      {
+        "nome": "Adepto Marcial",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força ou Destreza em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Manobras",
+            "descricao": "Você aprende duas manobras da subclasse Mestre de Batalha (Guerreiro)."
+          },
+          {
+            "nome": "Dado de Superioridade",
+            "descricao": "Você ganha 1 dado de superioridade d6 (recuperado em Descanso Curto ou Longo)."
+          }
+        ],
+        "descricao": "Seu treinamento tático permite executar manobras de combate precisas.",
+        "fonte": "tasha"
+      },
+      {
+        "nome": "Artífice Iniciado",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Inteligência em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Magias de Artífice",
+            "descricao": "Você aprende 1 truque e 1 magia de 1º círculo da lista de Artífice (Inteligência como atributo de conjuração). Pode conjurar a magia de 1º círculo 1 vez por Descanso Longo sem gastar espaço."
+          },
+          {
+            "nome": "Ferramenta de Artesão",
+            "descricao": "Você adquire proficiência com uma Ferramenta de Artesão à sua escolha e pode usá-la como foco de conjuração."
+          }
+        ],
+        "descricao": "Você aprendeu fundamentos de invenção arcana.",
+        "fonte": "tasha"
+      },
+      {
+        "nome": "Atirador de Arma de Fogo",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Destreza em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Proficiência e Recarga",
+            "descricao": "Você adquire proficiência com armas de fogo e ignora a propriedade Recarga delas."
+          },
+          {
+            "nome": "Tiro à Queima-Roupa",
+            "descricao": "Estar a até 1,5 metro de uma criatura hostil não impõe Desvantagem às suas jogadas de ataque à distância."
+          }
+        ],
+        "descricao": "Você domina armas de pólvora negra e combate rápido com disparos.",
+        "fonte": "tasha"
+      },
+      {
+        "nome": "Dádiva do Dragão Cromático",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Destreza ou Constituição em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Infusão Cromática",
+            "descricao": "Com Ação Bônus (1x/Descanso Longo), você toca uma arma simples ou marcial e a infunde com Ácido, Frio, Fogo, Elétrico ou Venenoso por 1 minuto, causando +1d4 de dano desse tipo nos acertos."
+          },
+          {
+            "nome": "Resistência Reativa",
+            "descricao": "Quando sofrer dano Ácido, Frio, Fogo, Elétrico ou Venenoso, pode usar sua Reação para ganhar Resistência àquela instância de dano (usos iguais ao Bônus de Proficiência por Descanso Longo)."
+          }
+        ],
+        "descricao": "Você manifesta parte do poder elemental dos dragões cromáticos.",
+        "fonte": "fizban"
+      },
+      {
+        "nome": "Dádiva do Dragão de Gema",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Represália Telecinética",
+            "descricao": "Quando sofrer dano de uma criatura a até 3 metros, pode usar sua Reação para forçá-la a fazer uma salvaguarda de Força (CD 8 + BP + mod. do atributo aumentado). Em uma falha, ela sofre 2d8 de dano de Energia e é empurrada 3 metros (metade do dano em sucesso). Usos iguais ao BP por Descanso Longo."
+          }
+        ],
+        "descricao": "Você canaliza o poder psiônico dos dragões de gema.",
+        "fonte": "fizban"
+      },
+      {
+        "nome": "Dádiva do Dragão Metálico",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição, Sabedoria ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Cura Dracônica",
+            "descricao": "Você aprende a magia Curar Ferimentos e pode conjurá-la uma vez por Descanso Longo sem gastar espaço de magia."
+          },
+          {
+            "nome": "Asas Protetoras",
+            "descricao": "Quando você ou outra criatura a até 1,5 metro for atingida por um ataque, pode usar sua Reação para somar seu Bônus de Proficiência à CA contra aquele ataque (usos iguais ao BP por Descanso Longo)."
+          }
+        ],
+        "descricao": "Você recebeu a bênção protetora dos dragões metálicos.",
+        "fonte": "fizban"
+      },
+      {
+        "nome": "Precisão Élfica",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Elfo ou Khoravar",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Destreza, Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Mira Implacável",
+            "descricao": "Sempre que você tiver Vantagem em uma jogada de ataque usando Destreza, Inteligência, Sabedoria ou Carisma, pode rolar novamente um dos dados uma vez."
+          }
+        ],
+        "descricao": "A mira dos elfos é lendária, especialmente quando encontram uma brecha.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Fúria Orc",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Orc",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força ou Constituição em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Golpe Feroz",
+            "descricao": "Quando acertar um ataque com arma simples ou marcial, você pode rolar um dos dados de dano da arma novamente e somar ao dano (1x por Descanso Curto ou Longo)."
+          },
+          {
+            "nome": "Contra-ataque Implacável",
+            "descricao": "Imediatamente após usar seu traço Resistência Implacável, você pode usar sua Reação para fazer um ataque com arma."
+          }
+        ],
+        "descricao": "Sua fúria ancestral queima com ferocidade em combate.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Pele Dracônica",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Draconato",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Escamas Naturais",
+            "descricao": "Sem usar armadura, sua CA base é 13 + modificador de Destreza (pode usar escudo)."
+          },
+          {
+            "nome": "Garras Retráteis",
+            "descricao": "Seus ataques desarmados podem causar 1d4 + modificador de Força de dano Cortante."
+          }
+        ],
+        "descricao": "Você manifesta escamas espessas e garras retráteis dignas de seus ancestrais.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Temor Dracônico",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Draconato",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Rugido Aterrorizante",
+            "descricao": "Em vez de exalar energia destrutiva, você pode gastar um uso do seu Sopro para rugir: criaturas à sua escolha a até 9 metros fazem salvaguarda de Sabedoria (CD 8 + BP + mod. Carisma) ou ficam Amedrontadas por 1 minuto (repetem a salvaguarda se sofrerem dano)."
+          }
+        ],
+        "descricao": "Seu rugido dracônico desperta terror primal nos inimigos.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Fortitude Anã",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Anão",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Constituição em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Recuperação em Combate",
+            "descricao": "Sempre que você usar a ação Esquivar em combate, pode gastar um Dado de Vida para se curar, recuperando Pontos de Vida iguais ao resultado + seu modificador de Constituição."
+          }
+        ],
+        "descricao": "O sangue resistente dos anões permite que você se recupere no meio da batalha.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Sorte Abundante",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Pequenino",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Destreza ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Compartilhar Sorte",
+            "descricao": "Quando um aliado visível a até 9 metros rolar 1 no d20 em um ataque, teste de atributo ou salvaguarda, você pode usar sua Reação para permitir que ele role o dado novamente e use o novo resultado."
+          }
+        ],
+        "descricao": "Sua sorte extraordinária se estende aos seus companheiros.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Chamas de Phlegethos",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Tiefling",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Inteligência ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Chamas Intensas",
+            "descricao": "Ao rolar dano de Fogo de uma magia, você pode rerrolar qualquer 1 nos dados de dano."
+          },
+          {
+            "nome": "Manto Flamejante",
+            "descricao": "Sempre que conjurar uma magia que cause dano de Fogo, chamas envolvem você até o fim do seu próximo turno: criaturas a até 1,5 metro que acertarem um ataque corpo a corpo em você sofrem 1d4 de dano de Fogo."
+          }
+        ],
+        "descricao": "Você invoca o fogo infernal para potencializar suas magias.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Constituição Infernal",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Tiefling",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Constituição em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Resistência Infernal",
+            "descricao": "Você ganha Resistência a dano de Frio e Venenoso, além de Vantagem em salvaguardas contra ser Envenenado."
+          }
+        ],
+        "descricao": "Seu sangue demoníaco fortalece sua resistência física.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Alta Magia Drow",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Elfo",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Magias Inatas",
+            "descricao": "Você pode conjurar Detectar Magia à vontade sem gastar espaço de magia. Também aprende Levitação e Dissipar Magia, podendo conjurar cada uma 1 vez por Descanso Longo sem gastar espaço."
+          }
+        ],
+        "descricao": "Você domina a magia inata da nobreza subterrânea élfica.",
+        "fonte": "xanathar"
+      },
+      {
+        "nome": "Vigor do Gigante da Colina",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Talento Golpe dos Gigantes",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Sabedoria em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Baluarte",
+            "descricao": "Você tem Vantagem em salvaguardas contra ser empurrado ou derrubado Caído."
+          },
+          {
+            "nome": "Recuperação Robusta",
+            "descricao": "Sempre que recuperar PV gastando Dados de Vida em um Descanso Curto, pode adicionar seu modificador de Constituição uma segunda vez (mínimo +1)."
+          }
+        ],
+        "descricao": "Você manifesta a resiliência inabalável dos gigantes da colina.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Fúria do Gigante do Gelo",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Talento Golpe dos Gigantes",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Sabedoria em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Nascido no Frio",
+            "descricao": "Você ganha Resistência a dano de Frio."
+          },
+          {
+            "nome": "Retaliação Gélida",
+            "descricao": "Quando sofrer dano de uma criatura a até 9 metros, pode usar sua Reação para causar 1d8 + BP de dano de Frio e reduzir o deslocamento dela a 0 até o fim do próximo turno (salvaguarda de Constituição nega o congelamento). Usos iguais ao BP por Descanso Longo."
+          }
+        ],
+        "descricao": "A frieza brutal dos gigantes do gelo permeia seu corpo.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Brasa do Gigante do Fogo",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Talento Golpe dos Gigantes",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Sabedoria em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Nascido no Fogo",
+            "descricao": "Você ganha Resistência a dano de Fogo."
+          },
+          {
+            "nome": "Explosão Cegante",
+            "descricao": "Ao usar a ação Atacar, pode substituir um ataque por uma explosão de brasas em 4,5 m de raio: criaturas à escolha fazem salvaguarda de Destreza ou sofrem 1d8 + BP de dano de Fogo e ficam Cegas até o início do seu próximo turno (usos iguais ao BP por Descanso Longo)."
+          }
+        ],
+        "descricao": "O calor das forjas dos gigantes do fogo arde dentro de você.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Astúcia do Gigante das Nuvens",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Talento Golpe dos Gigantes",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Destreza ou Carisma em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Fuga Nebulosa",
+            "descricao": "Quando sofrer dano de um ataque visível, pode usar sua Reação para ganhar Resistência àquele dano e teleportar-se até 9 metros para um espaço desocupado visível (usos iguais ao BP por Descanso Longo)."
+          }
+        ],
+        "descricao": "Você herdou a agilidade ilusória dos gigantes das nuvens.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Alma do Gigante da Tempestade",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Talento Golpe dos Gigantes",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Sabedoria em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Resistência Tempestuosa",
+            "descricao": "Você ganha Resistência a dano Elétrico e Trovejante."
+          },
+          {
+            "nome": "Aura de Maelstrom",
+            "descricao": "Com Ação Bônus (usos iguais ao BP por Descanso Longo), você gera uma aura de ventos de 3 m até o início do seu próximo turno: ataques contra você têm Desvantagem e inimigos na aura tratam a área como Terreno Difícil."
+          }
+        ],
+        "descricao": "O poder das tempestades ruge sob seu comando.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Vigor do Gigante da Pedra",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Talento Golpe dos Gigantes",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força, Constituição ou Sabedoria em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Visão das Cavernas",
+            "descricao": "Você ganha Visão no Escuro de 18 metros (ou +9 metros se já possuir)."
+          },
+          {
+            "nome": "Égide de Pedra",
+            "descricao": "Quando sofrer dano, pode usar sua Reação para rolar 1d12 + modificador de Constituição e reduzir o dano sofrido por esse total (usos iguais ao BP por Descanso Longo)."
+          }
+        ],
+        "descricao": "Sua pele e sentidos assumem a firmeza da rocha antiga.",
+        "fonte": "bigby"
+      },
+      {
+        "nome": "Marca do Dragão Aberrante",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Constituição em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Magia Aberrante",
+            "descricao": "Você aprende 1 truque e 1 magia de 1º círculo da lista de Feiticeiro (Constituição como atributo de conjuração). Pode conjurar a magia de 1º círculo 1 vez por Descanso Curto ou Longo sem gastar espaço."
+          }
+        ],
+        "descricao": "Uma marca dracônica instável pulsa em sua pele, concedendo poder arcano bruto.",
+        "fonte": "eberron"
+      },
+      {
+        "nome": "Lâmina Revenante",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, Espécie Elfo",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força ou Destreza em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Maestria de Lâmina Dupla",
+            "descricao": "Enquanto empunhar uma cimitarra de lâmina dupla com as duas mãos, você recebe +1 na CA e a arma ganha a propriedade Acuidade para você."
+          }
+        ],
+        "descricao": "Você domina a técnica ancestral élfica da cimitarra de lâmina dupla.",
+        "fonte": "eberron"
       }
     ],
     "de Estilo de Luta": [

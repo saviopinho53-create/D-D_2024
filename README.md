@@ -2,6 +2,14 @@
 
 Aplicativo web (PWA) para criação e gerenciamento de fichas de **D&D 5.5e (2024)** em português do Brasil, construído sobre a arquitetura modular da Ficha 5.5 com tema azul (`#1d4ed8`), sincronização em nuvem via **Firebase (`didfichas`)**, suporte a **Raça Personalizada** e catálogo expandido de livros oficiais adaptados para 5.5e.
 
+
+### Expansões incluídas
+- **43 espécies oficiais** + **Raça Personalizada** (com escolhas de perícia/instrumento)
+- **38 subclasses extras** distribuídas pelas 12 classes base
+- **499 magias** (391 PHB 2024 + Arcana Unleashed + Tasha + 63 Xanathar + 6 Fizban + 4 Strixhaven + 13 Wildemount/Dunamancia)
+- **103 talentos** (75 PHB 2024 + 28 talentos de Origem e Gerais de Xanathar, Tasha, Fizban, Bigby, Strixhaven e Eberron)
+- **32 antecedentes** (16 PHB 2024 + 16 de Theros, Bigby, Strixhaven, Ravenloft, Eberron, Costa da Espada e Wildemount)
+
 ## Conteúdo Incluído
 
 - **Regra de Precedência**: sempre utiliza a versão oficial mais recente (5.5e / 2024 primeiro) e adapta suplementos legados da 5e para os moldes da 5.5e (subclasses no nível 3, atributos e Talento de Origem no Antecedente, Maestria de Arma, Exaustão e Descanso Longo 2024).

@@ -1,0 +1,72 @@
+{
+  "fonte": "strixhaven",
+  "magias": [
+    {
+      "nome": "Farpas Prateadas",
+      "circulo": 1,
+      "escola": "Encantamento",
+      "tempo_conjuracao": "Reação (quando uma criatura visível a 18 m tem sucesso em ataque, teste ou salvaguarda)",
+      "alcance": "18 metros",
+      "componentes": "V",
+      "duracao": "Instantânea",
+      "descricao": "Você distrai magicamente a criatura ativadora e transforma sua incerteza em sorte para outra. O alvo deve rerrolar o d20 e usar o menor resultado. Você pode então escolher uma criatura diferente a até 18 metros (incluindo você) para ganhar Vantagem no próximo ataque, teste ou salvaguarda que fizer em 1 minuto.",
+      "classes": [
+        "Bardo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Conhecimento Emprestado",
+      "circulo": 2,
+      "escola": "Adivinhação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (um livro de 25 PO)",
+      "duracao": "1 hora",
+      "descricao": "Você acessa o conhecimento dos espíritos do passado. Escolha uma perícia na qual não tenha proficiência; você adquire proficiência nessa perícia pela duração. A magia termina se você a conjurar novamente.",
+      "classes": [
+        "Bardo",
+        "Bruxo",
+        "Clérigo",
+        "Mago"
+      ],
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Passo Cinético",
+      "circulo": 2,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você se move com velocidade dançante: seu deslocamento aumenta em 3 metros, seu movimento não provoca Ataques de Oportunidade e você pode atravessar o espaço de outras criaturas sem custo extra de movimento.",
+      "classes": [
+        "Artífice",
+        "Bardo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "strixhaven"
+    },
+    {
+      "nome": "Vórtice de Dobra",
+      "circulo": 2,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "27 metros",
+      "componentes": "V, S",
+      "duracao": "Instantânea",
+      "descricao": "Você distorce magicamente o espaço ao redor de outra criatura visível no alcance. O alvo faz salvaguarda de Constituição (pode falhar voluntariamente); em uma falha, é teleportado para um espaço desocupado visível em uma superfície sólida ou líquida que o suporte a até 27 metros de você.",
+      "classes": [
+        "Artífice",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "strixhaven",
+      "circulo_superior": "O alcance e a distância de teleporte aumentam em 9 metros para cada círculo acima do 2º."
+    }
+  ]
+}

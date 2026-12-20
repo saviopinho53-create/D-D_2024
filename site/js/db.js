@@ -222,7 +222,14 @@ let _expansaoMagias = null;
 
 // Magias de livros de expansão que não pertencem a uma classe de expansão (a lista
 // de classes vem no campo `classes` de cada magia).
-const MAGIAS_DE_LIVRO = ['arcana-unleashed/magias.json', 'tasha/mago/magias.json'];
+const MAGIAS_DE_LIVRO = [
+  'arcana-unleashed/magias.json',
+  'tasha/mago/magias.json',
+  'expansao/magias_xanathar.json',
+  'expansao/magias_fizban.json',
+  'expansao/magias_strixhaven.json',
+  'expansao/magias_wildemount.json'
+];
 
 /** Fonte (livro de origem) das magias de expansão já carregadas, por nome. */
 const _fonteDasMagias = new Map();

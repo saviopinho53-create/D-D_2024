@@ -1,0 +1,104 @@
+{
+  "fonte": "fizban",
+  "magias": [
+    {
+      "nome": "Gelo Aprisionador de Rime",
+      "circulo": 2,
+      "escola": "Evocação",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "S, M (um frasco de água derretida)",
+      "duracao": "Instantânea",
+      "descricao": "Uma explosão de energia gélida emana de você em um cone de 9 metros. Cada criatura na área faz salvaguarda de Constituição; em uma falha, sofre 3d8 de dano de Frio e fica presa em gelo por 1 minuto (deslocamento 0 até alguém usar uma Ação para quebrar o gelo). Em sucesso, sofre metade e não congela.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "fizban",
+      "circulo_superior": "O dano aumenta em 1d8 para cada círculo acima do 2º."
+    },
+    {
+      "nome": "Travessura de Nathair",
+      "circulo": 2,
+      "escola": "Ilusão",
+      "tempo_conjuracao": "Ação",
+      "alcance": "18 metros",
+      "componentes": "S, M (uma crosta de torta de maçã)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você preenche um cubo de 6 metros com magia feérica e dracônica. No início de cada turno seu, role 1d4 para o efeito aleatório da rodada (cheiro de torta que Enfeitiça, buquês que Cegam, risadas que Incapacitam ou melaço que cria Terreno Difícil). Pode mover o cubo 3 metros no início do turno.",
+      "classes": [
+        "Bardo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "fizban"
+    },
+    {
+      "nome": "Passos de Ashardalon",
+      "circulo": 3,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "V, S",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Chamas dracônicas irrompem sob seus pés: seu deslocamento aumenta em 6 metros, seu movimento não provoca Ataques de Oportunidade e cada criatura ou objeto a até 1,5 metro de onde você passar sofre 1d6 de dano de Fogo (uma vez por turno por criatura).",
+      "classes": [
+        "Artífice",
+        "Feiticeiro",
+        "Guardião",
+        "Mago"
+      ],
+      "fonte": "fizban",
+      "circulo_superior": "O deslocamento extra aumenta em 1,5 metro e o dano em 1d6 para cada círculo acima do 3º."
+    },
+    {
+      "nome": "Lança Psíquica de Raulothim",
+      "circulo": 4,
+      "escola": "Encantamento",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V",
+      "duracao": "Instantânea",
+      "descricao": "Você dispara uma lança brilhante de poder psíquico contra uma criatura visível no alcance (ou cujo nome você conheça, mesmo oculta). O alvo faz salvaguarda de Inteligência; em uma falha, sofre 7d6 de dano Psíquico e fica Incapacitado até o início do seu próximo turno (metade do dano em sucesso).",
+      "classes": [
+        "Bardo",
+        "Bruxo",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "fizban",
+      "circulo_superior": "O dano aumenta em 1d6 para cada círculo acima do 4º."
+    },
+    {
+      "nome": "Escudo de Platina de Fizban",
+      "circulo": 6,
+      "escola": "Abjuração",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "18 metros",
+      "componentes": "V, S, M (uma escama banhada a platina de 500 PO)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você envolve uma criatura visível no alcance em luz prateada protetora: ela ganha Meia Cobertura (+2 CA e salvaguardas de Destreza), Resistência a Ácido, Frio, Fogo, Elétrico e Venenoso, e Evasão em salvaguardas de Destreza. Com Ação Bônus você pode mover o escudo para outro aliado.",
+      "classes": [
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "fizban"
+    },
+    {
+      "nome": "Transformação Dracônica",
+      "circulo": 7,
+      "escola": "Transmutação",
+      "tempo_conjuracao": "Ação Bônus",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (uma estatueta de dragão de 500 PO)",
+      "duracao": "Concentração, até 1 minuto",
+      "descricao": "Você canaliza o poder dos dragões: ganha Percepção às Cegas de 9 metros, asas espectrais com deslocamento de voo de 18 metros e, ao conjurar e com Ação Bônus nos turnos seguintes, exala um cone de 18 metros de energia pura (6d8 de dano de Energia, salvaguarda de Destreza reduz à metade).",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Mago"
+      ],
+      "fonte": "fizban"
+    }
+  ]
+}

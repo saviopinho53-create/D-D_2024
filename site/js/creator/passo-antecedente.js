@@ -3,6 +3,7 @@
 // Extraido de site/js/pages/creator.js sem alteracao de comportamento.
 // ============================================================
 import { abrirModal, toast } from '../utils.js';
+import { seloFonte, ligarSelosFonte } from '../fontes.js';
 import { ANTECEDENTES_ESCOLHAS, configurarSelectsExclusivos, consolidarPericiasProficientes, renderEscolhasTalentoHtml, talentoExigeEscolhas, talentoNumEscolhas } from './comum.js';
 import { renderDistribuicaoInline } from './passo-atributos.js';
 import { dadosCache, personagem } from './wizard.js';
@@ -34,7 +35,7 @@ export function renderStepAntecedente(el) {
       ${antecedentes.map(a => `
         <div class="opcao-card ${personagem.antecedente === a.nome ? 'selecionada' : ''}" data-antecedente="${a.nome}">
           <span class="opcao-check"></span>
-          <div class="opcao-nome">${a.nome}</div>
+          <div class="opcao-nome">${a.nome}${seloFonte(a.fonte)}</div>
           <div class="opcao-resumo">${a.talento?.split('(')[0]?.trim() || ''}</div>
         </div>
       `).join('')}
@@ -42,6 +43,8 @@ export function renderStepAntecedente(el) {
     ${resumoHtml}
     <div id="antecedente-distribuicao" class="mt-2"></div>
   `;
+
+  ligarSelosFonte(el);
 
   // Clicar num card abre popup com detalhes do antecedente
   el.querySelectorAll('[data-antecedente]').forEach(card => {
@@ -276,4 +279,4 @@ function abrirPopupAntecedente(nome) {
     const wizContent = document.getElementById('wizard-content');
     if (wizContent) renderStepAntecedente(wizContent);
   });
-}
+}
