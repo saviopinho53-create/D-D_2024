@@ -1,5 +1,5 @@
 {
-  "total_itens": 82,
+  "total_itens": 103,
   "itens": [
     {
       "nome": "Ácido",
@@ -504,6 +504,173 @@
       "custo": "100 PO",
       "descricao": "Como uma Ação Bônus, você pode usar um frasco de Veneno Básico para revestir uma arma ou até três peças de munição. Uma criatura que sofre dano Perfurante ou Cortante da arma ou munição envenenada sofre 1d4 pontos de dano Venenoso adicional. Uma vez aplicado, o veneno retém a potência por 1 minuto ou até que o dano dele seja causado, o que ocorrer primeiro.",
       "tipo_uso": "consumivel"
+    },
+    {
+      "nome": "Bomba",
+      "peso": "0,5 kg",
+      "custo": "100 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Explosivo (DMG 2024). Com a ação Utilizar, você acende o pavio e arremessa a bomba em um ponto a até 18 metros. Cada criatura em uma Esfera de 1,5 metro de raio centrada nesse ponto faz uma salvaguarda de Destreza CD 12, sofrendo 3d6 de dano Ígneo em caso de falha."
+    },
+    {
+      "nome": "Banana de Dinamite",
+      "peso": "0,5 kg",
+      "custo": "— (Moderna)",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Explosivo (DMG 2024). Com a ação Utilizar, você acende e arremessa em um ponto a até 18 metros. Cada criatura em uma Esfera de 1,5 metro de raio faz uma salvaguarda de Destreza CD 12, sofrendo 3d6 de dano de Força (ou metade em sucesso). Bananas podem ser amarradas juntas (+1d6 por banana adicional, máx. 10d6, raio +1,5 m por banana até 6 m)."
+    },
+    {
+      "nome": "Granada de Fragmentação",
+      "peso": "0,5 kg",
+      "custo": "— (Moderna)",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Explosivo (DMG 2024). Com a ação Utilizar, você puxa o pino e arremessa em um ponto a até 18 metros. Cada criatura em uma Esfera de 6 metros de raio faz uma salvaguarda de Destreza CD 15, sofrendo 5d6 de dano Perfurante em falha ou metade em sucesso."
+    },
+    {
+      "nome": "Granada de Fumaça",
+      "peso": "1 kg",
+      "custo": "50 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Explosivo (DMG 2024). Com a ação Utilizar, você arremessa em um ponto a até 18 metros. Libera uma nuvem de fumaça em uma Esfera de 6 metros de raio por 1 minuto, tornando a área Fortemente Obscurecida. Um vento moderado (16 km/h) a dispersa em 4 rodadas; um vento forte (32 km/h), em 1 rodada."
+    },
+    {
+      "nome": "Lançador de Granadas",
+      "peso": "3,5 kg",
+      "custo": "— (Moderna)",
+      "fonte": "dmg",
+      "descricao": "Equipamento Explosivo (DMG 2024). Permite disparar uma Granada de Fragmentação ou Granada de Fumaça a até 36 metros usando a ação Utilizar."
+    },
+    {
+      "nome": "Barril de Pólvora",
+      "peso": "10 kg",
+      "custo": "250 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Explosivo (DMG 2024). Se incendiado (ou atingido por dano Ígneo), explode em uma Esfera de 3 metros de raio: cada criatura na área faz uma salvaguarda de Destreza CD 12, sofrendo 7d6 de dano Ígneo em falha ou metade em sucesso."
+    },
+    {
+      "nome": "Chifre de Pólvora",
+      "peso": "1 kg",
+      "custo": "35 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Explosivo (DMG 2024). Se incendiado (ou atingido por dano Ígneo), explode em uma Esfera de 3 metros de raio: cada criatura na área faz uma salvaguarda de Destreza CD 12, sofrendo 3d6 de dano Ígneo em falha ou metade em sucesso."
+    },
+    {
+      "nome": "Sangue de Assassino (Veneno)",
+      "peso": "—",
+      "custo": "150 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Ingerido (DMG 2024). A criatura que ingerir faz uma salvaguarda de Constituição CD 10. Em falha, sofre 1d12 de dano Venenoso e fica Envenenada por 24 horas. Em sucesso, sofre metade do dano e não fica Envenenada."
+    },
+    {
+      "nome": "Fumaça de Othur Queimado (Veneno)",
+      "peso": "—",
+      "custo": "500 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Inalado (DMG 2024). A criatura que inalar faz uma salvaguarda de Constituição CD 13, sofrendo 3d6 de dano Venenoso em falha e repetindo a salvaguarda no início de cada turno (1d6 de dano Venenoso por falha) até acumular três sucessos."
+    },
+    {
+      "nome": "Muco de Verme da Carcaça (Veneno)",
+      "peso": "—",
+      "custo": "200 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno de Contato (DMG 2024). A criatura exposta faz uma salvaguarda de Constituição CD 13 ou fica Envenenada por 1 minuto. Enquanto Envenenada desta forma, fica Paralisada. Pode repetir a salvaguarda ao final de cada turno."
+    },
+    {
+      "nome": "Essência de Éter (Veneno)",
+      "peso": "—",
+      "custo": "300 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Inalado (DMG 2024). A criatura que inalar faz uma salvaguarda de Constituição CD 15 ou fica Envenenada por 8 horas e Inconsciente enquanto Envenenada. Acorda se sofrer dano ou se outra criatura usar uma ação para sacudi-la."
+    },
+    {
+      "nome": "Ferrão de Lolth (Veneno)",
+      "peso": "—",
+      "custo": "200 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno de Ferimento (DMG 2024). A criatura atingida faz uma salvaguarda de Constituição CD 13 ou fica Envenenada por 1 hora. Se falhar por 5 ou mais, fica também Inconsciente enquanto Envenenada (acorda se sofrer dano ou for sacudida)."
+    },
+    {
+      "nome": "Malícia (Veneno)",
+      "peso": "—",
+      "custo": "250 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Inalado (DMG 2024). A criatura que inalar faz uma salvaguarda de Constituição CD 15 ou fica Envenenada por 1 hora. Enquanto Envenenada desta forma, a criatura também fica Cega."
+    },
+    {
+      "nome": "Lágrimas da Meia-Noite (Veneno)",
+      "peso": "—",
+      "custo": "1.500 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Ingerido (DMG 2024). Não causa efeito até o badalar da meia-noite. Se não tiver sido neutralizado antes, a criatura faz uma salvaguarda de Constituição CD 17, sofrendo 9d6 de dano Venenoso em falha ou metade em sucesso."
+    },
+    {
+      "nome": "Óleo de Taggit (Veneno)",
+      "peso": "—",
+      "custo": "400 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno de Contato (DMG 2024). A criatura exposta faz uma salvaguarda de Constituição CD 13 ou fica Envenenada por 24 horas e Inconsciente enquanto Envenenada. Acorda se sofrer dano."
+    },
+    {
+      "nome": "Tintura Pálida (Veneno)",
+      "peso": "—",
+      "custo": "250 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Ingerido (DMG 2024). A criatura faz uma salvaguarda de Constituição CD 16 ou sofre 1d6 de dano Venenoso e fica Envenenada. A cada 24 horas, repete a salvaguarda; em falha, sofre 1d6 de dano Venenoso (reduzindo PV máx. igualmente) até acumular 7 sucessos ou ser curada."
+    },
+    {
+      "nome": "Veneno de Verme Púrpura (Veneno)",
+      "peso": "—",
+      "custo": "2.000 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno de Ferimento (DMG 2024). A criatura atingida faz uma salvaguarda de Constituição CD 21, sofrendo 10d6 de dano Venenoso em falha ou metade em sucesso."
+    },
+    {
+      "nome": "Veneno de Serpente (Veneno)",
+      "peso": "—",
+      "custo": "200 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno de Ferimento (DMG 2024). A criatura atingida faz uma salvaguarda de Constituição CD 11, sofrendo 3d6 de dano Venenoso em falha ou metade em sucesso."
+    },
+    {
+      "nome": "Torpor (Veneno)",
+      "peso": "—",
+      "custo": "600 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Ingerido (DMG 2024). A criatura faz uma salvaguarda de Constituição CD 15 ou fica Envenenada por 4d6 horas. Enquanto Envenenada desta forma, a criatura fica Incapacitada."
+    },
+    {
+      "nome": "Soro da Verdade (Veneno)",
+      "peso": "—",
+      "custo": "150 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno Ingerido (DMG 2024). A criatura faz uma salvaguarda de Constituição CD 11 ou fica Envenenada por 1 hora. Enquanto Envenenada desta forma, não pode mentir intencionalmente (pode permanecer em silêncio ou ser evasiva)."
+    },
+    {
+      "nome": "Veneno de Serpe (Veneno)",
+      "peso": "—",
+      "custo": "1.200 PO",
+      "tipo_uso": "consumivel",
+      "fonte": "dmg",
+      "descricao": "Veneno de Ferimento (DMG 2024). A criatura atingida faz uma salvaguarda de Constituição CD 14, sofrendo 7d6 de dano Venenoso em falha ou metade em sucesso."
     }
   ],
   "municao": [
@@ -541,6 +708,27 @@
       "armazenamento": "Estojo",
       "peso": "750 g",
       "custo": "1 PO"
+    },
+    {
+      "tipo": "Balas, Arma Moderna",
+      "quantidade": "10",
+      "armazenamento": "Algibeira",
+      "peso": "0,5 kg",
+      "custo": "— (Moderna)"
+    },
+    {
+      "tipo": "Cartuchos de Espingarda",
+      "quantidade": "10",
+      "armazenamento": "Algibeira",
+      "peso": "0,5 kg",
+      "custo": "— (Moderna)"
+    },
+    {
+      "tipo": "Célula de Energia",
+      "quantidade": "1",
+      "armazenamento": "Algibeira",
+      "peso": "0,25 kg",
+      "custo": "— (Futurista)"
     }
   ],
   "focos": [

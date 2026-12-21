@@ -9,6 +9,7 @@ import { atributoEfetivo } from '../regras-atributos.js';
 import { aplicarDescansoRecursos, aplicarRecuperacaoInformada, itensComRecuperacaoPendente } from '../regras-recursos-itens.js';
 import { restaurarRecursosTalentos } from '../regras-cobertura.js';
 import { descansoCurtoArtifice, descansoLongoArtifice } from '../regras-artifice.js';
+import { descansoCurtoSubclasses, descansoLongoSubclasses } from '../regras-recursos-subclasse.js';
 import { descansoCancao } from '../regras-lamina-cantante.js';
 import { descansoCurtoLaminaMaldita, descansoLongoLaminaMaldita, encerrarMaldicaoSeIncapacitado } from '../regras-lamina-maldita.js';
 import { removerItensExpirados } from '../regras-itens-temporarios.js';
@@ -656,6 +657,7 @@ export function setupEventosDescanso() {
     // Usos de itens que voltam no Descanso Curto; cargas não voltam.
     aplicarDescansoRecursos(char, 'curto');
     descansoCurtoArtifice(char);
+    descansoCurtoSubclasses(char);
     descansoCancao(char);
     descansoCurtoLaminaMaldita(char);
 
@@ -1054,6 +1056,7 @@ export function setupEventosDescanso() {
     const _expirados = removerItensExpirados(char, 'descanso_longo');
     if (_expirados.length) toast(`Desapareceram: ${_expirados.join(', ')}`, 'info');
     descansoLongoArtifice(char);
+    descansoLongoSubclasses(char);
     descansoCancao(char);
     descansoLongoLaminaMaldita(char);
     // Alquimista: os elixires do descanso anterior já sumiram (removerItensExpirados, acima); nascem os novos.

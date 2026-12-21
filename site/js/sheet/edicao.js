@@ -2,7 +2,7 @@
 // Modal de edicao da ficha e subida de nivel
 // Extraido de site/js/pages/sheet.js sem alteracao de comportamento.
 // ============================================================
-import { ATRIBUTOS_KEYS, ATRIBUTOS_NOMES, IDIOMAS_COMUNS, IDIOMAS_RAROS, PERICIAS, POINT_BUY_CUSTOS, POINT_BUY_TOTAL, STANDARD_ARRAY } from '../dados-classes.js';
+import { ATRIBUTOS_KEYS, ATRIBUTOS_NOMES, IDIOMAS_COMUNS, IDIOMAS_RAROS, IDIOMAS_CENARIOS, PERICIAS, POINT_BUY_CUSTOS, POINT_BUY_TOTAL, STANDARD_ARRAY } from '../dados-classes.js';
 import { TETO_ATRIBUTO_MANUAL, atributosAcimaDoTeto, validarAtributosEditados, validarAtributosManuais, validarListaUnica } from '../ficha-edicao-validacoes.js';
 import { aplicarEdicao, consolidarEdicoesAtributos, deltaManualAtributos, registrarAjusteManualAtributos, reverterEdicao } from '../ficha-edicoes.js';
 import { abrirLevelUpCards } from '../levelup-ui.js';
@@ -194,15 +194,17 @@ export function abrirModalEdicaoFicha(secaoInicial = 'atributos') {
       // catalogo nao cobre (ex.: escolhido por uma caracteristica, ou
       // homebrew) -- para nao sumir da tela um idioma que so existe
       // porque o jogador o tinha antes.
-      const catalogo = new Set([...IDIOMAS_COMUNS, ...IDIOMAS_RAROS]);
+      const catalogo = new Set([...IDIOMAS_COMUNS, ...IDIOMAS_RAROS, ...IDIOMAS_CENARIOS]);
       const extrasJaSalvos = propostaIdiomas.filter(i => !catalogo.has(i));
       const caixaIdioma = nome => `<label class="form-check" style="justify-content:flex-start;margin:0 0 6px"><input type="checkbox" data-edicao-idioma-toggle="${escHtml(nome)}" ${propostaIdiomas.includes(nome) ? 'checked' : ''}> ${escHtml(nome)}</label>`;
       return navegacao + `
         <div class="info-box info" style="font-size:0.8rem;margin-bottom:10px">Marque ou desmarque livremente -- não há limite de idiomas aqui.</div>
         <div class="section-divider" style="margin-top:0"><span>Idiomas Comuns</span></div>
         <div>${IDIOMAS_COMUNS.map(caixaIdioma).join('')}</div>
-        <div class="section-divider"><span>Idiomas Raros</span></div>
+        <div class="section-divider"><span>Idiomas Raros (Não Comuns)</span></div>
         <div>${IDIOMAS_RAROS.map(caixaIdioma).join('')}</div>
+        <div class="section-divider"><span>Dialetos &amp; Idiomas de Cenários</span></div>
+        <div>${IDIOMAS_CENARIOS.map(caixaIdioma).join('')}</div>
         ${extrasJaSalvos.length > 0 ? `
         <div class="section-divider"><span>Outros já na ficha</span></div>
         <div>${extrasJaSalvos.map(caixaIdioma).join('')}</div>` : ''}

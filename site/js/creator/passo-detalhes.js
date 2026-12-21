@@ -2,7 +2,7 @@
 // Passo 7: detalhes pessoais e idiomas
 // Extraido de site/js/pages/creator.js sem alteracao de comportamento.
 // ============================================================
-import { ATRIBUTOS_NOMES, CLASSES_INFO, IDIOMAS_COMUNS } from '../dados-classes.js';
+import { ATRIBUTOS_NOMES, CLASSES_INFO, IDIOMAS_COMUNS, IDIOMAS_RAROS, IDIOMAS_CENARIOS } from '../dados-classes.js';
 import { calcMod, calcPVNivel1, descreverCapacidadeCarga, escHtml, getTamanho, processarImagemArquivo, toast } from '../utils.js';
 import { tamanhoParaCarga } from '../regras-carga.js';
 import { dadosCache, personagem } from './wizard.js';
@@ -23,7 +23,7 @@ export function obterRegraIdiomasAtual() {
 
   const obrigatorios = new Set(['Comum']);
   let maxAdicionais = antecedente ? 2 : 0;
-  let opcoes = new Set(IDIOMAS_COMUNS_2024.filter(i => i !== 'Comum'));
+  let opcoes = new Set([...IDIOMAS_COMUNS_2024, ...IDIOMAS_RAROS, ...IDIOMAS_CENARIOS].filter(i => i !== 'Comum'));
 
   // Extensível por dados: se no futuro os JSONs tiverem campos de idiomas, esta função já suporta
   const aplicarConfig = (obj) => {
@@ -203,19 +203,41 @@ export function renderStepDetalhes(el) {
     <div class="card mb-2">
       <div class="card-header"><h3>Idiomas</h3></div>
       <div class="info-box info" style="font-size:0.85rem">
-        Regra validada pelo Livro do Jogador 2024: idiomas da origem (Comum + adicionais).
+        Idiomas da origem (Comum + adicionais). Inclui Idiomas Comuns, Raros (Não Comuns) e dialetos/cenários dos suplementos.
         <div id="det-idiomas-contador" style="margin-top:4px">Selecionados: <strong>${personagem.idiomas.filter(i => !obrigatoriosIdiomasSet.has(i)).length}/${regraIdiomas.maxAdicionais}</strong></div>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px" id="det-idiomas-grid">
-        ${[...regraIdiomas.obrigatorios, ...regraIdiomas.opcoes].map(idioma => {
-          const selecionado = personagem.idiomas.includes(idioma);
-          const ehObrigatorio = obrigatoriosIdiomasSet.has(idioma);
-          const atingiuLimite = personagem.idiomas.filter(i => !obrigatoriosIdiomasSet.has(i)).length >= regraIdiomas.maxAdicionais;
+      <div id="det-idiomas-grid" style="margin-top:8px">
+        ${(() => {
+          const renderCheck = (idioma) => {
+            const selecionado = personagem.idiomas.includes(idioma);
+            const ehObrigatorio = obrigatoriosIdiomasSet.has(idioma);
+            const atingiuLimite = personagem.idiomas.filter(i => !obrigatoriosIdiomasSet.has(i)).length >= regraIdiomas.maxAdicionais;
+            return `
+              <label class="form-check" style="min-width:160px;${ehObrigatorio ? 'opacity:0.6' : ''}">
+                <input type="checkbox" data-idioma="${escHtml(idioma)}" ${selecionado ? 'checked' : ''} ${ehObrigatorio ? 'disabled' : ''} ${(!ehObrigatorio && !selecionado && atingiuLimite) ? 'disabled' : ''}> ${escHtml(idioma)}
+              </label>`;
+          };
+          const todosDisponiveis = new Set([...regraIdiomas.obrigatorios, ...regraIdiomas.opcoes]);
+          const comunsLista = [...regraIdiomas.obrigatorios, ...IDIOMAS_COMUNS_2024.filter(i => todosDisponiveis.has(i) && !obrigatoriosIdiomasSet.has(i))];
+          const rarosLista = IDIOMAS_RAROS.filter(i => todosDisponiveis.has(i) && !obrigatoriosIdiomasSet.has(i));
+          const cenariosLista = IDIOMAS_CENARIOS.filter(i => todosDisponiveis.has(i) && !obrigatoriosIdiomasSet.has(i));
+          const usados = new Set([...comunsLista, ...rarosLista, ...cenariosLista]);
+          const outrosLista = [...todosDisponiveis].filter(i => !usados.has(i));
           return `
-            <label class="form-check" style="min-width:160px;${ehObrigatorio ? 'opacity:0.6' : ''}">
-              <input type="checkbox" data-idioma="${escHtml(idioma)}" ${selecionado ? 'checked' : ''} ${ehObrigatorio ? 'disabled' : ''} ${(!ehObrigatorio && !selecionado && atingiuLimite) ? 'disabled' : ''}> ${escHtml(idioma)}
-            </label>`;
-        }).join('')}
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.04em;margin:4px 0 6px">Idiomas Comuns</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">${comunsLista.map(renderCheck).join('')}</div>
+            ${rarosLista.length ? `
+              <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.04em;margin:8px 0 6px">Idiomas Raros (Não Comuns)</div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">${rarosLista.map(renderCheck).join('')}</div>
+            ` : ''}
+            ${(cenariosLista.length || outrosLista.length) ? `
+              <details style="margin-top:6px">
+                <summary style="cursor:pointer;font-size:0.8rem;font-weight:600;color:var(--primary);padding:4px 0">Dialetos &amp; Idiomas de Cenários (${cenariosLista.length + outrosLista.length})</summary>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${[...cenariosLista, ...outrosLista].map(renderCheck).join('')}</div>
+              </details>
+            ` : ''}
+          `;
+        })()}
       </div>
     </div>
 

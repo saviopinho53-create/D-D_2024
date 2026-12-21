@@ -1,0 +1,4172 @@
+{
+  "fonte": "Suplementos D&D 5.5e (Tasha, Fizban, Bigby, Tal'Dorei, Wildemount, Strixhaven, Eberron, Ravenloft)",
+  "total_itens": 86,
+  "itens": [
+    {
+      "id": "ferramenta-multifuncional-1-2-ou-3",
+      "nome": "Ferramenta Multifuncional +1, +2 ou +3",
+      "nome_en": "All-Purpose Tool",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Artífice",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Artífice)",
+      "amaldicoado": false,
+      "descricao": "Esta simples chave de fenda pode se transformar com uma Ação em qualquer tipo de Ferramenta de Artesão, com a qual você tem proficiência enquanto a segura. Enquanto a segura, você recebe um bônus de +1, +2 ou +3 (conforme a raridade) nas jogadas de ataque de magia e na CD de salvaguarda das suas magias de Artífice.\n\nCom uma Ação, você pode escolher um truque de qualquer lista de classe que você não conheça. Pelas próximas 8 horas, você conhece esse truque e ele conta como um truque de Artífice para você. Uma vez usada, esta propriedade não pode ser usada novamente até o próximo amanhecer.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "ferramenta-multifuncional-mais-1",
+          "nome": "Ferramenta Multifuncional +1",
+          "nome_en": "All-Purpose Tool, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ferramenta-multifuncional-mais-2",
+          "nome": "Ferramenta Multifuncional +2",
+          "nome_en": "All-Purpose Tool, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ferramenta-multifuncional-mais-3",
+          "nome": "Ferramenta Multifuncional +3",
+          "nome_en": "All-Purpose Tool, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 3
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "amuleto-do-devoto-1-2-ou-3",
+      "nome": "Amuleto do Devoto +1, +2 ou +3",
+      "nome_en": "Amulet of the Devout",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Clérigo ou Paladino",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Clérigo ou Paladino)",
+      "amaldicoado": false,
+      "descricao": "Este amuleto ostenta o símbolo de uma divindade. Enquanto o usa, você recebe um bônus de +1, +2 ou +3 (conforme a raridade) nas jogadas de ataque de magia e na CD de salvaguarda das suas magias. Você pode usar o amuleto como Foco de Conjuração.\n\nAlém disso, enquanto estiver sintonizado a ele, você pode usar seu Canalizar Divindade uma vez sem gastar um uso da característica. Esta propriedade só pode ser usada novamente ao amanhecer.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "amuleto-do-devoto-mais-1",
+          "nome": "Amuleto do Devoto +1",
+          "nome_en": "Amulet of the Devout, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "amuleto-do-devoto-mais-2",
+          "nome": "Amuleto do Devoto +2",
+          "nome_en": "Amulet of the Devout, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "amuleto-do-devoto-mais-3",
+          "nome": "Amuleto do Devoto +3",
+          "nome_en": "Amulet of the Devout, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 3
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "grimorio-arcano-1-2-ou-3",
+      "nome": "Grimório Arcano +1, +2 ou +3",
+      "nome_en": "Arcane Grimoire",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Mago",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Mago)",
+      "amaldicoado": false,
+      "descricao": "Enquanto segura este grimório encadernado em couro, você pode usá-lo como Foco de Conjuração para suas magias de Mago e recebe um bônus de +1, +2 ou +3 (conforme a raridade) nas jogadas de ataque de magia e na CD de salvaguarda das suas magias de Mago.\n\nVocê pode usar este livro como seu grimório. Além disso, quando usa sua característica Recuperação Arcana, você pode aumentar em 1 o número de níveis de espaço de magia recuperados.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "grimorio-arcano-mais-1",
+          "nome": "Grimório Arcano +1",
+          "nome_en": "Arcane Grimoire, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "grimorio-arcano-mais-2",
+          "nome": "Grimório Arcano +2",
+          "nome_en": "Arcane Grimoire, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "grimorio-arcano-mais-3",
+          "nome": "Grimório Arcano +3",
+          "nome_en": "Arcane Grimoire, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 3
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "frasco-poco-de-sangue-1-2-ou-3",
+      "nome": "Frasco Poço de Sangue +1, +2 ou +3",
+      "nome_en": "Bloodwell Vial",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Feiticeiro",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Feiticeiro)",
+      "amaldicoado": false,
+      "descricao": "Para sintonizar-se a este frasco, você deve colocar algumas gotas do seu sangue dentro dele. Ele pode ser usado como Foco de Conjuração para suas magias de Feiticeiro e concede um bônus de +1, +2 ou +3 (conforme a raridade) nas jogadas de ataque de magia e na CD de salvaguarda das suas magias de Feiticeiro.\n\nAlém disso, quando você rola qualquer Dado de Vida para recuperar Pontos de Vida enquanto carrega o frasco, você pode recuperar 5 Pontos de Feitiçaria. Esta propriedade não pode ser usada novamente até o próximo amanhecer.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "frasco-poco-de-sangue-mais-1",
+          "nome": "Frasco Poço de Sangue +1",
+          "nome_en": "Bloodwell Vial, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "frasco-poco-de-sangue-mais-2",
+          "nome": "Frasco Poço de Sangue +2",
+          "nome_en": "Bloodwell Vial, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "frasco-poco-de-sangue-mais-3",
+          "nome": "Frasco Poço de Sangue +3",
+          "nome_en": "Bloodwell Vial, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 3
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "cinto-de-couro-de-dragao-1-2-ou-3",
+      "nome": "Cinto de Couro de Dragão +1, +2 ou +3",
+      "nome_en": "Dragonhide Belt",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Monge",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Monge)",
+      "amaldicoado": false,
+      "descricao": "Este cinto finamente trabalhado é feito de couro de dragão. Enquanto o usa, você recebe um bônus de +1, +2 ou +3 (conforme a raridade) na CD de salvaguarda das suas características de Monge (Pontos de Foco/Ki).\n\nAlém disso, você pode usar uma Ação para recuperar Pontos de Foco iguais a uma rolagem do seu dado de Artes Marciais. Você não pode usar esta ação novamente até o próximo amanhecer.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "cinto-de-couro-de-dragao-mais-1",
+          "nome": "Cinto de Couro de Dragão +1",
+          "nome_en": "Dragonhide Belt, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "cinto-de-couro-de-dragao-mais-2",
+          "nome": "Cinto de Couro de Dragão +2",
+          "nome_en": "Dragonhide Belt, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "cinto-de-couro-de-dragao-mais-3",
+          "nome": "Cinto de Couro de Dragão +3",
+          "nome_en": "Dragonhide Belt, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "foice-lunar-1-2-ou-3",
+      "nome": "Foice Lunar +1, +2 ou +3",
+      "nome_en": "Moon Sickle",
+      "tipo": "Arma",
+      "subtipo": "Foice Curta",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Druida ou Guardião",
+      "linha_tipo": "Arma (Foice Curta), Raridade Variável (Requer Sintonização por um Druida ou Guardião)",
+      "amaldicoado": false,
+      "descricao": "Esta foice prateada brilha suavemente sob o luar. Enquanto segura esta arma mágica, você recebe um bônus de +1, +2 ou +3 (conforme a raridade) nas jogadas de ataque e dano feitas com ela, bem como nas jogadas de ataque de magia e na CD de salvaguarda das suas magias de Druida e Guardião. Você pode usá-la como Foco de Conjuração.\n\nQuando você conjura uma magia que restaura Pontos de Vida, você pode rolar 1d4 e adicionar o resultado aos Pontos de Vida restaurados.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "foice-lunar-mais-1",
+          "nome": "Foice Lunar +1",
+          "nome_en": "Moon Sickle, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "foice-lunar-mais-2",
+          "nome": "Foice Lunar +2",
+          "nome_en": "Moon Sickle, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "foice-lunar-mais-3",
+          "nome": "Foice Lunar +3",
+          "nome_en": "Moon Sickle, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "ataque_magia",
+              "valor": 3
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Foice Curta"
+        ]
+      }
+    },
+    {
+      "id": "tambor-do-ritmista-1-2-ou-3",
+      "nome": "Tambor do Ritmista +1, +2 ou +3",
+      "nome_en": "Rhythm-Maker's Drum",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Bardo",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Bardo)",
+      "amaldicoado": false,
+      "descricao": "Enquanto segura este tambor, você recebe um bônus de +1, +2 ou +3 (conforme a raridade) nas jogadas de ataque de magia e na CD de salvaguarda das suas magias de Bardo. Você pode usá-lo como Foco de Conjuração.\n\nCom uma Ação, você pode tocar o tambor para recuperar um uso da sua característica Inspiração de Bardo. Esta propriedade não pode ser usada novamente até o próximo amanhecer.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "tambor-do-ritmista-mais-1",
+          "nome": "Tambor do Ritmista +1",
+          "nome_en": "Rhythm-Maker's Drum, +1",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "tambor-do-ritmista-mais-2",
+          "nome": "Tambor do Ritmista +2",
+          "nome_en": "Rhythm-Maker's Drum, +2",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "tambor-do-ritmista-mais-3",
+          "nome": "Tambor do Ritmista +3",
+          "nome_en": "Rhythm-Maker's Drum, +3",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 3
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-garra-mistica",
+      "nome": "Tatuagem de Garra Mística",
+      "nome_en": "Eldritch Claw Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Incomum (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Tatuagem mágica aplicada por uma agulha encantada. Seus ataques desarmados são considerados mágicos e recebem um bônus de +1 nas jogadas de ataque e de dano.\n\nGolpe Místico: Com uma Ação Bônus, você empodera a tatuagem por 1 minuto. Durante esse tempo, cada um dos seus ataques corpo a corpo com arma ou ataque desarmado tem alcance de 4,5 metros e causa 1d6 de dano de Força adicional em um acerto. Uma vez usada, esta propriedade não pode ser usada novamente até o próximo amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-barreira",
+      "nome": "Tatuagem de Barreira",
+      "nome_en": "Barrier Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Tatuagem mágica que protege sua pele quando você não está usando armadura. Enquanto não vestir armadura, sua CA base torna-se:\n• Incomum: 12 + modificador de Destreza.\n• Rara: 15 + modificador de Destreza (máximo +2).\n• Muito Rara: 18.\n\nVocê pode usar um escudo e ainda obter este benefício.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "tatuagem-de-barreira-incomum",
+          "nome": "Tatuagem de Barreira (CA 12 + Des)",
+          "nome_en": "Barrier Tattoo (Uncommon)",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "tatuagem-de-barreira-rara",
+          "nome": "Tatuagem de Barreira (CA 15 + Des máx. 2)",
+          "nome_en": "Barrier Tattoo (Rare)",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "tatuagem-de-barreira-muito-rara",
+          "nome": "Tatuagem de Barreira (CA 18)",
+          "nome_en": "Barrier Tattoo (Very Rare)",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-garra-enroscada",
+      "nome": "Tatuagem de Garra Enroscada",
+      "nome_en": "Coiling Grasp Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Incomum (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Com uma Ação, você faz gavinhas de tinta se estenderem da tatuagem contra uma criatura a até 4,5 metros. O alvo deve fazer uma salvaguarda de Força CD 14. Em falha, sofre 3d6 de dano de Força e fica Agarrado por você (CD 14 de Força/Atletismo ou Acrobacia para escapar).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-da-marca-do-pendor-das-sombras",
+      "nome": "Tatuagem da Marca do Pendor das Sombras",
+      "nome_en": "Shadowfell Brand Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Você recebe Visão no Escuro de 18 metros e Vantagem em testes de Destreza (Furtividade).\n\nDefesa Sombria: Quando você sofre dano, pode usar sua Reação para se tornar insubstancial por um instante, reduzindo o dano pela metade. Uma vez usada, esta reação só pode ser usada novamente ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-passo-fantasma",
+      "nome": "Tatuagem de Passo Fantasma",
+      "nome_en": "Ghost Step Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "A tatuagem tem 3 cargas e recupera todas diariamente ao amanhecer. Com uma Ação Bônus, você pode gastar 1 carga para se tornar incorpóreo até o final do seu próximo turno: você tem Resistência a dano Contundente, Perfurante e Cortante de ataques não mágicos, não pode ser Agarrado nem Contido e pode atravessar criaturas e objetos sólidos como terreno difícil.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "3",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-absorcao",
+      "nome": "Tatuagem de Absorção",
+      "nome_en": "Absorbing Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Associada a um tipo de dano específico (Ácido, Elétrico, Frio, Ígneo, Necrótico, Psíquico, Radiante, Trovejante ou Venenoso). Você tem Resistência a esse tipo de dano. Além disso, 1x por dia (ao amanhecer), quando sofre dano desse tipo, você pode usar sua Reação para ganhar Imunidade contra aquele dano e recuperar Pontos de Vida iguais à metade do dano que teria sofrido.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-furia-sangrenta",
+      "nome": "Tatuagem de Fúria Sangrenta",
+      "nome_en": "Blood Fury Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "A tatuagem tem 10 cargas e recupera todas diariamente ao amanhecer.\n• Golpe Sanguinário: Ao acertar uma criatura com uma jogada de ataque, você pode gastar 1 carga para causar 4d6 de dano Necrótico adicional e recuperar Pontos de Vida iguais ao dano Necrótico causado.\n• Retaliação: Quando uma criatura visível causa dano a você, você pode usar sua Reação e gastar 1 carga para fazer um ataque corpo a corpo contra ela com Vantagem.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 10,
+          "recupera": "10",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-do-iluminador",
+      "nome": "Tatuagem do Iluminador",
+      "nome_en": "Illuminator's Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Comum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Comum (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Você pode escrever com a ponta do dedo como se fosse uma caneta que nunca fica sem tinta. Com uma Ação, você pode tocar um texto de até 1 página e torná-lo invisível para todos exceto você e criaturas que você escolher, por 24 horas.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-mascara",
+      "nome": "Tatuagem de Máscara",
+      "nome_en": "Masquerade Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Comum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Comum (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Com uma Ação Bônus, você pode alterar a aparência, cor e posição desta tatuagem em seu corpo. Com uma Ação, você pode conjurar Disfarçar-se (CD 13 para investigar), 1x por dia ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "tatuagem-de-magia-inscrita",
+      "nome": "Tatuagem de Magia Inscrita",
+      "nome_en": "Spellwrought Tattoo",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável",
+      "amaldicoado": false,
+      "descricao": "Contém uma única magia (truque até 5º círculo, conforme a raridade: Comum para truque/1º, Incomum para 2º/3º, Rara para 4º/5º). Você pode conjurar a magia inscrita sem precisar de componentes materiais. Após conjurada, a tatuagem desaparece da sua pele.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "tatuagem-magia-inscrita-comum",
+          "nome": "Tatuagem de Magia Inscrita (Truque ou 1º círculo)",
+          "nome_en": "Spellwrought Tattoo (Cantrip/1st)",
+          "raridade": "Comum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Comum",
+            "requer_sintonizacao": false
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "tatuagem-magia-inscrita-incomum",
+          "nome": "Tatuagem de Magia Inscrita (2º ou 3º círculo)",
+          "nome_en": "Spellwrought Tattoo (2nd/3rd)",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": false
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "tatuagem-magia-inscrita-rara",
+          "nome": "Tatuagem de Magia Inscrita (4º ou 5º círculo)",
+          "nome_en": "Spellwrought Tattoo (4th/5th)",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": false
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "fragmento-da-agrestia-das-fadas",
+      "nome": "Fragmento da Agrestia das Fadas",
+      "nome_en": "Feywild Shard",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Feiticeiro",
+      "linha_tipo": "Item Maravilhoso, Incomum (Requer Sintonização por um Feiticeiro)",
+      "amaldicoado": false,
+      "descricao": "Este cristal quente pulsa com magia feérica e pode ser usado como Foco de Conjuração por um Feiticeiro. Sempre que você usa uma opção de Metamagia em uma magia enquanto segura ou veste este fragmento, você pode rolar na tabela de Surto de Magia Selvagem. Se o resultado for uma magia, ela não requer Concentração.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "fragmento-do-pendor-das-sombras",
+      "nome": "Fragmento do Pendor das Sombras",
+      "nome_en": "Shadowfell Shard",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Feiticeiro",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização por um Feiticeiro)",
+      "amaldicoado": false,
+      "descricao": "Este cristal frio e sombrio serve como Foco de Conjuração para um Feiticeiro. Quando você usa Metamagia em uma magia, pode amaldiçoar uma criatura visível a até 9 metros: escolha um atributo; o alvo tem Desvantagem em testes de atributo e salvaguardas daquele atributo até o fim do seu próximo turno.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "fragmento-de-essencia-elemental",
+      "nome": "Fragmento de Essência Elemental",
+      "nome_en": "Elemental Essence Shard",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Feiticeiro",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização por um Feiticeiro)",
+      "amaldicoado": false,
+      "descricao": "Cristal associado a Ar, Terra, Fogo ou Água (Foco de Conjuração para Feiticeiro). Quando você usa Metamagia em uma magia, ativa um efeito elemental:\n• Ar: Voa até 18 metros sem provocar ataques de oportunidade.\n• Terra: Ganha Resistência a um tipo de dano até o início do seu próximo turno.\n• Fogo: Um alvo afetado pela magia sofre 2d10 de dano Ígneo adicional.\n• Água: Uma criatura visível a até 18 metros faz salvaguarda de Força contra sua CD ou sofre 2d6 de dano Frio e cai Caída.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "fragmento-do-reino-distante",
+      "nome": "Fragmento do Reino Distante",
+      "nome_en": "Far Realm Shard",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Feiticeiro",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização por um Feiticeiro)",
+      "amaldicoado": false,
+      "descricao": "Foco de Conjuração para Feiticeiro. Quando você usa Metamagia em uma magia, um tentáculo etéreo emerge de você contra uma criatura a até 9 metros: o alvo faz uma salvaguarda de Carisma contra sua CD de magia, sofrendo 3d6 de dano Psíquico e ficando Amedrontado até o fim do seu próximo turno em falha.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "ramo-de-sinos",
+      "nome": "Ramo de Sinos",
+      "nome_en": "Bell Branch",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Druida ou Bruxo",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização por um Druida ou Bruxo)",
+      "amaldicoado": false,
+      "descricao": "Foco de Conjuração para Druida ou Bruxo com 3 cargas (recupera 1d3 ao amanhecer). Brilha suavemente a até 18 metros de aberrações, celestiais, construtos, elementais, fadas, ínferos ou mortos-vivos. Você pode gastar 1 carga para conjurar Detectar o Bem e o Mal ou Proteção contra o Bem e o Mal.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "1d3",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "lira-da-construcao",
+      "nome": "Lira da Construção",
+      "nome_en": "Lyre of Building",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Bardo",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização por um Bardo)",
+      "amaldicoado": false,
+      "descricao": "Enquanto segura esta lira, você pode usar uma Ação para tocá-la e conjurar Consertar. Você também pode conjurar Fabricar, Mover Terra, Moldar Rochas ou Invocar Construto (1x cada por dia ao amanhecer). Além disso, você pode usar sua Reação ao ver um objeto ou estrutura sofrer dano para torná-lo imune a esse dano até o início do seu próximo turno.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "tasha",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "arma-da-furia-do-dragao",
+      "nome": "Arma da Fúria do Dragão",
+      "nome_en": "Dragon's Wrath Weapon",
+      "tipo": "Arma",
+      "subtipo": "Qualquer Arma Simples ou Marcial",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Qualquer Arma Simples ou Marcial), Raridade Variável (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Esta arma absorveu o poder do tesouro de um dragão e evolui em 4 estágios (Adormecida, Agitada, Desperta e Ascendente):\n• Adormecida (Incomum): Em um 20 natural, causa 5 de dano do tipo do sopro do dragão a cada criatura a até 1,5 m do alvo.\n• Agitada (Rara): +1 ataque e dano, +1d6 de dano elemental por acerto.\n• Desperta (Muito Rara): +2 ataque e dano, +2d6 de dano elemental; 1x/dia, Cone de 9 m causando 8d6 de dano elemental (Des CD 16).\n• Ascendente (Lendária): +3 ataque e dano, +3d6 de dano elemental; Cone de 18 m causando 12d6 de dano elemental (Des CD 18).",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "arma-furia-dragao-adormecida",
+          "nome": "Arma da Fúria do Dragão (Adormecida)",
+          "nome_en": "Dragon's Wrath Weapon (Slumbering)",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "arma-furia-dragao-agitada",
+          "nome": "Arma da Fúria do Dragão (Agitada +1)",
+          "nome_en": "Dragon's Wrath Weapon (Stirring)",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "arma-furia-dragao-desperta",
+          "nome": "Arma da Fúria do Dragão (Desperta +2)",
+          "nome_en": "Dragon's Wrath Weapon (Wakened)",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "arma-furia-dragao-ascendente",
+          "nome": "Arma da Fúria do Dragão (Ascendente +3)",
+          "nome_en": "Dragon's Wrath Weapon (Ascendant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "fizban",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "categorias": [
+          "Armas Simples Corpo a Corpo",
+          "Armas Simples à Distância",
+          "Armas Marciais Corpo a Corpo",
+          "Armas Marciais à Distância"
+        ]
+      }
+    },
+    {
+      "id": "ornamento-escamado",
+      "nome": "Ornamento Escamado",
+      "nome_en": "Scaled Ornament",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Joia imbuída pela magia de um tesouro dracônico:\n• Adormecido (Incomum): Vantagem em salvaguardas contra ser Enfeitiçado ou Amedrontado.\n• Agitado (Rara): +1 na CA; você não pode ser Enfeitiçado nem Amedrontado, e aliados a até 9 m têm Vantagem nessas salvaguardas.\n• Desperto (Muito Rara): 1x/dia, Reação para absorver dano elemental do tipo do dragão e curar PV iguais à metade do dano.\n• Ascendente (Lendária): Bônus de voo (deslocamento de voo igual ao seu deslocamento de caminhada e pairar).",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "ornamento-escamado-adormecido",
+          "nome": "Ornamento Escamado (Adormecido)",
+          "nome_en": "Scaled Ornament (Slumbering)",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ornamento-escamado-agitado",
+          "nome": "Ornamento Escamado (Agitado +1 CA)",
+          "nome_en": "Scaled Ornament (Stirring)",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ornamento-escamado-desperto",
+          "nome": "Ornamento Escamado (Desperto +1 CA)",
+          "nome_en": "Scaled Ornament (Wakened)",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ornamento-escamado-ascendente",
+          "nome": "Ornamento Escamado (Ascendente +1 CA)",
+          "nome_en": "Scaled Ornament (Ascendant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "fizban",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "foco-tocado-por-dragao",
+      "nome": "Foco Tocado por Dragão",
+      "nome_en": "Dragon-Touched Focus",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Conjurador",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização por um Conjurador)",
+      "amaldicoado": false,
+      "descricao": "Foco de conjuração embebido no poder de um dragão:\n• Adormecido (Incomum): Vantagem nas jogadas de Iniciativa.\n• Agitado (Rara): Ganha poder conforme a família dracônica (Cromático: +1d6 dano em magia 1x/turno; Gema: teletransporte 4,5 m ao conjurar; Metálico: Vantagem em salvaguarda 1x/dia).\n• Desperto (Muito Rara): Concede magias extras 1x/dia.\n• Ascendente (Lendária): Quando conjura uma magia de 1º círculo ou superior, pode tratá-la como se fosse conjurada em 9º círculo (1x/dia).",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "foco-tocado-dragao-adormecido",
+          "nome": "Foco Tocado por Dragão (Adormecido)",
+          "nome_en": "Dragon-Touched Focus (Slumbering)",
+          "raridade": "Incomum",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Incomum",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "vantagem",
+              "em": "iniciativa"
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "foco-tocado-dragao-agitado",
+          "nome": "Foco Tocado por Dragão (Agitado)",
+          "nome_en": "Dragon-Touched Focus (Stirring)",
+          "raridade": "Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "vantagem",
+              "em": "iniciativa"
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "foco-tocado-dragao-desperto",
+          "nome": "Foco Tocado por Dragão (Desperto)",
+          "nome_en": "Dragon-Touched Focus (Wakened)",
+          "raridade": "Muito Rara",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Muito Rara",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "vantagem",
+              "em": "iniciativa"
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "foco-tocado-dragao-ascendente",
+          "nome": "Foco Tocado por Dragão (Ascendente)",
+          "nome_en": "Dragon-Touched Focus (Ascendant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "vantagem",
+              "em": "iniciativa"
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [
+        {
+          "alvo": "vantagem",
+          "em": "iniciativa"
+        }
+      ],
+      "fonte": "fizban",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "recipiente-do-dragao",
+      "nome": "Recipiente do Dragão",
+      "nome_en": "Dragon Vessel",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Varia",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Raridade Variável (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Cálice, chifre ou frasco mágico que se enche 1x por dia ao amanhecer com um líquido à escolha (conforme estágio):\n• Adormecido (Incomum): Cerveja, azeite, Poção de Cura ou Poção de Escalada.\n• Agitado (Rara): Adiciona Poção de Sopro de Fogo ou Poção de Cura Maior.\n• Desperto (Muito Rara): Adiciona Poção de Cura Superior ou Poção de Voo.\n• Ascendente (Lendária): Adiciona Poção de Majestade Dracônica ou Poção de Cura Suprema.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "fizban",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "arco-das-asas-de-dragao",
+      "nome": "Arco das Asas de Dragão",
+      "nome_en": "Dragon Wing Bow",
+      "tipo": "Arma",
+      "subtipo": "Arco Curto ou Arco Longo",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Arco Curto ou Arco Longo), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "As hastes deste arco lembram asas de dragão. A arma causa 1d6 de dano elemental adicional (do tipo do dragão que a imbuíu) em cada acerto. Se você não carregar munição no arco, ele cria sua própria flecha mágica ao puxar a corda, que desaparece após acertar ou errar.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "fizban",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Arco Curto",
+          "Arco Longo"
+        ]
+      }
+    },
+    {
+      "id": "magnetita-de-ametista",
+      "nome": "Magnetita de Ametista",
+      "nome_en": "Amethyst Lodestone",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Cristal gravitacional com 6 cargas (recupera 1d6 ao amanhecer). Você pode gastar cargas para: alterar a gravidade de um alvo (Ação, 1 carga, Voo 6 m ou derrubar), conjurar Reverter Gravidade (3 cargas) ou empurrar/puxar criaturas em 6 metros com força telecinética.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "fizban",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 6,
+          "recupera": "1d6",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "garras-do-escavador",
+      "nome": "Garras do Escavador",
+      "nome_en": "Delver's Claws",
+      "tipo": "Arma",
+      "subtipo": "Arma Especial (Garras)",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Arma Especial (Garras)), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Luva com três lâminas metálicas (conta como arma simples corpo a corpo leve com Acuidade, 1d4 Cortante). Enquanto a usa, você ganha Percepção às Cegas de 4,5 metros e deslocamento de Escavação igual ao seu deslocamento de caminhada. Além disso, 1x por dia, ao acertar um ataque, pode drenar vitalidade: causa 1d4 de dano Necrótico extra e você recupera PV iguais ao dano total causado.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "bigby",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "manto-do-mistral",
+      "nome": "Manto do Mistral",
+      "nome_en": "Mistral Mantle",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Enquanto veste este manto rúnico dos gigantes das nuvens, você tem Resistência a dano Frio e Elétrico. Com uma Ação Bônus, você pode conjurar Passo Nebuloso (1x por descanso curto ou longo).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "bigby",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "botas-do-andarilho",
+      "nome": "Botas do Andarilho",
+      "nome_en": "Wayfarer's Boots",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Seu deslocamento de caminhada aumenta em 3 metros. Além disso, você pode conjurar Passos sem Rastro ou Agilidade (Expeditious Retreat) 1x por dia cada ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "bigby",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "coroa-do-portador-da-ira",
+      "nome": "Coroa do Portador da Ira",
+      "nome_en": "Crown of the Wrath Bringer",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Enquanto veste esta coroa de ferro forjada com runas de fúria, quando você acerta uma criatura com um ataque corpo a corpo, pode gastar 1 Dado de Vida para causar dano Psíquico adicional igual à rolagem do Dado de Vida + seu modificador de Constituição. Se você estiver em Fúria, inimigos a até 3 metros têm Desvantagem em salvaguardas contra serem Amedrontados.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "bigby",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "chicote-da-imolacao",
+      "nome": "Chicote da Imolação",
+      "nome_en": "Lash of Immolation",
+      "tipo": "Arma",
+      "subtipo": "Chicote",
+      "raridade": "Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Chicote), Rara",
+      "amaldicoado": false,
+      "descricao": "Este chicote mágico concede +1 nas jogadas de ataque e de dano e causa 1d6 de dano Ígneo adicional em um acerto. Em um acerto crítico, o alvo também fica Contido por correntes de fogo até o final do seu próximo turno.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 1
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 1
+        }
+      ],
+      "fonte": "bigby",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Chicote"
+        ]
+      }
+    },
+    {
+      "id": "bracelete-beneficente-de-bigby",
+      "nome": "Bracelete Beneficente de Bigby",
+      "nome_en": "Bigby's Beneficent Bracelet",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Artefato",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Artefato (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Bracelete criado pelo arquimago Bigby. Enquanto o usa, você pode conjurar Mãos Mágicas à vontade, Mão de Bigby (3x/dia, 9º círculo sem componentes materiais) e tem +2 na CA enquanto não vestir armadura pesada.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ca",
+          "valor": 2
+        }
+      ],
+      "fonte": "bigby",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Artefato",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "cajado-da-dunamancia",
+      "nome": "Cajado da Dunamância",
+      "nome_en": "Staff of Dunamancy",
+      "tipo": "Cajado",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Mago",
+      "linha_tipo": "Cajado, Muito Rara (Requer Sintonização por um Mago)",
+      "amaldicoado": false,
+      "descricao": "Este cajado tem 10 cargas (recupera 1d6+4 ao amanhecer). Você pode gastar cargas para conjurar: Dádiva da Prontidão (1), Distorção Temporal (2), Pulso de Gravidade (4). Além disso, quando você ou uma criatura visível a até 9 m rola um 1 natural em um d20, você pode usar sua Reação e 1 carga para forçar a rerrolagem.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "wildemount",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 10,
+          "recupera": "1d6+4",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "anel-de-salvacao-temporal",
+      "nome": "Anel de Salvação Temporal",
+      "nome_en": "Ring of Temporal Salvation",
+      "tipo": "Anel",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Anel, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Se você morrer enquanto usa este anel, você desaparece e reaparece em um espaço desocupado a até 1,5 metro de onde morreu, 1d6 rodadas depois, com 3d6 + seu modificador de Constituição Pontos de Vida (1x — após ativar, o anel se desfaz em poeira prateada).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "wildemount",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "esmagadora-do-crepusculo",
+      "nome": "Esmagadora do Crepúsculo",
+      "nome_en": "Duskcrusher",
+      "tipo": "Arma",
+      "subtipo": "Martelo de Guerra",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Martelo de Guerra), Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Martelo de Guerra mágico (+2 ataque e dano) com cabeça de luz solar. Causa 1d8 de dano Radiante adicional (2d8 contra mortos-vivos). Com uma Ação Bônus, emite Luz Plena (4,5 m) considerada luz solar verdadeira. 1x por dia, pode conjurar Raio Solar (Sunbeam, CD 15).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 2
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 2
+        }
+      ],
+      "fonte": "wildemount",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Martelo de Guerra"
+        ]
+      }
+    },
+    {
+      "id": "escudo-ariete",
+      "nome": "Escudo Aríete",
+      "nome_en": "Battering Shield",
+      "tipo": "Armadura",
+      "subtipo": "Escudo",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Armadura (Escudo), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Escudo mágico (+1 CA adicional) com 3 cargas (recupera 1d3 ao amanhecer). Ao acertar uma criatura com um ataque corpo a corpo, você pode gastar 1 carga para empurrar o alvo até 4,5 metros e derrubá-lo Caído (salvaguarda de Força CD 15 para evitar).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ca",
+          "valor": 1
+        }
+      ],
+      "fonte": "wildemount",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "1d3",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "escudo"
+      }
+    },
+    {
+      "id": "machado-sangrento",
+      "nome": "Machado Sangrento",
+      "nome_en": "Bloodaxe",
+      "tipo": "Arma",
+      "subtipo": "Machado Grande",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Machado Grande), Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Machado Grande mágico (+2 ataque e dano). Causa 1d6 de dano Necrótico adicional a qualquer criatura que não seja Construto ou Morto-Vivo. Ao reduzir uma criatura a 0 PV com esta arma, você ganha 10 Pontos de Vida Temporários.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 2
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 2
+        }
+      ],
+      "fonte": "wildemount",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Machado Grande"
+        ]
+      }
+    },
+    {
+      "id": "compendio-de-strixhaven",
+      "nome": "Compêndio de Strixhaven",
+      "nome_en": "Strixhaven Primer",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Conjurador",
+      "linha_tipo": "Item Maravilhoso, Incomum (Requer Sintonização por um Conjurador)",
+      "amaldicoado": false,
+      "descricao": "Livro didático mágico de uma das cinco faculdades de Strixhaven (Lorehold, Prismari, Quandrix, Silverquill ou Witherbloom). Tem 3 cargas (recupera 1d3 ao amanhecer): ao fazer um teste de perícia ligado à faculdade, você pode gastar 1 carga para adicionar 1d4 ao resultado. Além disso, após um descanso longo, você pode escolher uma magia de 1º círculo da lista da faculdade para conjurar 1x sem espaço.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "strixhaven",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "1d3",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "foco-de-madeira-imbuida",
+      "nome": "Foco de Madeira Imbuída",
+      "nome_en": "Imbued Wood Focus",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Comum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Comum (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Foco arcano (varinha, bastão ou cajado) feito de madeira planar de Eberron (ex.: Freixo de Fernia para Ígneo, Teixo de Shavarath para Força, Carvalho de Lamannia para Elétrico). Quando você rola dano de uma magia usando este foco, pode adicionar +1 a uma rolagem de dano do tipo associado à madeira.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "eberron",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "lamina-de-braco",
+      "nome": "Lâmina de Braço",
+      "nome_en": "Armblade",
+      "tipo": "Arma",
+      "subtipo": "Qualquer Arma Corpo a Corpo de Uma Mão",
+      "raridade": "Comum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Forjado Bélico",
+      "linha_tipo": "Arma (Qualquer Arma Corpo a Corpo de Uma Mão), Comum (Requer Sintonização por um Forjado Bélico)",
+      "amaldicoado": false,
+      "descricao": "Arma corpo a corpo de uma mão que se acopla ao antebraço de um Forjado Bélico. Não pode ser desarmada contra a sua vontade e você pode estendê-la ou retraí-la com uma Ação Bônus.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "eberron",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "categorias": [
+          "Armas Simples Corpo a Corpo",
+          "Armas Marciais Corpo a Corpo"
+        ]
+      }
+    },
+    {
+      "id": "bainha-de-varinha",
+      "nome": "Bainha de Varinha",
+      "nome_en": "Wand Sheath",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Comum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Forjado Bélico",
+      "linha_tipo": "Item Maravilhoso, Comum (Requer Sintonização por um Forjado Bélico)",
+      "amaldicoado": false,
+      "descricao": "Acopla-se ao antebraço de um Forjado Bélico e comporta uma varinha. Você pode estender ou retrair a varinha com uma Ação Bônus e usá-la mantendo a mão livre; a bainha e a varinha inserida contam juntas como apenas um item sintonizado.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "eberron",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "braco-de-propulsao-arcana",
+      "nome": "Braço de Propulsão Arcana",
+      "nome_en": "Arcane Propulsion Arm",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Prótese arcana que substitui um braço perdido. Conta como arma corpo a corpo mágica (1d8 de dano de Força) com propriedade Arremesso (6/18 m), retornando imediatamente ao seu encaixe após o ataque.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "eberron",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "pulmoes-ventiladores",
+      "nome": "Pulmões Ventiladores",
+      "nome_en": "Ventilating Lungs",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Substituem seus pulmões naturais. Você respira normalmente em qualquer ambiente, tem Vantagem em salvaguardas contra gases nocivos e pode conjurar Lufada de Vento (Ação, sem componentes, CD 15).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "eberron",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "simbolo-sagrado-de-ravenkind",
+      "nome": "Símbolo Sagrado de Ravenkind",
+      "nome_en": "Holy Symbol of Ravenkind",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Clérigo ou Paladino de alinhamento Bom",
+      "linha_tipo": "Item Maravilhoso, Lendária (Requer Sintonização por um Clérigo ou Paladino de alinhamento Bom)",
+      "amaldicoado": false,
+      "descricao": "Amuletos de platina com 10 cargas (recupera 1d6+4 ao amanhecer). Você pode gastar cargas para:\n• Imobilizar Vampiros (1 carga): Vampiros a até 9 m fazem salvaguarda de Sabedoria CD 15 ou ficam Paralisados por 1 minuto.\n• Expulsar Mortos-Vivos (3 cargas): Mortos-vivos têm Desvantagem contra seu Expulsar Mortos-Vivos.\n• Luz Solar (5 cargas): Emite luz solar verdadeira em 9 metros por 10 minutos.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "ravenloft",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 10,
+          "recupera": "1d6+4",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "lanca-de-sangue",
+      "nome": "Lança de Sangue",
+      "nome_en": "Blood Spear",
+      "tipo": "Arma",
+      "subtipo": "Lança",
+      "raridade": "Incomum",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Lança), Incomum (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Lança mágica (+2 ataque e dano quando empunhada por seu escolhido). Sempre que você reduz uma criatura a 0 Pontos de Vida com um ataque corpo a corpo usando esta lança, você ganha 2d6 Pontos de Vida Temporários.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 2
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 2
+        }
+      ],
+      "fonte": "ravenloft",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Lança"
+        ]
+      }
+    },
+    {
+      "id": "talisma-das-brumas",
+      "nome": "Talismã das Brumas",
+      "nome_en": "Mist Talisman",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara",
+      "amaldicoado": false,
+      "descricao": "Objeto ligado a um Domínio do Pavor específico em Ravenloft. Enquanto o carrega nas Brumas, o talismã guia você com segurança até o domínio ao qual pertence e concede Vantagem em salvaguardas contra medo enquanto estiver lá.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "ravenloft",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "botas-de-velocidade-tal-dorei",
+      "nome": "Botas de Velocidade (Tal'Dorei)",
+      "nome_en": "Boots of Haste",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Enquanto usa estas botas, você pode bater os calcanhares juntos como uma Ação Bônus para conjurar a magia Velocidade (Haste) em si mesmo. Você não sofre letargia quando a magia termina ao ser conjurada por estas botas. Uma vez usada, esta propriedade só pode ser usada novamente ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "botas-do-vigilante",
+      "nome": "Botas do Vigilante",
+      "nome_en": "Boots of the Vigilant",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Incomum",
+      "amaldicoado": false,
+      "descricao": "Enquanto usa estas botas, você sente o perigo iminente. Após rolar Iniciativa, você pode escolher rolar 1d8 e adicionar o resultado à sua jogada de Iniciativa. Uma vez usada, esta propriedade só pode ser usada novamente ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "virotes-do-cataclismo",
+      "nome": "Virotes do Cataclismo",
+      "nome_en": "Cataclysm Bolts",
+      "tipo": "Arma",
+      "subtipo": "Munição (Virotes)",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Munição (Virotes)), Muito Rara",
+      "amaldicoado": false,
+      "descricao": "Munição (Virotes de Besta), geralmente encontrados em conjuntos de dez. Ao acertar um ataque com um Virote do Cataclismo, ele causa o dano normal e você rola 1d6 para determinar um efeito adicional:\n• 1–2: Explode em chamas, causando 3d8 de dano Ígneo ao alvo e a cada criatura a até 1,5 m dele.\n• 3–4: Congela o ar em gelo serrilhado; alvo e criaturas a até 1,5 m fazem salvaguarda de Destreza CD 17 ou sofrem 1d10 de dano Frio e ficam Contidos até o fim do seu próximo turno.\n• 5: Pulso necrótico; o alvo sofre 2d6 de dano Necrótico e faz salvaguarda de Força CD 16 ou fica Atordoado até o fim do seu próximo turno.\n• 6: Estilhaça-se em fragmentos; faça seis ataques à distância adicionais contra o alvo (+7 para acertar, 1d6 Perfurante cada).\nApós acertar, o encantamento termina.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "casaco-do-brasao",
+      "nome": "Casaco do Brasão",
+      "nome_en": "Coat of the Crest",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Casaco longo de brocado que pode ser usado sobre armadura leve, concedendo +1 de bônus na CA.\n\nAlém disso, o casaco tem 3 cargas e recupera 1d3 cargas gastas diariamente ao amanhecer. Quando você é alvo de um ataque enquanto o veste, pode gastar 1 carga como Reação para ganhar Resistência a um tipo de dano do ataque desencadeador até o início do seu próximo turno.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ca",
+          "valor": 1
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "1d3",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "adaga-corta-nucleo",
+      "nome": "Adaga Corta-Núcleo",
+      "nome_en": "Corecut Dagger",
+      "tipo": "Arma",
+      "subtipo": "Adaga",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Adaga), Muito Rara (Requer Sintonização)",
+      "amaldicoado": true,
+      "descricao": "Lâmina curva de metal escuro que concede +1 nas jogadas de ataque e de dano. Quando acerta um ataque com esta arma, você pode gastar 1 Dado de Vida para causar 3d6 de dano Necrótico adicional.\n\nMaldição: Esta arma é amaldiçoada. Enquanto estiver sintonizado e amaldiçoado, sempre que receber cura mágica, você precisa gastar 1 Dado de Vida para recuperar qualquer Ponto de Vida. Se gastar todos os seus Dados de Vida em qualquer momento, você morre.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 1
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 1
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Adaga"
+        ]
+      }
+    },
+    {
+      "id": "adaga-da-negacao",
+      "nome": "Adaga da Negação",
+      "nome_en": "Dagger of Denial",
+      "tipo": "Arma",
+      "subtipo": "Adaga",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Adaga), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Estilete prateado com sulcos espiralados que concede +2 nas jogadas de ataque e de dano.\n\nCom uma Ação, você pode inserir a ponta da lâmina em qualquer fechadura para selá-la magicamente. Uma fechadura selada assim não pode ser destrancada até que esta adaga seja inserida nela novamente (embora a porta ou baú ainda possa ser quebrado). Selar uma nova fechadura desfaz qualquer selo anterior.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 2
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 2
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Adaga"
+        ]
+      }
+    },
+    {
+      "id": "gibao-do-fim-dramatico",
+      "nome": "Gibão do Fim Dramático",
+      "nome_en": "Doublet of Dramatic Demise",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Comum",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Comum",
+      "amaldicoado": false,
+      "descricao": "Jaqueta de cetim chamativa que permite aproveitar ao máximo seus momentos finais. Quando você cai a 0 Pontos de Vida vestindo este gibão, você não fica Inconsciente; em vez disso, fica Incapacitado e seu deslocamento torna-se 0, mas ainda pode falar e se comunicar. Você faz salvaguardas contra a morte normalmente, mas se rolar 1 no d20, desmaia com um suspiro teatral e morre instantaneamente.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Comum",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "pedra-do-eco",
+      "nome": "Pedra do Eco",
+      "nome_en": "Echo Stone",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Incomum",
+      "amaldicoado": false,
+      "descricao": "Pedra de rio azul-acinzentada, macia ao toque. Quando apertada com uma Ação, brilha suavemente por 1 minuto, gravando todos os sons feitos a até 4,5 metros e repetindo-os no mesmo volume a cada 5 minutos até ser apertada novamente para silenciar. Apertá-la duas vezes em rápida sucessão (Ação) reproduz a última gravação sem gravar novos sons.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "graz-tchar-o-fim-decadente",
+      "nome": "Graz'tchar, o Fim Decadente",
+      "nome_en": "Graz'tchar, the Decadent End",
+      "tipo": "Arma",
+      "subtipo": "Espada Grande",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Espada Grande), Lendária (Requer Sintonização)",
+      "amaldicoado": true,
+      "descricao": "Espada Grande prateada incrustada de rubis (+3 nas jogadas de ataque e de dano) que abriga a voz senciente e corruptora do Príncipe Demônio da Indulgência (Int 14, Sab 12, Car 18, Visão no Escuro 36 m, telepatia).\n• Submissão Corrosiva: Ao acertar uma criatura com Inteligência 4+, causa +3d6 de dano Ácido e o alvo faz salvaguarda de Carisma CD 17 ou fica Enfeitiçado por 1 hora. Se você atacar o alvo novamente enquanto Enfeitiçado, o dano Ácido sobe para 10d6 e a condição termina.\n• Natureza Oculta: O dano Ácido aparenta ser Radiante para todos que o percebem (Visão Verdadeira revela uma lâmina enferrujada pingando ácido).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 3
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 3
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Espada Grande"
+        ]
+      }
+    },
+    {
+      "id": "chicote-inescapavel",
+      "nome": "Chicote Inescapável",
+      "nome_en": "Inescapable Lash",
+      "tipo": "Arma",
+      "subtipo": "Chicote",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Chicote), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Chicote trançado de bronze com três farpas (+1 nas jogadas de ataque e de dano) e alcance de 6 metros. Ao acertar uma criatura ou objeto, você pode tentar Agarrar o alvo com uma Ação Bônus. Enquanto mantiver a criatura Agarrada, pode usar sua Ação para puxá-la até 6 metros em sua direção ou deixá-la Contida até soltar o chicote (CD para escapar = 8 + bônus de proficiência + mod. Força).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 1
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 1
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Chicote"
+        ]
+      }
+    },
+    {
+      "id": "juiz-dos-magos",
+      "nome": "Juiz dos Magos",
+      "nome_en": "Magician's Judge",
+      "tipo": "Arma",
+      "subtipo": "Espada Grande",
+      "raridade": "Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Espada Grande), Rara",
+      "amaldicoado": false,
+      "descricao": "Espada Grande de carrasco da Era do Arcano. Ao acertar uma criatura com um ataque usando esta arma, você pode conjurar Dissipar Magia contra o alvo como parte do ataque (ou usar uma Ação contra um alvo à escolha). Se precisar fazer um teste de atributo de conjuração, usa +3 ou seu próprio modificador de conjuração (o que for maior). Uma vez usada, esta propriedade recarrega ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Espada Grande"
+        ]
+      }
+    },
+    {
+      "id": "espelho-de-transpondencia-infinita",
+      "nome": "Espelho de Transpondência Infinita",
+      "nome_en": "Mirror of Infinite Transpondence",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara",
+      "amaldicoado": false,
+      "descricao": "Par de espelhos de mão prateados. Ativado com uma Ação, estabelece um vínculo visual com seu espelho par por 10 minutos, como lados opostos de uma mesma janela aberta — funcionando inclusive entre planos diferentes. A conexão entre os dois espelhos pode ser ativada até 3 vezes por dia (recarrega ao amanhecer).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "3",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "sono-do-corvo",
+      "nome": "Sono do Corvo",
+      "nome_en": "Raven's Slumber",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Muito Rara",
+      "amaldicoado": false,
+      "descricao": "Pingente de cristal negro que funciona como portal para uma pequena dimensão de bolso. Você pode usá-lo como arma improvisada corpo a corpo ou à distância contra uma criatura Grande ou menor: em acerto, o alvo faz salvaguarda de Sabedoria CD 10 (pode falhar voluntariamente) ou fica preso no cristal (apenas 1 criatura por vez). Você pode liberar a criatura em um espaço a até 1,5 m com uma Ação Bônus. Se um companheiro animal ou criatura concedida por característica de classe cair a 0 PV a até 30 m de você, é imediatamente sugado para o pingente e estabilizado (se estiver vazio).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "bastao-da-forma-mercurial",
+      "nome": "Bastão da Forma Mercurial",
+      "nome_en": "Rod of Mercurial Form",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Incomum",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Incomum",
+      "amaldicoado": false,
+      "descricao": "Bastão de aço simples gravado com símbolos de armas e o monograma 'T.D.'. Com uma Ação Bônus, você pronuncia o nome de qualquer arma simples ou marcial e o bastão se transforma em uma arma comum desse tipo. Em forma de arma à distância, cria magicamente sua própria munição (que desaparece após acertar ou errar).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Incomum",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "botas-do-cavaleiro-da-tempestade",
+      "nome": "Botas do Cavaleiro da Tempestade",
+      "nome_en": "Stormrider Boots",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": false,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara",
+      "amaldicoado": false,
+      "descricao": "Botas de couro escuro com padrões sutis de nuvens de tempestade nas solas. Você pode ativá-las como parte do seu movimento para ganhar até o fim do seu turno:\n• Deslocamento de voo de 27 metros.\n• Ataques de oportunidade contra você são feitos com Desvantagem.\n• Sempre que você se mover a até 1,5 m de uma criatura hostil, ela faz salvaguarda de Destreza CD 15 ou sofre 3d8 de dano Elétrico (máx. 1x por turno por criatura).\nUma vez usada, esta propriedade recarrega ao amanhecer.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": false
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "danca-do-verao",
+      "nome": "Dança do Verão",
+      "nome_en": "Summer's Dance",
+      "tipo": "Arma",
+      "subtipo": "Cimitarra",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Cimitarra), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Cimitarra dourada flexível como um junco (+1 nas jogadas de ataque e de dano). Tem 3 cargas e recupera 1 carga gasta diariamente ao amanhecer. Enquanto a empunha, você pode gastar 1 carga como Ação Bônus para conjurar Passo Nebuloso.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 1
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 1
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 3,
+          "recupera": "1",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Cimitarra"
+        ]
+      }
+    },
+    {
+      "id": "disparadora-de-virotes-tinkertop-1000",
+      "nome": "Disparadora de Virotes Tinkertop 1000",
+      "nome_en": "Tinkertop Boltblaster 1000",
+      "tipo": "Arma",
+      "subtipo": "Besta de Mão",
+      "raridade": "Muito Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Besta de Mão), Muito Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Engenhoca de engrenagens, fios e madeira envernizada marcada 'Feito em Hupperdook' (+1 nas jogadas de ataque e de dano). Quando você rola um 20 natural em um ataque com esta arma, pode fazer imediatamente outro ataque com ela após resolver o crítico. Quando rola um 1 natural, precisa passar em uma salvaguarda de Destreza CD 14 ou sofre 1d6 de dano Perfurante de molas e fios se soltando.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 1
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 1
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Muito Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Besta de Mão"
+        ]
+      }
+    },
+    {
+      "id": "prancha-de-terra-ferramenta-ashari",
+      "nome": "Prancha de Terra (Ferramenta Ashari)",
+      "nome_en": "Earthboard",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Laje de granito dos Ashari da Terra de Terrah (pesa 18 kg enquanto sintonizada). Enquanto está de pé sobre ela:\n• Seu deslocamento aumenta para 18 metros deslizando sobre solo sólido.\n• Ao saltar de solo sólido, você pode fazer salto em distância de até 18 metros e criar uma onda de choque ao aterrissar (criaturas em solo a até 6 m fazem salvaguarda de Força CD 14 ou caem Caídas).\n• Você ganha deslocamento de Escavação de 6 metros atravessando terra ou rocha (deixando túnel de 1,5 m); com uma Ação, aumenta para 18 m até o início do próximo turno.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "lanterna-amigo-chama-ferramenta-ashari",
+      "nome": "Lanterna Amigo-Chama (Ferramenta Ashari)",
+      "nome_en": "Flamefriend Lantern",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Lanterna de ferro forjado dos Ashari do Fogo de Pyrah que abriga um pequeno espírito elemental do fogo (exige teste de Carisma CD 10 para sintonizar).\n• Luz e Chama: Emite Luz Plena até 18 m (e Meia-luz por mais 18 m) a comando verbal e permite conjurar Produzir Chama à vontade (Sabedoria).\n• Essência Elemental (1x/dia ao amanhecer, Ação, dura 1 hora): Escolha um benefício — Resistência a dano Ígneo; atacantes corpo a corpo sofrem dano Ígneo igual ao seu bônus de proficiência; ou conjurar Mãos Flamejantes em 3º círculo (CD 15).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "arma-oceanica-ferramenta-ashari",
+      "nome": "Arma Oceânica (Ferramenta Ashari)",
+      "nome_en": "Oceanic Weapon",
+      "tipo": "Arma",
+      "subtipo": "Qualquer Arma à Distância ou de Arremesso",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Qualquer Arma à Distância ou de Arremesso), Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Arma dos Ashari da Água gravada com golfinhos e águas-vivas (+1 nas jogadas de ataque e de dano). Você ignora as penalidades normais de ataques à distância debaixo d'água. Enquanto a segura com as duas mãos à sua frente, ganha deslocamento de Natação de 9 metros. Com uma Ação (1x/dia ao amanhecer), pode conjurar Respirar na Água.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "ataque_arma",
+          "valor": 1
+        },
+        {
+          "alvo": "dano_arma",
+          "valor": 1
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "categorias": [
+          "Armas Simples à Distância",
+          "Armas Marciais à Distância",
+          "Armas Simples Corpo a Corpo",
+          "Armas Marciais Corpo a Corpo"
+        ]
+      }
+    },
+    {
+      "id": "vela-celeste-ferramenta-ashari",
+      "nome": "Vela Celeste (Ferramenta Ashari)",
+      "nome_en": "Skysail",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Rara",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Rara (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Asas planadoras dos Ashari do Ar de Zephrah montadas em um bastão (pode ser retraída e usada como bordão). Enquanto aberta, você plana com deslocamento de voo de 18 metros (precisa descer ao menos 3 m ao final de cada turno e não ganha altitude). Com uma Ação (1x/dia ao amanhecer, ou recarregada em magia elemental do ar), pode conjurar Voo em si mesmo por 1 minuto sem Concentração enquanto mantiver contato com a Vela Celeste.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Rara",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "agonia-vestigio-da-divergencia",
+      "nome": "Agonia (Vestígio da Divergência)",
+      "nome_en": "Agony",
+      "tipo": "Arma",
+      "subtipo": "Mangual",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por uma criatura de alinhamento não Bom",
+      "linha_tipo": "Arma (Mangual), Lendária (Requer Sintonização por uma criatura de alinhamento não Bom)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Mangual brutal de correntes com ganchos.\n• Adormecido: +2 ataque e dano; ao causar dano a uma criatura, ela fica marcada por 10 minutos (ou até você ferir outra), sofrendo +1d6 Perfurante nos acertos subsequentes.\n• Desperto: Dano extra contra alvo marcado sobe para 1d8; alvo marcado tem Desvantagem em testes e salvaguardas de Constituição; ao reduzir uma criatura a 0 PV, faz 1 ataque corpo a corpo adicional com Ação Bônus.\n• Exaltado: +3 ataque e dano; dano extra sobe para 2d8; em acerto crítico, o alvo faz salvaguarda de Sabedoria CD 17 ou fica Amedrontado por 1 minuto.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "agonia-adormecida",
+          "nome": "Agonia (Adormecida +2)",
+          "nome_en": "Agony (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "agonia-desperta",
+          "nome": "Agonia (Desperta +2)",
+          "nome_en": "Agony (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "agonia-exaltada",
+          "nome": "Agonia (Exaltada +3)",
+          "nome_en": "Agony (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Mangual"
+        ]
+      }
+    },
+    {
+      "id": "armadura-da-alma-valente-vestigio-da-divergencia",
+      "nome": "Armadura da Alma Valente (Vestígio da Divergência)",
+      "nome_en": "Armor of the Valiant Soul",
+      "tipo": "Armadura",
+      "subtipo": "Brunea",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Armadura (Brunea), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Brunea forjada de jade e escamas de dragão negro.\n• Adormecida: +1 na CA; conjura Comando (CD 14) 1x por descanso longo.\n• Desperta: +2 na CA; Resistência a dano Ácido; Imunidade à condição Amedrontado; Comando sobe para CD 16 e afeta até 3 criaturas.\n• Exaltada: +3 na CA; Imunidade a dano Ácido; aliados a até 4,5 m ficam imunes a Amedrontado enquanto você estiver consciente; Comando sobe para CD 18 e afeta até 5 criaturas.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "armadura-alma-valente-adormecida",
+          "nome": "Armadura da Alma Valente (Adormecida +1)",
+          "nome_en": "Armor of the Valiant Soul (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "armadura-alma-valente-desperta",
+          "nome": "Armadura da Alma Valente (Desperta +2)",
+          "nome_en": "Armor of the Valiant Soul (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "armadura-alma-valente-exaltada",
+          "nome": "Armadura da Alma Valente (Exaltada +3)",
+          "nome_en": "Armor of the Valiant Soul (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "armadura",
+        "nomes": [
+          "Brunea"
+        ]
+      }
+    },
+    {
+      "id": "ruina-da-cabala-vestigio-da-divergencia",
+      "nome": "Ruína da Cabala (Vestígio da Divergência)",
+      "nome_en": "Cabal's Ruin",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Manto escuro com detalhes dourados que absorve magia.\n• Adormecido (4 cargas, recupera 1d4 ao amanhecer): Ao acertar um ataque, gaste cargas para causar +1d6 Elétrico por carga. Quando for alvo de uma magia inimiga (1x/descanso curto ou longo), use sua Reação para absorver energia e recuperar cargas iguais ao círculo da magia.\n• Desperto (6 cargas, recupera 1d4+2): Vantagem em salvaguardas contra magias e efeitos mágicos; ao absorver uma magia, ganha Resistência a um tipo de dano dela até o fim do seu próximo turno.\n• Exaltado (10 cargas, recupera 1d6+4).",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 10,
+          "recupera": "1d6+4",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "diadema-da-visao-farpada-vestigio-da-divergencia",
+      "nome": "Diadema da Visão Farpada (Vestígio da Divergência)",
+      "nome_en": "Circlet of Barbed Vision",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por uma criatura de alinhamento não Bom",
+      "linha_tipo": "Item Maravilhoso, Lendária (Requer Sintonização por uma criatura de alinhamento não Bom)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Diadema de ônix retorcido com farpas negras da Rainha Aranha.\n• Adormecido: Vantagem nas jogadas de Iniciativa, mas seu Carisma reduz em 2 (remover o diadema causa 4d6 de dano Psíquico). 1x/descanso curto ou longo, use sua Reação para somar +5 a uma jogada de ataque sua após ver o dado.\n• Desperto: Resistência a dano Venenoso e Imunidade à condição Envenenado; bônus de +5 no ataque passa para 2x entre descansos.\n• Exaltado: Imunidade a dano Venenoso; Visão Verdadeira de 18 metros; bônus de +5 no ataque passa para 3x entre descansos.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [
+        {
+          "alvo": "vantagem",
+          "em": "iniciativa"
+        }
+      ],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "condenadora-vestigio-da-divergencia",
+      "nome": "Condenadora (Vestígio da Divergência)",
+      "nome_en": "Condemner",
+      "tipo": "Arma",
+      "subtipo": "Besta Pesada",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Besta Pesada), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Besta Pesada tocada pelas sombras.\n• Adormecida: +1 ataque e dano; +1d4 de dano Venenoso; ao acertar, pode substituir o dano por conjurar Névoa Obscurecente ou Silêncio no espaço do alvo (1x cada por descanso curto ou longo).\n• Desperta: +2 ataque e dano; +1d6 Venenoso; ganha a opção de conjurar Imobilizar Pessoa no alvo (CD 15, 1x/descanso curto ou longo).\n• Exaltada: +3 ataque e dano; +1d8 Venenoso; Imobilizar Pessoa sobe para CD 17; ganha a opção de conjurar Malogro (Blight, CD 17, 1x/descanso curto ou longo).",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "condenadora-adormecida",
+          "nome": "Condenadora (Adormecida +1)",
+          "nome_en": "Condemner (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "condenadora-desperta",
+          "nome": "Condenadora (Desperta +2)",
+          "nome_en": "Condemner (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "condenadora-exaltada",
+          "nome": "Condenadora (Exaltada +3)",
+          "nome_en": "Condemner (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Besta Pesada"
+        ]
+      }
+    },
+    {
+      "id": "manto-do-andarilho-da-morte-vestigio-da-divergencia",
+      "nome": "Manto do Andarilho da Morte (Vestígio da Divergência)",
+      "nome_en": "Deathwalker's Ward",
+      "tipo": "Armadura",
+      "subtipo": "Couro Batido",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Armadura (Couro Batido), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Armadura de Couro Batido com manto de penas negras da Matrona dos Corvos.\n• Adormecido: +1 na CA; Vantagem em salvaguardas contra a morte.\n• Desperto: +2 na CA; escolha 1 Resistência (Ácido, Frio, Ígneo, Elétrico, Necrótico ou Venenoso), podendo trocar ao fim de um descanso curto.\n• Exaltado: +3 na CA; com uma Ação Bônus (1x/descanso longo), manifesta grandes asas de corvo por 1 hora com deslocamento de voo de 18 metros.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "manto-andarilho-morte-adormecido",
+          "nome": "Manto do Andarilho da Morte (Adormecido +1)",
+          "nome_en": "Deathwalker's Ward (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "manto-andarilho-morte-desperto",
+          "nome": "Manto do Andarilho da Morte (Desperto +2)",
+          "nome_en": "Deathwalker's Ward (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "manto-andarilho-morte-exaltado",
+          "nome": "Manto do Andarilho da Morte (Exaltado +3)",
+          "nome_en": "Deathwalker's Ward (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "armadura",
+        "nomes": [
+          "Couro Batido"
+        ]
+      }
+    },
+    {
+      "id": "fenthras-vestigio-da-divergencia",
+      "nome": "Fenthras (Vestígio da Divergência)",
+      "nome_en": "Fenthras",
+      "tipo": "Arma",
+      "subtipo": "Arco Longo",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Arco Longo), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Arco Longo vivo forjado de casca eterna do Reino Feérico.\n• Adormecido: +1 ataque e dano; 1x/descanso curto ou longo, Disparo Oráculo permite perceber a área ao redor da flecha por 10 minutos; criatura morta pelo arco faz brotar uma árvore de 1,8 m.\n• Desperto: +2 ataque e dano; +1d4 de dano Elétrico; 1x/descanso curto ou longo, Disparo Espinhoso causa +3d8 Perfurante e deixa o alvo Contido (Força CD 15).\n• Exaltado: +3 ataque e dano; +1d6 Elétrico; Disparo Espinhoso pode ser usado 2x entre descansos e sua CD sobe para 17.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "fenthras-adormecido",
+          "nome": "Fenthras (Adormecido +1)",
+          "nome_en": "Fenthras (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "fenthras-desperto",
+          "nome": "Fenthras (Desperto +2)",
+          "nome_en": "Fenthras (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "fenthras-exaltado",
+          "nome": "Fenthras (Exaltado +3)",
+          "nome_en": "Fenthras (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Arco Longo"
+        ]
+      }
+    },
+    {
+      "id": "ultima-resistencia-da-honra-vestigio-da-divergencia",
+      "nome": "Última Resistência da Honra (Vestígio da Divergência)",
+      "nome_en": "Honor's Last Stand",
+      "tipo": "Armadura",
+      "subtipo": "Escudo",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por uma criatura de alinhamento não Mau",
+      "linha_tipo": "Armadura (Escudo), Lendária (Requer Sintonização por uma criatura de alinhamento não Mau)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Escudo prateado maciço com o brasão do Dragão de Platina.\n• Adormecido: +1 na CA (além do bônus normal do escudo); você não pode ser derrubado Caído enquanto o empunha.\n• Desperto: +2 na CA; ao Empurrar com sucesso uma criatura, ela sofre 2d6 de dano de Força; quando uma criatura a até 1,5 m erra um ataque contra você, pode usar sua Reação para tentar Empurrá-la.\n• Exaltado: +3 na CA; ao Empurrar, pode mover o alvo até 4,5 m; com uma Ação Bônus, protege um aliado a até 1,5 m concedendo +3 na CA até o início do seu próximo turno.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "ultima-resistencia-honra-adormecida",
+          "nome": "Última Resistência da Honra (Adormecida +1)",
+          "nome_en": "Honor's Last Stand (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ultima-resistencia-honra-desperta",
+          "nome": "Última Resistência da Honra (Desperta +2)",
+          "nome_en": "Honor's Last Stand (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "ultima-resistencia-honra-exaltada",
+          "nome": "Última Resistência da Honra (Exaltada +3)",
+          "nome_en": "Honor's Last Stand (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "escudo"
+      }
+    },
+    {
+      "id": "beijo-da-portadora-da-mudanca-vestigio-da-divergencia",
+      "nome": "Beijo da Portadora da Mudança (Vestígio da Divergência)",
+      "nome_en": "Kiss of the Changebringer",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Amuleto de esmeralda brilhante em corrente de prata.\n• Adormecido: +1 em todas as salvaguardas; Imunidade à condição Agarrado.\n• Desperto: +2 em todas as salvaguardas; Imunidade à condição Contido; 1x/descanso longo, conjura Piscar (Blink) em si mesmo com uma Ação.\n• Exaltado: +3 em todas as salvaguardas; Imunidade às condições Paralisado e Petrificado; 1x/descanso curto ou longo, pode rolar um d20 adicional em um ataque, teste de atributo ou salvaguarda e escolher qual usar.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "beijo-portadora-mudanca-adormecido",
+          "nome": "Beijo da Portadora da Mudança (Adormecido +1)",
+          "nome_en": "Kiss of the Changebringer (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "salvaguarda",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "beijo-portadora-mudanca-desperto",
+          "nome": "Beijo da Portadora da Mudança (Desperto +2)",
+          "nome_en": "Kiss of the Changebringer (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "salvaguarda",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "beijo-portadora-mudanca-exaltado",
+          "nome": "Beijo da Portadora da Mudança (Exaltado +3)",
+          "nome_en": "Kiss of the Changebringer (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "salvaguarda",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "entalhadora-de-mitos-vestigio-da-divergencia",
+      "nome": "Entalhadora de Mitos (Vestígio da Divergência)",
+      "nome_en": "Mythcarver",
+      "tipo": "Arma",
+      "subtipo": "Espada Longa",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Bardo",
+      "linha_tipo": "Arma (Espada Longa), Lendária (Requer Sintonização por um Bardo)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Espada Longa prateada ressonante.\n• Adormecida: +1 ataque e dano; ganha a propriedade Acuidade; quando você concede Inspiração de Bardo a um aliado, ganha Vantagem em ataques com esta arma até o fim do turno.\n• Desperta: +2 ataque e dano; +1d6 de dano de Força por acerto; quando usa Inspiração de Bardo para afetar um inimigo, ele tem Desvantagem na próxima salvaguarda.\n• Exaltada: +3 ataque e dano; 1x/descanso longo, com uma Ação você faz 4 ataques corpo a corpo com a espada e sofre 1 nível de Exaustão.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "entalhadora-mitos-adormecida",
+          "nome": "Entalhadora de Mitos (Adormecida +1)",
+          "nome_en": "Mythcarver (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "entalhadora-mitos-desperta",
+          "nome": "Entalhadora de Mitos (Desperta +2)",
+          "nome_en": "Mythcarver (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "entalhadora-mitos-exaltada",
+          "nome": "Entalhadora de Mitos (Exaltada +3)",
+          "nome_en": "Mythcarver (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Espada Longa"
+        ]
+      }
+    },
+    {
+      "id": "armadura-do-martir-da-aurora-vestigio-da-divergencia",
+      "nome": "Armadura do Mártir da Aurora (Vestígio da Divergência)",
+      "nome_en": "Plate of the Dawnmartyr",
+      "tipo": "Armadura",
+      "subtipo": "Placas",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Armadura (Placas), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Armadura de Placas de latão e ouro adornada com rubis.\n• Adormecida: +1 na CA; Reação ao ser atingido corpo a corpo (a até 1,5 m) para causar 1d6 de dano Ígneo ao atacante.\n• Desperta: +2 na CA; Imunidade a Amedrontado; Resistência a dano Ígneo; reação sobe para 2d6 Ígneo.\n• Exaltada: +3 na CA; reação pode causar dano Ígneo ou Radiante; 1x/descanso longo, quando reduzido a 0 PV, recupera 1 PV, fica de pé e causa 2d6 Ígneo ou Radiante a cada inimigo a até 3 metros.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "armadura-martir-aurora-adormecida",
+          "nome": "Armadura do Mártir da Aurora (Adormecida +1)",
+          "nome_en": "Plate of the Dawnmartyr (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "armadura-martir-aurora-desperta",
+          "nome": "Armadura do Mártir da Aurora (Desperta +2)",
+          "nome_en": "Plate of the Dawnmartyr (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "armadura-martir-aurora-exaltada",
+          "nome": "Armadura do Mártir da Aurora (Exaltada +3)",
+          "nome_en": "Plate of the Dawnmartyr (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ca",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "armadura",
+        "nomes": [
+          "Placas"
+        ]
+      }
+    },
+    {
+      "id": "piramalho-vestigio-da-divergencia",
+      "nome": "Piramalho (Vestígio da Divergência)",
+      "nome_en": "Pyremaul",
+      "tipo": "Arma",
+      "subtipo": "Malho",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Malho), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Malho colossal de ferro vermelho com opala de fogo.\n• Adormecido: +1 nas jogadas de ataque; +1d6 de dano Ígneo; emite Luz Plena em 9 m (+9 m Meia-luz) à vontade.\n• Desperto: +2 ataque; +2d6 Ígneo; 1x/descanso curto ou longo, bate no chão (Ação) para conjurar Mãos Flamejantes em 2º círculo (CD 15); em crítico, alvo faz salvaguarda de Força CD 15 ou cai Caído.\n• Exaltado: +3 ataque; +3d6 Ígneo; Mãos Flamejantes em 3º círculo (CD 17); crítico sobe para CD 17 e +3d6 Ígneo extra; 1x a cada 7 dias, ao matar uma criatura, você pode sofrer 10d10 de dano Ígneo irredutível para reduzir o corpo dela a cinzas.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "piramalho-adormecido",
+          "nome": "Piramalho (Adormecido +1 Atq)",
+          "nome_en": "Pyremaul (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "piramalho-desperto",
+          "nome": "Piramalho (Desperto +2 Atq)",
+          "nome_en": "Pyremaul (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "piramalho-exaltado",
+          "nome": "Piramalho (Exaltado +3 Atq)",
+          "nome_en": "Pyremaul (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Malho"
+        ]
+      }
+    },
+    {
+      "id": "cajado-da-espiral-de-confluencia-vestigio-da-divergencia",
+      "nome": "Cajado da Espiral de Confluência (Vestígio da Divergência)",
+      "nome_en": "Spire of Conflux",
+      "tipo": "Cajado",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "por um Conjurador",
+      "linha_tipo": "Cajado, Lendária (Requer Sintonização por um Conjurador)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Cajado relíquia dos líderes Ashari.\n• Adormecido (8 cargas, recupera 1d4+2 ao amanhecer): +1 em ataques de magia e CD de magia; gaste cargas para conjurar Mãos Flamejantes (1) ou Bola de Fogo (3).\n• Desperto (12 cargas, recupera 1d6+2): Adiciona Conjurar Elemental (5) e Tempestade de Gelo (4); ao rolar 1 em dano Contundente, Frio, Ígneo, Elétrico ou Trovejante de uma magia, pode rerrolar o dado.\n• Exaltado (20 cargas, recupera 1d6+4): +2 em ataques de magia e CD de magia; adiciona Relâmpago em Cadeia (6) e Tempestade de Fogo (7).",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "espiral-confluencia-adormecida",
+          "nome": "Cajado da Espiral (Adormecido +1)",
+          "nome_en": "Spire of Conflux (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "espiral-confluencia-desperta",
+          "nome": "Cajado da Espiral (Desperto +1)",
+          "nome_en": "Spire of Conflux (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 1
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "espiral-confluencia-exaltada",
+          "nome": "Cajado da Espiral (Exaltado +2)",
+          "nome_en": "Spire of Conflux (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_magia",
+              "valor": 2
+            },
+            {
+              "alvo": "cd_magia",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": {
+        "cargas": {
+          "max": 20,
+          "recupera": "1d6+4",
+          "ultima_carga": null
+        }
+      },
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "navalha-estelar-vestigio-da-divergencia",
+      "nome": "Navalha Estelar (Vestígio da Divergência)",
+      "nome_en": "Star Razor",
+      "tipo": "Arma",
+      "subtipo": "Espada Longa",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Espada Longa), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Espada Longa prateada (Dwueth'var) com runas que brilham em azul com a palavra de comando 'Galas-var' (Ação Bônus: Luz Plena 6 m + Meia-luz 6 m).\n• Adormecida: Enquanto brilha, +1 ataque e dano e Resistência a dano Radiante; conjura Fogo das Fadas (CD 13) 1x/dia.\n• Desperta: +2 ataque e dano; Reação ao ser atingido corpo a corpo (a até 1,5 m) para causar 1d8 Radiante ao atacante; conjura Ver o Invisível 1x/dia (CD das magias sobe para 15).\n• Exaltada: +3 ataque e dano; reação sobe para 1d12 Radiante e permite teletransportar até 4,5 m na mesma reação; conjura Voo 1x/dia (CD 17).",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "navalha-estelar-adormecida",
+          "nome": "Navalha Estelar (Adormecida +1)",
+          "nome_en": "Star Razor (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "navalha-estelar-desperta",
+          "nome": "Navalha Estelar (Desperta +2)",
+          "nome_en": "Star Razor (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "navalha-estelar-exaltada",
+          "nome": "Navalha Estelar (Exaltada +3)",
+          "nome_en": "Star Razor (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Espada Longa"
+        ]
+      }
+    },
+    {
+      "id": "manoplas-de-pedra-titanica-vestigio-da-divergencia",
+      "nome": "Manoplas de Pedra Titânica (Vestígio da Divergência)",
+      "nome_en": "Titanstone Knuckles",
+      "tipo": "Item Maravilhoso",
+      "subtipo": "",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Item Maravilhoso, Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Manoplas esculpidas da pedra-coração de um primordial da terra.\n• Adormecidas: Sua Força torna-se 22; ataques com arma causam dano dobrado a objetos e estruturas.\n• Despertas: Sua Força torna-se 24; 1x/descanso longo, usa uma Ação para conjurar Aumentar/Reduzir em si mesmo (apenas Aumentar, duração 10 minutos).\n• Exaltadas: Sua Força torna-se 26; enquanto sob efeito de Aumentar pelas manoplas, ganha Resistência a dano Frio, Ígneo, Elétrico e Trovejante.",
+      "tabelas": [],
+      "variantes": [],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null
+    },
+    {
+      "id": "sussurro-vestigio-da-divergencia",
+      "nome": "Sussurro (Vestígio da Divergência)",
+      "nome_en": "Whisper",
+      "tipo": "Arma",
+      "subtipo": "Adaga",
+      "raridade": "Lendária",
+      "requer_sintonizacao": true,
+      "requisito_sintonizacao": "",
+      "linha_tipo": "Arma (Adaga), Lendária (Requer Sintonização)",
+      "amaldicoado": false,
+      "descricao": "Vestígio da Divergência — Adaga de metal mercurial dos Reinos Além.\n• Adormecida: +1 ataque e dano; em acerto crítico, alvo faz salvaguarda de Sabedoria CD 13 ou fica Amedrontado por 1 minuto.\n• Desperta: +2 ataque e dano; +1d6 de dano Psíquico; CD do medo em crítico sobe para 15.\n• Exaltada: +3 ataque e dano; +1d8 Psíquico; quando arremessa Sussurro, você pode escolher se teletransportar instantaneamente para o espaço onde a adaga pousou ou acertou.",
+      "tabelas": [],
+      "variantes": [
+        {
+          "id": "sussurro-adormecido",
+          "nome": "Sussurro (Adormecido +1)",
+          "nome_en": "Whisper (Dormant)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 1
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 1
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "sussurro-desperto",
+          "nome": "Sussurro (Desperto +2)",
+          "nome_en": "Whisper (Awakened)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 2
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 2
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        },
+        {
+          "id": "sussurro-exaltado",
+          "nome": "Sussurro (Exaltado +3)",
+          "nome_en": "Whisper (Exalted)",
+          "raridade": "Lendária",
+          "dados_ficha": {
+            "tipo_item": "Item Mágico",
+            "raridade": "Lendária",
+            "requer_sintonizacao": true
+          },
+          "efeitos": [
+            {
+              "alvo": "ataque_arma",
+              "valor": 3
+            },
+            {
+              "alvo": "dano_arma",
+              "valor": 3
+            }
+          ],
+          "recursos": null,
+          "magias": null
+        }
+      ],
+      "efeitos": [],
+      "fonte": "taldorei",
+      "dados_ficha": {
+        "tipo_item": "Item Mágico",
+        "raridade": "Lendária",
+        "requer_sintonizacao": true
+      },
+      "recursos": null,
+      "magias": null,
+      "aumento_permanente": null,
+      "base": {
+        "tipo": "arma",
+        "nomes": [
+          "Adaga"
+        ]
+      }
+    }
+  ]
+}

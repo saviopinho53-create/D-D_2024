@@ -15,7 +15,13 @@
 import { abrirModal, escHtml, mdParaHtml, semAcento } from '../utils.js';
 import { nivelNa, subclasseDe } from '../regras-multiclasse.js';
 import { comQuadrados } from '../regras-distancia.js';
-import { char, containerRef } from './estado.js';
+import { char, containerRef, salvar } from './estado.js';
+import { renderFichaCompleta } from './ficha.js';
+import {
+  RECURSOS_SUBCLASSE, contextoRecursoSubclasse, recursosDaSubclasse,
+  getGastosRecursoSubclasse, setGastosRecursoSubclasse, getUsosIndividuais,
+  lerEscolhaSubclasseFicha, gravarEscolhaSubclasseFicha,
+} from '../regras-recursos-subclasse.js';
 import { contextosDeClasse } from './contexto-classe.js';
 import { getEstadoFuria } from './classes/barbaro.js';
 import { getEstadoInspiracaoBardo } from './classes/bardo.js';
@@ -123,6 +129,197 @@ function notaPassiva(ativa, texto) {
   return ativa ? `${texto} ` : '';
 }
 
+
+// ---------------- Recursos declarativos de subclasse ----------------
+
+function rotuloRecarga(recarga) {
+  return recarga === 'curto' ? 'Descanso Curto/Longo' : 'Descanso Longo';
+}
+
+/**
+ * Monta chips de recursos e escolhas interativas da subclasse ativa de uma classe.
+ * Segue exatamente o mesmo visual (`chip`) dos recursos base da ficha.
+ */
+function chipsSubclasse(classe) {
+  const sub = subclasseDe(char, classe);
+  const nivel = nivelNa(char, classe);
+  const defs = recursosDaSubclasse(classe, sub, nivel);
+  if (!defs.length) return [];
+  const ctx = contextoRecursoSubclasse(char, classe, nivel);
+
+  return defs.map((r) => {
+    if (r.tipo === 'lista-escolhas') {
+      const atual = lerEscolhaSubclasseFicha(char, r.campoEscolha);
+      const escolhidos = Array.isArray(atual) ? atual : (atual ? [atual] : []);
+      const esp = typeof r.esperadas === 'function' ? r.esperadas(ctx) : (r.esperadas || 1);
+      const faltam = Math.max(0, esp - escolhidos.length);
+      const usos = r.usoIndividual ? getUsosIndividuais(char, r.id) : null;
+
+      const badges = escolhidos.map((nome) => {
+        const opt = (r.opcoes || []).find((o) => o.nome === nome);
+        const tituloOpt = opt?.resumo ? ` title="${escHtml(opt.resumo)}"` : '';
+        if (r.usoIndividual) {
+          const usada = !!usos[nome];
+          return `<button class="btn btn-sm ${usada ? 'btn-secondary' : 'btn-primary'}" data-sub-recurso-item-toggle="${escHtml(r.id)}" data-item-nome="${escHtml(nome)}"${tituloOpt}>${escHtml(nome)}${usada ? ' (usada)' : ''}</button>`;
+        }
+        return `<span class="badge" style="font-size:0.7rem;margin:2px;background:var(--bg-card);border:1px solid var(--border-light)"${tituloOpt}>${escHtml(nome)}</span>`;
+      }).join('');
+
+      const detalheInfo = escolhidos.length
+        ? escolhidos.map((nome) => {
+            const opt = (r.opcoes || []).find((o) => o.nome === nome);
+            return `<p><strong>${escHtml(nome)}</strong>${opt?.resumo ? `<br>${escHtml(opt.resumo)}` : ''}</p>`;
+          }).join('')
+        : '<p>Nenhuma opção escolhida ainda.</p>';
+
+      return chip({
+        id: `sub-${r.id}`,
+        nome: r.nome,
+        classe,
+        estado: `${escolhidos.length}/${esp}${faltam > 0 ? ` (${faltam} pendente${faltam > 1 ? 's' : ''})` : ''}${r.usoIndividual ? ` · ${rotuloRecarga(r.recarga)}` : ''}`,
+        tom: faltam > 0 ? 'warn' : 'ok',
+        caracteristica: r.caracteristica || [],
+        resumo: r.resumo || '',
+        detalhe: r.usoIndividual ? '' : badges,
+        detalheInfo,
+        botoes: [
+          r.usoIndividual ? badges : '',
+          `<button class="btn btn-sm btn-accent" data-sub-recurso-escolher="${escHtml(r.id)}">${escolhidos.length ? 'Escolher / Trocar' : 'Escolher'}</button>`,
+        ].join(''),
+        larga: r.larga !== false,
+      });
+    }
+
+    if (r.tipo === 'escolha-unica') {
+      const atual = lerEscolhaSubclasseFicha(char, r.campoEscolha);
+      const valor = Array.isArray(atual) ? (atual[0] || '') : (atual || '');
+      const opt = (r.opcoes || []).find((o) => o.nome === valor);
+      return chip({
+        id: `sub-${r.id}`,
+        nome: r.nome,
+        classe,
+        estado: valor || 'Não escolhida',
+        tom: valor ? 'ok' : 'warn',
+        caracteristica: r.caracteristica || [],
+        resumo: r.resumo || '',
+        detalhe: opt?.resumo ? escHtml(opt.resumo) : '',
+        detalheInfo: opt ? `<p><strong>${escHtml(opt.nome)}:</strong> ${escHtml(opt.resumo)}</p>` : '',
+        botoes: `<button class="btn btn-sm btn-secondary" data-sub-recurso-escolher="${escHtml(r.id)}">${valor ? 'Trocar' : 'Escolher'}</button>`,
+      });
+    }
+
+    // Contador padrão
+    const max = Math.max(1, typeof r.max === 'function' ? r.max(ctx) : (Number(r.max) || 1));
+    const gastos = Math.min(max, getGastosRecursoSubclasse(char, r.id));
+    const disp = Math.max(0, max - gastos);
+    const dado = typeof r.dado === 'function' ? r.dado(ctx) : (r.dado || '');
+    const detalheExtra = typeof r.detalheTexto === 'function' ? r.detalheTexto(ctx) : (r.detalheTexto || '');
+    return chip({
+      id: `sub-${r.id}`,
+      nome: r.nome,
+      classe,
+      estado: `${disp}/${max}${dado ? ` (${dado})` : ''} · ${rotuloRecarga(r.recarga)}`,
+      tom: disp > 0 ? 'ok' : 'off',
+      caracteristica: r.caracteristica || [],
+      resumo: r.resumo || '',
+      detalhe: detalheExtra ? escHtml(detalheExtra) : '',
+      botoes: [
+        botao('Usar', `data-sub-recurso-usar="${escHtml(r.id)}"`, { desabilitado: disp <= 0 }),
+        gastos > 0 ? botao('+1', `data-sub-recurso-restaurar="${escHtml(r.id)}"`, { variante: 'secondary', titulo: 'Restaurar 1 uso' }) : '',
+      ].join(''),
+    });
+  });
+}
+
+function abrirModalEscolhaSubclasse(recursoId) {
+  const r = RECURSOS_SUBCLASSE.find((x) => x.id === recursoId);
+  if (!r) return;
+  const nivel = nivelNa(char, r.classe) || 1;
+  const ctx = contextoRecursoSubclasse(char, r.classe, nivel);
+  const atual = lerEscolhaSubclasseFicha(char, r.campoEscolha);
+
+  if (r.tipo === 'escolha-unica') {
+    const selecionado = Array.isArray(atual) ? (atual[0] || '') : (atual || '');
+    const corpo = `
+      <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:10px">${escHtml(r.resumo || '')}</p>
+      <div id="modal-sub-escolhas-lista" style="display:flex;flex-direction:column;gap:8px">
+        ${(r.opcoes || []).map((o) => {
+          const bloqueado = (o.nivelMin || 1) > nivel;
+          const checked = selecionado === o.nome ? 'checked' : '';
+          return `
+            <label style="display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--border-light);border-radius:8px;cursor:${bloqueado ? 'not-allowed' : 'pointer'};opacity:${bloqueado ? '0.55' : '1'}">
+              <input type="radio" name="sub-escolha-unica" value="${escHtml(o.nome)}" ${checked} ${bloqueado ? 'disabled' : ''} style="margin-top:3px">
+              <div>
+                <strong>${escHtml(o.nome)}</strong>${bloqueado ? ` <span class="badge">Nv ${o.nivelMin}+</span>` : ''}
+                ${o.resumo ? `<div style="font-size:0.8rem;color:var(--text-muted);margin-top:2px">${escHtml(o.resumo)}</div>` : ''}
+              </div>
+            </label>`;
+        }).join('')}
+      </div>`;
+    const acoes = `
+      <button class="btn btn-secondary" onclick="fecharModal()">Cancelar</button>
+      <button class="btn btn-primary" id="btn-salvar-sub-escolha">Salvar</button>`;
+    abrirModal(r.nome, corpo, acoes);
+    document.getElementById('btn-salvar-sub-escolha')?.addEventListener('click', () => {
+      const marcado = document.querySelector('input[name="sub-escolha-unica"]:checked')?.value || '';
+      if (!marcado) return;
+      gravarEscolhaSubclasseFicha(char, r.campoEscolha, marcado);
+      salvar();
+      window.fecharModal?.();
+      renderFichaCompleta();
+    });
+    return;
+  }
+
+  // lista-escolhas (multi-select até `esperadas`)
+  const escolhidos = new Set(Array.isArray(atual) ? atual : (atual ? [atual] : []));
+  const max = typeof r.esperadas === 'function' ? r.esperadas(ctx) : (r.esperadas || 1);
+  const corpo = `
+    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:6px">${escHtml(r.resumo || '')}</p>
+    <p style="font-size:0.85rem;margin-bottom:10px">Escolha até <strong>${max}</strong> opção(ões): <span id="sub-escolha-contagem">${escolhidos.size}/${max}</span></p>
+    <div id="modal-sub-escolhas-lista" style="display:flex;flex-direction:column;gap:8px">
+      ${(r.opcoes || []).map((o) => {
+        const bloqueado = (o.nivelMin || 1) > nivel;
+        const checked = escolhidos.has(o.nome) ? 'checked' : '';
+        return `
+          <label style="display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--border-light);border-radius:8px;cursor:${bloqueado ? 'not-allowed' : 'pointer'};opacity:${bloqueado ? '0.55' : '1'}">
+            <input type="checkbox" class="sub-escolha-multi" value="${escHtml(o.nome)}" ${checked} ${bloqueado ? 'disabled' : ''} style="margin-top:3px">
+            <div>
+              <strong>${escHtml(o.nome)}</strong>${bloqueado ? ` <span class="badge">Nv ${o.nivelMin}+</span>` : ''}
+              ${o.resumo ? `<div style="font-size:0.8rem;color:var(--text-muted);margin-top:2px">${escHtml(o.resumo)}</div>` : ''}
+            </div>
+          </label>`;
+      }).join('')}
+    </div>`;
+  const acoes = `
+    <button class="btn btn-secondary" onclick="fecharModal()">Cancelar</button>
+    <button class="btn btn-primary" id="btn-salvar-sub-escolha">Salvar</button>`;
+  abrirModal(r.nome, corpo, acoes);
+
+  const checks = [...document.querySelectorAll('.sub-escolha-multi')];
+  const atualizarEstado = () => {
+    const marcados = checks.filter((c) => c.checked);
+    const elCont = document.getElementById('sub-escolha-contagem');
+    if (elCont) elCont.textContent = `${marcados.length}/${max}`;
+    for (const c of checks) {
+      if (c.checked) continue;
+      const opt = (r.opcoes || []).find((o) => o.nome === c.value);
+      const bloqueadoNivel = (opt?.nivelMin || 1) > nivel;
+      c.disabled = bloqueadoNivel || marcados.length >= max;
+    }
+  };
+  checks.forEach((c) => c.addEventListener('change', atualizarEstado));
+  atualizarEstado();
+
+  document.getElementById('btn-salvar-sub-escolha')?.addEventListener('click', () => {
+    const sel = checks.filter((c) => c.checked).map((c) => c.value);
+    gravarEscolhaSubclasseFicha(char, r.campoEscolha, sel);
+    salvar();
+    window.fecharModal?.();
+    renderFichaCompleta();
+  });
+}
+
 // ---------------- Classes conjuradoras ----------------
 
 /**
@@ -177,6 +374,7 @@ function gruposMago(e) {
       detalhe: e.memorizarMagiaAtivo ? 'Memorizar Magia: trocar 1 magia preparada no Descanso Curto.' : '',
     }),
   ];
+  chips.push(...chipsSubclasse('Mago'));
   return grupo('Recursos do Mago:', chips, { id: 'painel-recursos-mago' });
 }
 
@@ -285,6 +483,7 @@ function gruposBruxo(e) {
       });
     }),
   ];
+  chips.push(...chipsSubclasse('Bruxo'));
   return grupo('Recursos do Bruxo:', chips);
 }
 
@@ -339,6 +538,7 @@ function gruposFeiticeiro(e) {
       larga: true,
     }) : '',
   ];
+  chips.push(...chipsSubclasse('Feiticeiro'));
   return grupo('Recursos do Feiticeiro:', chips);
 }
 
@@ -376,6 +576,7 @@ function gruposDruida(e) {
       botoes: '<button class="btn btn-sm btn-secondary" data-druida-iniciativa="1">Iniciativa (Arquidruida)</button>',
     }) : '',
   ];
+  chips.push(...chipsSubclasse('Druida'));
   return grupo('Recursos do Druida:', chips);
 }
 
@@ -408,6 +609,7 @@ function gruposGuardiao(e) {
     notaPassiva(e.cacadorPrecisoAtivo, 'Caçador Preciso: ataques contra alvo marcado têm vantagem.'),
     notaPassiva(e.sentidosSelvagensAtivo, `Sentidos Selvagens: ${comQuadrados('Visão às Cegas 9 m')}.`),
   ].join('');
+  chips.push(...chipsSubclasse('Guardião'));
   return grupo('Recursos do Guardião:', chips, { notas });
 }
 
@@ -426,6 +628,7 @@ function gruposBardo(e) {
       larga: true,
     }),
   ];
+  chips.push(...chipsSubclasse('Bardo'));
   return grupo('Inspiração de Bardo:', chips);
 }
 
@@ -456,6 +659,7 @@ function gruposPaladino(e) {
     notaPassiva(e.auraDevocaoAtiva, 'Aura de Devoção: Imunidade a Enfeitiçado na aura.'),
     notaPassiva(e.toqueRestauradorAtivo, 'Toque Restaurador: remover condições com 5 PV da reserva.'),
   ].join('');
+  chips.push(...chipsSubclasse('Paladino'));
   return grupo('Recursos do Paladino:', chips, { notas });
 }
 
@@ -486,12 +690,14 @@ function gruposBarbaro(e) {
       ].join(''),
     }),
   ];
+  chips.push(...chipsSubclasse('Bárbaro'));
   return grupo('Fúria:', chips, { tipo: e.ativa ? 'danger' : 'info' });
 }
 
 /** Recursos do Guerreiro (Mestre da Batalha / Combatente Psíquico). */
 function gruposGuerreiro(e) {
-  if (!(e.ehMestreBatalha || e.ehCombatentePsiquico)) return '';
+  const extraSub = chipsSubclasse('Guerreiro');
+  if (!(e.ehMestreBatalha || e.ehCombatentePsiquico || extraSub.length)) return '';
   const chips = [];
   if (e.ehMestreBatalha) {
     chips.push(chip({
@@ -569,6 +775,7 @@ function gruposGuerreiro(e) {
       <span style="font-size:0.85rem">Você tem <strong>${e.manobrasPendentes}</strong> manobra(s) pendente(s) de escolha (Mestre da Batalha).</span>
       <button class="btn btn-sm btn-accent no-print" id="btn-escolher-manobras-pendentes">Escolher agora</button>
     </div>` : '';
+  chips.push(...extraSub);
   return grupo(`Recursos do Guerreiro (${escHtml(subclasseDe(char, 'Guerreiro'))}):`, chips, { notas, extra: pendente });
 }
 
@@ -604,6 +811,7 @@ function gruposMonge(e) {
     notaPassiva(e.sobreviventeAtivo, 'Proficiência em todas as salvaguardas.'),
     notaPassiva(e.defesaSuperiorAtiva, 'Defesa Superior: 3 PF = resist. a todos exceto Energético.'),
   ].join('');
+  chips.push(...chipsSubclasse('Monge'));
   return grupo('Recursos do Monge:', chips, { notas });
 }
 
@@ -658,6 +866,7 @@ function gruposLadino(e) {
     notaPassiva(e.ehAdagaEspiritual, 'Lâminas Psíquicas: 1d6 Psíquico (Acuidade, Arremesso 18/36m). Ação Bônus: 2º ataque 1d4.'),
     notaPassiva(e.ehAdagaEspiritual && e.laminasAlmaAtivas, 'Golpes Teleguiados: dado ao errar ataque. Teleporte Psíquico: gasta dado.'),
   ].join('');
+  chips.push(...chipsSubclasse('Ladino'));
   return grupo(`Recursos do Ladino${e.ehAdagaEspiritual ? ' (Adaga Espiritual)' : ''}:`, chips, { notas });
 }
 
@@ -689,6 +898,10 @@ export function montarRecursosClasse({ temSecaoMagias }) {
   if (bardo) conjuradoras.push(gruposBardo(bardo));
   const paladino = getEstadoRecursosPaladino();
   if (paladino) conjuradoras.push(gruposPaladino(paladino));
+  const chipsClerigo = chipsSubclasse('Clérigo');
+  if (chipsClerigo.length) conjuradoras.push(grupo(`Recursos do Clérigo (${escHtml(subclasseDe(char, 'Clérigo'))}):`, chipsClerigo));
+  const chipsArtifice = chipsSubclasse('Artífice');
+  if (chipsArtifice.length) conjuradoras.push(grupo(`Recursos do Artífice (${escHtml(subclasseDe(char, 'Artífice'))}):`, chipsArtifice));
 
   const furia = getEstadoFuria();
   if (furia) outras.push(gruposBarbaro(furia));
@@ -788,6 +1001,50 @@ export function setupEventosRecursosClasse() {
       if (ev.target !== el || (ev.key !== 'Enter' && ev.key !== ' ')) return;
       ev.preventDefault();
       abrirPopupRecurso(el.dataset.recursoInfo);
+    });
+  });
+
+  containerRef?.querySelectorAll('[data-sub-recurso-usar]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.subRecursoUsar;
+      const r = RECURSOS_SUBCLASSE.find((x) => x.id === id);
+      if (!r) return;
+      const ctx = contextoRecursoSubclasse(char, r.classe, nivelNa(char, r.classe));
+      const max = Math.max(1, typeof r.max === 'function' ? r.max(ctx) : (Number(r.max) || 1));
+      const gastos = getGastosRecursoSubclasse(char, id);
+      if (gastos >= max) return;
+      setGastosRecursoSubclasse(char, id, gastos + 1);
+      salvar();
+      renderFichaCompleta();
+    });
+  });
+
+  containerRef?.querySelectorAll('[data-sub-recurso-restaurar]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.subRecursoRestaurar;
+      const gastos = getGastosRecursoSubclasse(char, id);
+      if (gastos <= 0) return;
+      setGastosRecursoSubclasse(char, id, gastos - 1);
+      salvar();
+      renderFichaCompleta();
+    });
+  });
+
+  containerRef?.querySelectorAll('[data-sub-recurso-item-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.subRecursoItemToggle;
+      const nome = btn.dataset.itemNome;
+      if (!id || !nome) return;
+      const usos = getUsosIndividuais(char, id);
+      usos[nome] = !usos[nome];
+      salvar();
+      renderFichaCompleta();
+    });
+  });
+
+  containerRef?.querySelectorAll('[data-sub-recurso-escolher]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      abrirModalEscolhaSubclasse(btn.dataset.subRecursoEscolher);
     });
   });
 }

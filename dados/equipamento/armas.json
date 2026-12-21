@@ -1,5 +1,5 @@
 {
-  "total": 38,
+  "total": 48,
   "armas": [
     {
       "nome": "Adaga",
@@ -342,6 +342,106 @@
       "maestria": "Afligir",
       "peso": "0,5 kg",
       "custo": "10 PO"
+    },
+    {
+      "nome": "Pistola Semiautomática",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "2d6 Perfurante",
+      "propriedades": "Munição (Alcance 15/45; Bala Moderna), Recarregar (15 disparos)",
+      "maestria": "Afligir",
+      "peso": "1,5 kg",
+      "custo": "— (Moderna)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Revólver",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "2d8 Perfurante",
+      "propriedades": "Munição (Alcance 12/36; Bala Moderna), Recarregar (6 disparos)",
+      "maestria": "Drenar",
+      "peso": "1,5 kg",
+      "custo": "— (Moderna)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Rifle de Caça",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "2d10 Perfurante",
+      "propriedades": "Munição (Alcance 24/72; Bala Moderna), Recarregar (5 disparos), Duas Mãos",
+      "maestria": "Lentidão",
+      "peso": "4 kg",
+      "custo": "— (Moderna)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Rifle Automático",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "2d8 Perfurante",
+      "propriedades": "Munição (Alcance 24/72; Bala Moderna), Fogo em Rajada, Recarregar (30 disparos), Duas Mãos",
+      "maestria": "Lentidão",
+      "peso": "4 kg",
+      "custo": "— (Moderna)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Espingarda",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "2d8 Perfurante",
+      "propriedades": "Munição (Alcance 9/27; Cartucho), Recarregar (2 disparos), Duas Mãos",
+      "maestria": "Empurrar",
+      "peso": "3,5 kg",
+      "custo": "— (Moderna)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Pistola Laser",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "3d6 Radiante",
+      "propriedades": "Munição (Alcance 12/36; Célula de Energia), Recarregar (50 disparos)",
+      "maestria": "Afligir",
+      "peso": "1 kg",
+      "custo": "— (Futurista)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Rifle Laser",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "3d8 Radiante",
+      "propriedades": "Munição (Alcance 30/90; Célula de Energia), Recarregar (30 disparos), Duas Mãos",
+      "maestria": "Lentidão",
+      "peso": "3,5 kg",
+      "custo": "— (Futurista)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Rifle de Antimatéria",
+      "categoria": "Armas Marciais à Distância",
+      "dano": "6d8 Necrótico",
+      "propriedades": "Munição (Alcance 36/108; Célula de Energia), Recarregar (2 disparos), Duas Mãos",
+      "maestria": "Drenar",
+      "peso": "5 kg",
+      "custo": "— (Futurista)",
+      "fonte": "dmg"
+    },
+    {
+      "nome": "Cimitarra de Lâmina Dupla",
+      "categoria": "Armas Marciais Corpo a Corpo",
+      "dano": "2d4 Cortante",
+      "propriedades": "Duas Mãos, Especial (Ação Bônus: ataque adicional 1d4 Cortante com a outra extremidade)",
+      "maestria": "Ágil",
+      "peso": "3 kg",
+      "custo": "100 PO",
+      "fonte": "eberron"
+    },
+    {
+      "nome": "Yklwa",
+      "categoria": "Armas Simples Corpo a Corpo",
+      "dano": "1d8 Perfurante",
+      "propriedades": "Arremesso (Alcance 3/9)",
+      "maestria": "Drenar",
+      "peso": "1,5 kg",
+      "custo": "1 PO",
+      "fonte": "dmg"
     }
   ],
   "propriedades": [

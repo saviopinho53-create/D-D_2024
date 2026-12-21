@@ -2,7 +2,7 @@
 // Renderização de Cards do Level Up - Steps dinâmicos
 // Fase 3: Render de cards
 // ============================================================
-import { CLASSES_INFO, ATRIBUTOS_KEYS, ATRIBUTOS_NOMES, ATRIBUTO_NOME_PARA_KEY } from './dados-classes.js';
+import { CLASSES_INFO, ATRIBUTOS_KEYS, ATRIBUTOS_NOMES, ATRIBUTO_NOME_PARA_KEY, IDIOMAS_COMUNS, IDIOMAS_RAROS, IDIOMAS_CENARIOS } from './dados-classes.js';
 import { getMagiasClasse, getMagiasPorCirculo } from './db.js';
 import { calcMod, bonusProficiencia, escHtml, mdParaHtml, semAcento, toast, abrirModal } from './utils.js';
 import { rotuloPericia } from './opcoes-dominio.js';
@@ -489,8 +489,9 @@ export function renderCardEscolhasClasse(ctx, state) {
     const expertiseAtual = new Set(char.pericias_expertise || []);
     const elegiveisExp = proficientes.filter(p => !expertiseAtual.has(p));
     const idiomasDisponiveis = [
-      'Língua de Sinais Comum', 'Dracônico', 'Anão', 'Élfico',
-      'Gigante', 'Gnômico', 'Goblin', 'Pequenino', 'Orc'
+      ...IDIOMAS_COMUNS.filter(i => i !== 'Comum'),
+      ...IDIOMAS_RAROS,
+      ...IDIOMAS_CENARIOS
     ];
     const idiomasJaPossuidos = new Set(char.idiomas || []);
     const idiomasElegiveis = idiomasDisponiveis.filter(i => !idiomasJaPossuidos.has(i));

@@ -365,6 +365,14 @@ export const IDIOMAS_RAROS = [
   'Infernal', 'Primordial', 'Silvestre', 'Subcomum'
 ];
 
+// Dialetos elementais e idiomas de cenários/suplementos integrados
+// (Primordial, Multiverso, Ravnica, Theros, Tal'Dorei/Wildemount).
+export const IDIOMAS_CENARIOS = [
+  'Aquan (Primordial)', 'Auran (Primordial)', 'Ignan (Primordial)', 'Terran (Primordial)',
+  'Gith', 'Kraul', 'Leonino', 'Loxodon', 'Marquesiano', 'Minotauro',
+  'Qualith', 'Vedalken', 'Zemniano'
+];
+
 // Nomes legíveis dos atributos
 export const ATRIBUTOS_NOMES = {
   forca: "Força",

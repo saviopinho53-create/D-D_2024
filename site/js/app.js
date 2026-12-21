@@ -122,11 +122,11 @@ function processarRota() {
 
   // Definir título padrão
   const titulos = new Map([
-    ['home', 'Ficha 5.5'],
+    ['home', 'Grimório Azul'],
     ['criar', 'Novo Personagem'],
     ['ficha', 'Ficha'],
   ]);
-  definirTituloHeader(titulos.get(pagina) || 'Ficha 5.5');
+  definirTituloHeader(titulos.get(pagina) || 'Grimório Azul');
 
   if (render) {
     render(content, param);

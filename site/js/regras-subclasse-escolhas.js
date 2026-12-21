@@ -47,6 +47,19 @@ const COMPANHEIROS_PRIMAIS = ['Fera da Terra', 'Fera do Céu', 'Fera do Mar'];  
 export const TERRENOS_CIRCULO_TERRA = ['Árido', 'Polar', 'Temperado', 'Tropical'];   // Classes.md:2406
 const PERICIAS_GLAMOUR = ['Atuação', 'Enganação', 'Persuasão'];                      // Classes.md:3480
 // Armas Marciais corpo a corpo sem Duas Mãos (Tasha's p. 68); confrontada com dados/equipamento/armas.json por teste.
+const RUNAS_NV3 = ['Runa da Nuvem', 'Runa do Fogo', 'Runa da Geada', 'Runa da Pedra'];
+const RUNAS_NV7 = [...RUNAS_NV3, 'Runa da Colina', 'Runa da Tempestade'];
+const DISPAROS_ARQUEIRO = [
+  'Flecha Banidora', 'Flecha Sedutora', 'Flecha Explosiva', 'Flecha Debilitante',
+  'Flecha Agarradora', 'Flecha Perfurante', 'Flecha Teleguiada', 'Flecha Sombria',
+];
+const ARMAS_KENSEI_CORPO = ['Espada Longa', 'Machado de Batalha', 'Martelo de Guerra', 'Rapieira', 'Cimitarra', 'Espada Curta', 'Chicote', 'Mangual', 'Maça Estrela', 'Tridente'];
+const ARMAS_KENSEI_DIST = ['Arco Longo', 'Arco Curto', 'Besta de Mão', 'Besta Leve', 'Dardo', 'Funda', 'Zarabatana'];
+const ARMAS_KENSEI_TODAS = [...ARMAS_KENSEI_CORPO, ...ARMAS_KENSEI_DIST];
+const TIPOS_GENIO_LISTA = ['Dao (Terra)', 'Djinni (Ar)', 'Efreeti (Fogo)', 'Marid (Água)'];
+const AURAS_TEMPESTADE_LISTA = ['Deserto', 'Mar', 'Tundra'];
+const AFINIDADES_DIVINA_LISTA = ['Bem (Curar Ferimentos)', 'Mal (Infligir Ferimentos)', 'Ordem (Bênção)', 'Caos (Perdição)', 'Neutralidade (Proteção contra o Bem e Mal)'];
+
 export const ARMAS_LAMINA_CANTANTE = ['Chicote', 'Cimitarra', 'Espada Curta', 'Espada Longa', 'Maça Estrela',
   'Machado de Batalha', 'Mangual', 'Martelo de Guerra', 'Picareta de Guerra', 'Rapieira', 'Tridente'];
 
@@ -201,6 +214,193 @@ export const ESCOLHAS_SUBCLASSE_APP = [
     livro: 'dados/tasha/mago/subclasses_mago.json', tipo: 'subclasse_lamina_arma', campo: 'subclasse_lamina_arma',
     quantidade: 1, opcoes: ARMAS_LAMINA_CANTANTE, destino: 'proficiencias_extra', cartoes: 'armas',
     rotulo: 'Treinamento na Guerra e na Música — arma corpo a corpo de uma mão' },
+
+  // ---------- Suplementos: Concessões Automáticas e Escolhas ----------
+  // Cavaleiro Rúnico (Tasha)
+  { subclasse: 'Cavaleiro Rúnico', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: "Tasha's Cauldron of Everything",
+    automatica: { ferramentas: ['Ferramentas de Ferreiro'] } },
+  { subclasse: 'Cavaleiro Rúnico', nivel: 3, caracteristica: 'Entalhador de Runas',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_cavaleiro_runico_runas_nv3', campo: 'subclasse_cavaleiro_runico_runas_nv3',
+    quantidade: 2, opcoes: RUNAS_NV3, destino: 'escolhas_classe.cavaleiro_runico_runas',
+    rotulo: 'Entalhador de Runas — escolha 2 Runas' },
+  { subclasse: 'Cavaleiro Rúnico', nivel: 7, caracteristica: 'Entalhador de Runas',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_cavaleiro_runico_runas_nv7', campo: 'subclasse_cavaleiro_runico_runas_nv7',
+    quantidade: 1, opcoes: RUNAS_NV7, destino: 'escolhas_classe.cavaleiro_runico_runas',
+    rotulo: 'Entalhador de Runas (Nv 7) — escolha 1 nova Runa' },
+  { subclasse: 'Cavaleiro Rúnico', nivel: 10, caracteristica: 'Entalhador de Runas',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_cavaleiro_runico_runas_nv10', campo: 'subclasse_cavaleiro_runico_runas_nv10',
+    quantidade: 1, opcoes: RUNAS_NV7, destino: 'escolhas_classe.cavaleiro_runico_runas',
+    rotulo: 'Entalhador de Runas (Nv 10) — escolha 1 nova Runa' },
+  { subclasse: 'Cavaleiro Rúnico', nivel: 15, caracteristica: 'Entalhador de Runas',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_cavaleiro_runico_runas_nv15', campo: 'subclasse_cavaleiro_runico_runas_nv15',
+    quantidade: 1, opcoes: RUNAS_NV7, destino: 'escolhas_classe.cavaleiro_runico_runas',
+    rotulo: 'Entalhador de Runas (Nv 15) — escolha 1 nova Runa' },
+
+  // Arqueiro Arcano (Arcana Unleashed / Xanathar)
+  { subclasse: 'Arqueiro Arcano', nivel: 3, caracteristica: 'Conhecimento do Arqueiro Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_pericia', campo: 'subclasse_arqueiro_pericia',
+    quantidade: 1, opcoes: ['Arcanismo', 'Natureza'], destino: 'pericias_proficientes',
+    rotulo: 'Conhecimento do Arqueiro Arcano — perícia' },
+  { subclasse: 'Arqueiro Arcano', nivel: 3, caracteristica: 'Conhecimento do Arqueiro Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_truque', campo: 'subclasse_arqueiro_truque',
+    quantidade: 1, opcoes: ['Prestidigitação', 'Druidismo'], destino: 'truque_de_subclasse',
+    rotulo: 'Conhecimento do Arqueiro Arcano — truque' },
+  { subclasse: 'Arqueiro Arcano', nivel: 3, caracteristica: 'Disparo Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_disparos_nv3', campo: 'subclasse_arqueiro_disparos_nv3',
+    quantidade: 2, opcoes: DISPAROS_ARQUEIRO, destino: 'escolhas_classe.arqueiro_arcano_disparos',
+    rotulo: 'Disparo Arcano — escolha 2 Disparos' },
+  { subclasse: 'Arqueiro Arcano', nivel: 7, caracteristica: 'Disparo Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_disparos_nv7', campo: 'subclasse_arqueiro_disparos_nv7',
+    quantidade: 1, opcoes: DISPAROS_ARQUEIRO, destino: 'escolhas_classe.arqueiro_arcano_disparos',
+    rotulo: 'Disparo Arcano (Nv 7) — escolha 1 novo Disparo' },
+  { subclasse: 'Arqueiro Arcano', nivel: 10, caracteristica: 'Disparo Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_disparos_nv10', campo: 'subclasse_arqueiro_disparos_nv10',
+    quantidade: 1, opcoes: DISPAROS_ARQUEIRO, destino: 'escolhas_classe.arqueiro_arcano_disparos',
+    rotulo: 'Disparo Arcano (Nv 10) — escolha 1 novo Disparo' },
+  { subclasse: 'Arqueiro Arcano', nivel: 15, caracteristica: 'Disparo Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_disparos_nv15', campo: 'subclasse_arqueiro_disparos_nv15',
+    quantidade: 1, opcoes: DISPAROS_ARQUEIRO, destino: 'escolhas_classe.arqueiro_arcano_disparos',
+    rotulo: 'Disparo Arcano (Nv 15) — escolha 1 novo Disparo' },
+  { subclasse: 'Arqueiro Arcano', nivel: 18, caracteristica: 'Disparo Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arqueiro_disparos_nv18', campo: 'subclasse_arqueiro_disparos_nv18',
+    quantidade: 1, opcoes: DISPAROS_ARQUEIRO, destino: 'escolhas_classe.arqueiro_arcano_disparos',
+    rotulo: 'Disparo Arcano (Nv 18) — escolha 1 novo Disparo' },
+
+  // Samurai e Cavaleiro (Xanathar)
+  { subclasse: 'Samurai', nivel: 3, caracteristica: 'Proficiência Bônus',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_samurai_pericia', campo: 'subclasse_samurai_pericia',
+    quantidade: 1, opcoes: ['História', 'Intuição', 'Atuação', 'Persuasão'], destino: 'pericias_proficientes',
+    rotulo: 'Samurai — perícia bônus' },
+  { subclasse: 'Cavaleiro', nivel: 3, caracteristica: 'Proficiência Bônus',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_cavaleiro_pericia', campo: 'subclasse_cavaleiro_pericia',
+    quantidade: 1, opcoes: ['Adestrar Animais', 'História', 'Intuição', 'Atuação', 'Persuasão'], destino: 'pericias_proficientes',
+    rotulo: 'Cavaleiro — perícia bônus' },
+
+  // Caminho do Kensei (Xanathar)
+  { subclasse: 'Caminho do Kensei', nivel: 3, caracteristica: 'Caminho do Pincel',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_kensei_ferramenta', campo: 'subclasse_kensei_ferramenta',
+    quantidade: 1, opcoes: ['Suprimentos de Calígrafo', 'Suprimentos de Pintor'], destino: 'proficiencias_ferramentas',
+    rotulo: 'Caminho do Pincel — ferramenta de artesão' },
+  { subclasse: 'Caminho do Kensei', nivel: 3, caracteristica: 'Armas Kensei',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_kensei_corpo', campo: 'subclasse_kensei_corpo',
+    quantidade: 1, opcoes: ARMAS_KENSEI_CORPO, destino: 'escolhas_classe.kensei_armas',
+    rotulo: 'Armas Kensei — arma corpo a corpo' },
+  { subclasse: 'Caminho do Kensei', nivel: 3, caracteristica: 'Armas Kensei',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_kensei_dist', campo: 'subclasse_kensei_dist',
+    quantidade: 1, opcoes: ARMAS_KENSEI_DIST, destino: 'escolhas_classe.kensei_armas',
+    rotulo: 'Armas Kensei — arma à distância' },
+  { subclasse: 'Caminho do Kensei', nivel: 6, caracteristica: 'Armas Kensei',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_kensei_nv6', campo: 'subclasse_kensei_nv6',
+    quantidade: 1, opcoes: ARMAS_KENSEI_TODAS, destino: 'escolhas_classe.kensei_armas',
+    rotulo: 'Armas Kensei (Nv 6) — escolha 1 nova arma' },
+  { subclasse: 'Caminho do Kensei', nivel: 11, caracteristica: 'Armas Kensei',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_kensei_nv11', campo: 'subclasse_kensei_nv11',
+    quantidade: 1, opcoes: ARMAS_KENSEI_TODAS, destino: 'escolhas_classe.kensei_armas',
+    rotulo: 'Armas Kensei (Nv 11) — escolha 1 nova arma' },
+  { subclasse: 'Caminho do Kensei', nivel: 17, caracteristica: 'Armas Kensei',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_kensei_nv17', campo: 'subclasse_kensei_nv17',
+    quantidade: 1, opcoes: ARMAS_KENSEI_TODAS, destino: 'escolhas_classe.kensei_armas',
+    rotulo: 'Armas Kensei (Nv 17) — escolha 1 nova arma' },
+
+  // Caminho do Dragão Ascendente (Fizban) & Alma de Cobalto (Tal'Dorei)
+  { subclasse: 'Caminho do Dragão Ascendente', nivel: 3, caracteristica: 'Discípulo Dracônico',
+    livro: "Fizban's Treasury of Dragons", tipo: 'subclasse_dragao_monge_pericia', campo: 'subclasse_dragao_monge_pericia',
+    quantidade: 1, opcoes: ['Intimidação', 'Persuasão'], destino: 'pericias_proficientes',
+    rotulo: 'Presença Dracônica — perícia' },
+  { subclasse: 'Caminho da Alma de Cobalto', nivel: 3, caracteristica: 'Erudição Mística',
+    livro: "Tal'Dorei Campaign Setting Reborn", tipo: 'subclasse_cobalto_pericia', campo: 'subclasse_cobalto_pericia',
+    quantidade: 1, opcoes: ['Arcanismo', 'História', 'Investigação', 'Natureza', 'Religião'], destino: 'pericias_proficientes',
+    rotulo: 'Erudição Mística — perícia' },
+
+  // Bárbaro — Arauto da Tempestade (Xanathar)
+  { subclasse: 'Trilha do Arauto da Tempestade', nivel: 3, caracteristica: 'Aura da Tempestade',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_arauto_aura', campo: 'subclasse_arauto_aura',
+    quantidade: 1, opcoes: AURAS_TEMPESTADE_LISTA, destino: 'escolhas_classe.arauto_tempestade_aura',
+    rotulo: 'Aura da Tempestade — ambiente' },
+
+  // Bardo — Colégio das Espadas (Xanathar)
+  { subclasse: 'Colégio das Espadas', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: "Xanathar's Guide to Everything",
+    automatica: { extras: ['Armadura Média', 'Cimitarra'] } },
+  { subclasse: 'Colégio das Espadas', nivel: 3, caracteristica: 'Estilo de Luta',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_espadas_estilo', campo: 'subclasse_espadas_estilo',
+    quantidade: 1, opcoes: ['Duelismo', 'Combate com Duas Armas'], destino: 'escolhas_classe.estilo_luta',
+    rotulo: 'Colégio das Espadas — Estilo de Luta' },
+
+  // Feiticeiro — Alma Divina (Xanathar)
+  { subclasse: 'Alma Divina', nivel: 3, caracteristica: 'Magia Divina',
+    livro: "Xanathar's Guide to Everything", tipo: 'subclasse_alma_divina', campo: 'subclasse_alma_divina',
+    quantidade: 1, opcoes: AFINIDADES_DIVINA_LISTA, destino: 'escolhas_classe.alma_divina_afinidade',
+    rotulo: 'Magia Divina — afinidade' },
+
+  // Bruxo — O Gênio (Tasha)
+  { subclasse: 'O Gênio', nivel: 3, caracteristica: 'Receptáculo do Gênio',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_genio_tipo', campo: 'subclasse_genio_tipo',
+    quantidade: 1, opcoes: TIPOS_GENIO_LISTA, destino: 'escolhas_classe.genio_tipo',
+    rotulo: 'Patrono Gênio — escolha o tipo de Gênio' },
+
+  // Guardião — Protetor Dracônico (Fizban)
+  { subclasse: 'Protetor Dracônico', nivel: 3, caracteristica: 'Companheiro Dracônico',
+    livro: "Fizban's Treasury of Dragons", tipo: 'subclasse_protetor_draconico_elem', campo: 'subclasse_protetor_draconico_elem',
+    quantidade: 1, opcoes: TIPOS_DANO_DRACONICO, destino: 'escolhas_classe.protetor_draconico_elemento',
+    rotulo: 'Companheiro Dracônico — elemento' },
+
+  // Clérigo — Domínios extras
+  { subclasse: 'Domínio Arcano', nivel: 3, caracteristica: 'Iniciado Arcano',
+    livro: 'Arcana Unleashed',
+    automatica: { pericias: ['Arcanismo'] } },
+  { subclasse: 'Domínio Arcano', nivel: 3, caracteristica: 'Iniciado Arcano',
+    livro: 'Arcana Unleashed', tipo: 'subclasse_arcano_truques', campo: 'subclasse_arcano_truques',
+    quantidade: 2, fonteOpcoes: 'truques-mago', destino: 'truque_de_subclasse', cartoes: 'magias',
+    rotulo: 'Iniciado Arcano — escolha 2 truques de Mago' },
+  { subclasse: 'Domínio da Forja', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: "Xanathar's Guide to Everything",
+    automatica: { extras: ['Armadura Pesada'], ferramentas: ['Ferramentas de Ferreiro'] } },
+  { subclasse: 'Domínio da Tempestade', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: 'PHB 2014 (adaptado 5.5e)',
+    automatica: { extras: ['Armadura Pesada', 'Armas Marciais'] } },
+  { subclasse: 'Domínio do Crepúsculo', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: "Tasha's Cauldron of Everything",
+    automatica: { extras: ['Armadura Pesada', 'Armas Marciais'] } },
+  { subclasse: 'Domínio da Morte', nivel: 3, caracteristica: 'Proficiência Bônus',
+    livro: 'Livro do Mestre (DMG)',
+    automatica: { extras: ['Armas Marciais'] } },
+  { subclasse: 'Domínio da Ordem', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: "Tasha's Cauldron of Everything",
+    automatica: { extras: ['Armadura Pesada'] } },
+  { subclasse: 'Domínio da Ordem', nivel: 3, caracteristica: 'Proficiências Bônus',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_ordem_pericia', campo: 'subclasse_ordem_pericia',
+    quantidade: 1, opcoes: ['Intimidação', 'Persuasão'], destino: 'pericias_proficientes',
+    rotulo: 'Domínio da Ordem — perícia bônus' },
+  { subclasse: 'Domínio da Paz', nivel: 3, caracteristica: 'Implemento da Paz',
+    livro: "Tasha's Cauldron of Everything", tipo: 'subclasse_paz_pericia', campo: 'subclasse_paz_pericia',
+    quantidade: 1, opcoes: ['Atuação', 'Intuição', 'Persuasão'], destino: 'pericias_proficientes',
+    rotulo: 'Implemento da Paz — perícia bônus' },
+  { subclasse: 'Domínio da Natureza', nivel: 3, caracteristica: 'Acólito da Natureza',
+    livro: 'PHB 2014 (adaptado 5.5e)',
+    automatica: { extras: ['Armadura Pesada'] } },
+  { subclasse: 'Domínio da Natureza', nivel: 3, caracteristica: 'Acólito da Natureza',
+    livro: 'PHB 2014 (adaptado 5.5e)', tipo: 'subclasse_natureza_pericia', campo: 'subclasse_natureza_pericia',
+    quantidade: 1, opcoes: ['Adestrar Animais', 'Natureza', 'Sobrevivência'], destino: 'pericias_proficientes',
+    rotulo: 'Acólito da Natureza — perícia bônus' },
+  { subclasse: 'Domínio do Conhecimento', nivel: 3, caracteristica: 'Bênçãos do Conhecimento',
+    livro: 'PHB 2014 (adaptado 5.5e)', tipo: 'subclasse_conhecimento_pericias', campo: 'subclasse_conhecimento_pericias',
+    quantidade: 2, opcoes: ['Arcanismo', 'História', 'Natureza', 'Religião'], destino: 'pericias_proficientes',
+    rotulo: 'Bênçãos do Conhecimento — escolha 2 perícias' },
+
+  // Ladino — Batedor e Mentor (Xanathar)
+  { subclasse: 'Batedor', nivel: 3, caracteristica: 'Sobrevivente',
+    livro: "Xanathar's Guide to Everything",
+    automatica: { pericias: ['Natureza', 'Sobrevivência'] } },
+  { subclasse: 'Mentor', nivel: 3, caracteristica: 'Mestre da Intriga',
+    livro: "Xanathar's Guide to Everything",
+    automatica: { ferramentas: ['Kit de Disfarce', 'Kit de Falsificação'] } },
+
+  // Artífice — Reanimador (Ravenloft)
+  { subclasse: 'Reanimador', nivel: 3, caracteristica: 'Ferramentas da Profissão',
+    livro: 'Ravenloft: The Horrors Within',
+    automatica: { ferramentas: ['Ferramentas de Coureiro'], pericias: ['Medicina'] } },
 ];
 
 /**

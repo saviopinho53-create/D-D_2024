@@ -186,10 +186,23 @@ export async function getItensMagicos() {
       const base = await fetchJSON('livro-do-mestre/capitulo7/itens_magicos.json');
       if (!base) return null;
       const extras = [];
+      const idsVistos = new Set(base.itens.map((x) => x.id));
       for (const { pasta } of classesDeExpansao()) {
         const d = await fetchJSON(`${pasta}/itens_magicos.json`);
         if (!d) return null;
-        for (const i of d?.itens || []) if (!base.itens.some((x) => x.id === i.id)) extras.push(i);
+        for (const i of d?.itens || []) {
+          if (!idsVistos.has(i.id)) {
+            idsVistos.add(i.id);
+            extras.push(i);
+          }
+        }
+      }
+      const sup = await fetchJSON('expansao/itens_magicos_suplementos.json');
+      for (const i of sup?.itens || []) {
+        if (!idsVistos.has(i.id)) {
+          idsVistos.add(i.id);
+          extras.push(i);
+        }
       }
       const itens = [...base.itens, ...extras].sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
       return { ...base, total_itens: itens.length, itens };
