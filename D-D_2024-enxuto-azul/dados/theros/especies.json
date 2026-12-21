@@ -1,0 +1,33 @@
+{
+  "total": 1,
+  "especies": [
+    {
+      "nome": "Leonino",
+      "nome_en": "Leonin",
+      "fonte": "theros",
+      "descricao": "Orgulhosos guerreiros leoninos das planícies de Oreskos em Theros (Odisseia Mítica de Theros adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Velocidade Felina",
+          "descricao": "Seu deslocamento base de caminhada é 10,5 metros."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Garras",
+          "descricao": "Seus ataques desarmados causam 1d4 + modificador de Força de dano Cortante."
+        },
+        {
+          "nome": "Instintos de Caçador",
+          "descricao": "Você ganha proficiência em uma perícia entre: Atletismo, Intimidação, Percepção ou Sobrevivência."
+        },
+        {
+          "nome": "Rugido Aterrorizante",
+          "descricao": "Com uma Ação Bônus (1/Descanso Curto ou Longo), criaturas à escolha em até 3 metros fazem Salvaguarda de Sabedoria (CD 8 + BP + CON) ou ficam Amedrontadas até o fim do seu próximo turno."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "classe": "Bárbaro",
+  "subclasses": [
+    {
+      "nome": "Caminho do Gigante",
+      "nome_en": "Path of the Giant",
+      "fonte": "bigby",
+      "descricao": "Canaliza a fúria primordial dos gigantes, crescendo em estatura e infundindo armas com poder elemental (Bigby adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Poder do Gigante",
+          "descricao": "Aprende o idioma Gigante e o truque Taumaturgia."
+        },
+        {
+          "nivel": 3,
+          "nome": "Estrago do Gigante",
+          "descricao": "Em Fúria, seu tamanho torna-se Grande, seu alcance aumenta em 1,5 m e armas de arremesso recebem o bônus de dano de Fúria."
+        },
+        {
+          "nivel": 6,
+          "nome": "Cutelo Elemental",
+          "descricao": "Em Fúria, infunde uma arma com dano Ácido, Elétrico, Gélido, Ígneo ou Trovejante (+1d6 extra) e propriedade Arremesso (6/18 m) que retorna à sua mão."
+        },
+        {
+          "nivel": 10,
+          "nome": "Arremesso Poderoso",
+          "descricao": "Com Ação Bônus em Fúria, arremessa uma criatura Média ou menor até 9 metros."
+        },
+        {
+          "nivel": 14,
+          "nome": "Colosso Demiúrgico",
+          "descricao": "Em Fúria pode tornar-se Enorme (+3 m alcance) e o dano do Cutelo Elemental sobe para +2d6."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho da Fera",
+      "nome_en": "Path of the Beast",
+      "fonte": "tasha",
+      "descricao": "Desperta uma maldição ou herança bestial durante a Fúria, manifestando armas naturais (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Forma da Fera",
+          "descricao": "Ao entrar em Fúria, escolhe Mordida (1d8 Perfurante, recupera BP de PV 1/turno se com metade ou menos de PV), Garras (1d6 Cortante, +1 ataque extra) ou Cauda (1d8 Perfurante, Alcance 3 m, Reação +1d8 CA)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Alma Bestial",
+          "descricao": "Seus ataques naturais contam como mágicos; após Descanso Curto/Longo escolhe natação, escalada ou salto aprimorado."
+        },
+        {
+          "nivel": 10,
+          "nome": "Fúria Infecciosa",
+          "descricao": "Ao acertar com arma natural, força o alvo a atacar um aliado ou sofrer 2d12 Psíquico (usos = BP/Descanso Longo)."
+        },
+        {
+          "nivel": 14,
+          "nome": "Chamado da Caçada",
+          "descricao": "Ao entrar em Fúria, marca aliados (até mod. CON) que ganham 5 PV temp e +1d6 de dano extra 1/turno."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho da Magia Selvagem",
+      "nome_en": "Path of Wild Magic",
+      "fonte": "tasha",
+      "descricao": "Infunde a Fúria com energia caótica da Agrestia das Fadas e dos Planos Exteriores (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Consciência Mágica",
+          "descricao": "Com Ação (BP/Descanso Longo), detecta magias e itens mágicos a até 18 metros."
+        },
+        {
+          "nivel": 3,
+          "nome": "Surto Selvagem",
+          "descricao": "Ao entrar em Fúria, rola 1d8 na tabela de Magia Selvagem para manifestar um efeito arcano imediato."
+        },
+        {
+          "nivel": 6,
+          "nome": "Reforço Mágico",
+          "descricao": "Com Ação (BP/Descanso Longo), concede +1d3 em ataques/testes por 10 min ou restaura um espaço de magia de 1º–3º círculo a um aliado."
+        },
+        {
+          "nivel": 10,
+          "nome": "Reação Instável",
+          "descricao": "Com Reação ao sofrer dano ou falhar em salvaguarda em Fúria, rola novamente na tabela de Surto Selvagem."
+        },
+        {
+          "nivel": 14,
+          "nome": "Surto Controlado",
+          "descricao": "Ao rolar na tabela de Magia Selvagem, rola dois d8 e escolhe qual efeito aplicar."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho do Guardião Ancestral",
+      "nome_en": "Path of the Ancestral Guardian",
+      "fonte": "xanathar",
+      "descricao": "Invoca espíritos ancestrais em Fúria para proteger aliados e atrair ataques inimigos (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Protetores Ancestrais",
+          "descricao": "Em Fúria, a primeira criatura que você acertar no turno tem desvantagem em ataques contra outros alvos, e aliados têm resistência ao dano dela."
+        },
+        {
+          "nivel": 6,
+          "nome": "Escudo Espiritual",
+          "descricao": "Com Reação em Fúria, reduz em 2d6 (3d6 nv10, 4d6 nv14) o dano sofrido por um aliado a até 9 metros."
+        },
+        {
+          "nivel": 10,
+          "nome": "Consultar os Espíritos",
+          "descricao": "Pode conjurar Augúrio ou Clarividência (1/Descanso Curto ou Longo)."
+        },
+        {
+          "nivel": 14,
+          "nome": "Ancestrais Vingativos",
+          "descricao": "Ao usar Escudo Espiritual, o atacante sofre dano de Energia igual ao dano reduzido."
+        }
+      ]
+    }
+  ]
+}

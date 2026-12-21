@@ -1,0 +1,128 @@
+{
+  "total": 5,
+  "especies": [
+    {
+      "nome": "Warforged",
+      "nome_en": "Warforged",
+      "fonte": "eberron",
+      "pagina_pdf": 46,
+      "tracos": [
+        {
+          "nome": "Resiliência de Construto",
+          "nome_en": "Construct Resilience",
+          "descricao": "Você tem Resistência a dano Venenoso. Você também tem Vantagem em Salvaguardas para evitar ou encerrar a condição Envenenado."
+        },
+        {
+          "nome": "Proteção Integrada",
+          "nome_en": "Integrated Protection",
+          "descricao": "Você ganha +1 de bônus na Classe de Armadura. Além disso, a armadura que você vestiu não pode ser removida contra a sua vontade enquanto você estiver vivo."
+        },
+        {
+          "nome": "Descanso do Sentinela",
+          "nome_en": "Sentry's Rest",
+          "descricao": "Você não precisa dormir, e magia não pode fazê-lo dormir. Você pode completar um Descanso Longo em 6 horas se passar essas horas em um estado inativo e imóvel. Durante esse tempo, você parece inerte, mas permanece consciente."
+        },
+        {
+          "nome": "Projeto Especializado",
+          "nome_en": "Specialized Design",
+          "descricao": "Você ganha proficiência em uma perícia e em uma ferramenta à sua escolha."
+        },
+        {
+          "nome": "Incansável",
+          "nome_en": "Tireless",
+          "descricao": "Você não adquire níveis de Exaustão por desidratação, desnutrição ou asfixia."
+        }
+      ],
+      "descricao": "Os Warforged são seres mecânicos construídos como armas para lutar na Última Guerra. Um avanço inesperado produziu seres sencientes feitos de madeira e metal que, ainda assim, sentem dor e emoção.\n**Tipo de Criatura:** Construto",
+      "texto_completo": "## Warforged\n\nOs Warforged são seres mecânicos construídos como armas para lutar na Última Guerra. Um avanço inesperado produziu seres sencientes feitos de madeira e metal que, ainda assim, sentem dor e emoção.\n\nOs Warforged combinam materiais orgânicos e inorgânicos. Cordas semelhantes a raízes, infundidas com fluidos alquímicos, servem como músculos e envolvem uma estrutura de aço, madeira escura ou pedra. Placas blindadas formam uma carapaça protetora externa e reforçam as articulações. Quanto mais um Warforged cultiva sua individualidade, mais provável é que modifique o próprio corpo, procurando um artífice para personalizar a aparência de seu rosto, membros e placas.\n\n### Traços de Warforged\n\n**Tipo de Criatura:** Construto\n\n**Tamanho:** Médio (cerca de 1,80-2,40 metros de altura) ou Pequeno (cerca de 0,90-1,20 metro de altura), escolhido ao selecionar esta espécie\n\n**Deslocamento:** 9 metros\n\n**Resiliência de Construto.** Você tem Resistência a dano Venenoso. Você também tem Vantagem em Salvaguardas para evitar ou encerrar a condição Envenenado.\n\n**Proteção Integrada.** Você ganha +1 de bônus na Classe de Armadura. Além disso, a armadura que você vestiu não pode ser removida contra a sua vontade enquanto você estiver vivo.\n\n**Descanso do Sentinela.** Você não precisa dormir, e magia não pode fazê-lo dormir. Você pode completar um Descanso Longo em 6 horas se passar essas horas em um estado inativo e imóvel. Durante esse tempo, você parece inerte, mas permanece consciente.\n\n**Projeto Especializado.** Você ganha proficiência em uma perícia e em uma ferramenta à sua escolha.\n\n**Incansável.** Você não adquire níveis de Exaustão por desidratação, desnutrição ou asfixia."
+    },
+    {
+      "nome": "Metamorfo",
+      "nome_en": "Changeling",
+      "fonte": "eberron",
+      "descricao": "Transmorfos de Eberron capazes de alterar sua aparência, voz e tamanho à vontade (Eberron: Forge of the Artificer 5.5e).",
+      "tracos": [
+        {
+          "nome": "Tipo de Criatura",
+          "descricao": "Você é um Feérico (ou Humanoide). Seu tamanho é Médio ou Pequeno (à escolha). Deslocamento: 9 metros."
+        },
+        {
+          "nome": "Mudar Forma",
+          "descricao": "Com uma Ação, você altera sua aparência e voz para qualquer humanoide que já tenha visto, incluindo mudar entre Médio e Pequeno. Suas estatísticas permanecem iguais."
+        },
+        {
+          "nome": "Instintos Metamorfos",
+          "descricao": "Você ganha proficiência em duas perícias à sua escolha entre: Atuação, Enganação, Intimidação, Intuição ou Persuasão."
+        }
+      ]
+    },
+    {
+      "nome": "Kalashtar",
+      "nome_en": "Kalashtar",
+      "fonte": "eberron",
+      "descricao": "Humanoides ligados a espíritos quori de Dal Quor dotados de telepatia e defesa psíquica (Eberron: Forge of the Artificer 5.5e).",
+      "tracos": [
+        {
+          "nome": "Disciplina Mental",
+          "descricao": "Você tem Resistência a dano Psíquico."
+        },
+        {
+          "nome": "Mente Dual",
+          "descricao": "Você tem Vantagem em todas as Salvaguardas de Sabedoria."
+        },
+        {
+          "nome": "Ligação Mental",
+          "descricao": "Você pode falar telepaticamente com qualquer criatura que possa ver a até 3 m × seu nível; ela pode responder telepaticamente enquanto permanecer no alcance."
+        },
+        {
+          "nome": "Cortado dos Sonhos",
+          "descricao": "Magia não pode colocá-lo para dormir e você é imune a pesadelos mágicos."
+        }
+      ]
+    },
+    {
+      "nome": "Khoravar",
+      "nome_en": "Khoravar (Half-Elf)",
+      "fonte": "eberron",
+      "descricao": "Meio-elfos de Khorvaire que combinam herança feérica e versatilidade social (Eberron: Forge of the Artificer 5.5e).",
+      "tracos": [
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Versatilidade Letal",
+          "descricao": "Você ganha proficiência em uma perícia à sua escolha."
+        },
+        {
+          "nome": "Amigos de Longa Data",
+          "descricao": "Você conhece o truque Amizade. No nível 3, sempre tem Enfeitiçar Pessoa preparada; no nível 5, sempre tem Sugestão preparada (1/Descanso Longo sem espaço ou usando seus espaços de magia)."
+        }
+      ]
+    },
+    {
+      "nome": "Transmorfo",
+      "nome_en": "Shifter",
+      "fonte": "eberron",
+      "descricao": "Descendentes de licantropos capazes de assumir aspectos bestiais em combate (Eberron: Forge of the Artificer 5.5e).",
+      "tracos": [
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Instintos Bestiais",
+          "descricao": "Você ganha proficiência em uma perícia à sua escolha entre: Acrobacia, Atletismo, Intimidação ou Sobrevivência."
+        },
+        {
+          "nome": "Transformação",
+          "descricao": "Com uma Ação Bônus (usos = Bônus de Proficiência por Descanso Longo), você assume uma forma bestial por 1 minuto, ganhando PV Temporários iguais a 2 × seu Bônus de Proficiência e o benefício da sua linhagem escolhida (Pele-Bestial, Dente-Longo, Passo-Ligeiro ou Caça-Selvagem)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "total": 25,
+  "especies": [
+    {
+      "nome": "Eladrin",
+      "nome_en": "Eladrin",
+      "fonte": "multiverse",
+      "descricao": "Elfos da Agrestia das Fadas sintonizados às quatro estações — Outono, Inverno, Primavera e Verão (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Passo Feérico",
+          "descricao": "Com uma Ação Bônus (usos = Bônus de Proficiência por Descanso Longo), você se teleporta magicamente até 9 metros para um espaço desocupado que possa ver. A partir do nível 3, seu Passo Feérico aplica o efeito adicional da sua Estação Feérica atual (você pode mudar de estação após um Descanso Longo)."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Sentidos Aguçados",
+          "descricao": "Você tem proficiência na perícia Percepção."
+        },
+        {
+          "nome": "Transe",
+          "descricao": "Você não precisa dormir e completa um Descanso Longo em 4 horas meditando. Ao terminar o Transe, escolhe duas proficiências em armas ou ferramentas até o próximo Transe."
+        }
+      ]
+    },
+    {
+      "nome": "Shadar-kai",
+      "nome_en": "Shadar-kai",
+      "fonte": "multiverse",
+      "descricao": "Elfos ligados ao Pendor das Sombras e à Rainha Corvo, marcados por resiliência sombria (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Resistência Necrótica",
+          "descricao": "Você tem Resistência a dano Necrótico."
+        },
+        {
+          "nome": "Bênção da Rainha Corvo",
+          "descricao": "Com uma Ação Bônus (usos = Bônus de Proficiência por Descanso Longo), você se teleporta até 9 metros para um espaço desocupado que possa ver. A partir do nível 3, você também ganha Resistência a TODOS os tipos de dano até o início do seu próximo turno."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Sentidos Aguçados",
+          "descricao": "Você tem proficiência na perícia Percepção."
+        },
+        {
+          "nome": "Transe",
+          "descricao": "Você completa um Descanso Longo em 4 horas e ganha 2 proficiências móveis em armas ou ferramentas."
+        }
+      ]
+    },
+    {
+      "nome": "Elfo do Mar",
+      "nome_en": "Sea Elf",
+      "fonte": "multiverse",
+      "descricao": "Elfos aquáticos que habitam as profundezas oceânicas e comandam a vida marinha (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Filho do Mar",
+          "descricao": "Você pode respirar ar e água, possui deslocamento de natação igual ao seu deslocamento de caminhada (9 metros) e tem Resistência a dano Gélido."
+        },
+        {
+          "nome": "Amigo do Mar",
+          "descricao": "Você comunica ideias simples a qualquer criatura que possua deslocamento de natação."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Sentidos Aguçados",
+          "descricao": "Você tem proficiência na perícia Percepção."
+        },
+        {
+          "nome": "Transe",
+          "descricao": "Você completa um Descanso Longo em 4 horas e ganha 2 proficiências móveis em armas ou ferramentas."
+        }
+      ]
+    },
+    {
+      "nome": "Genasi",
+      "nome_en": "Genasi",
+      "fonte": "multiverse",
+      "descricao": "Descendentes de gênios dos Planos Elementais — escolha entre Ar, Água, Fogo ou Terra (Monsters of the Multiverse unificado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Linhagem Elemental",
+          "descricao": "Escolha sua linhagem elemental: Ar (Deslocamento 10,5 m, Resistência Elétrica, Prender a Respiração Infinitamente), Água (Anfíbio, Natação 9 m, Resistência Ácida), Fogo (Visão no Escuro 18 m, Resistência Ígnea) ou Terra (Passo Terrestre em terreno difícil de pedra/terra)."
+        },
+        {
+          "nome": "Magia Elemental",
+          "descricao": "Você aprende o truque da sua linhagem no nível 1, a magia de 3º nível no nível 3 e a magia de 5º nível no nível 5 (1/Descanso Longo sem espaço ou usando seus espaços de magia; atributo INT, SAB ou CAR à escolha)."
+        }
+      ]
+    },
+    {
+      "nome": "Aarakocra",
+      "nome_en": "Aarakocra",
+      "fonte": "multiverse",
+      "descricao": "Humanoides aviários dos Planos do Ar dotados de voo natural e garras afiadas (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Voo",
+          "descricao": "Você possui deslocamento de voo igual ao seu deslocamento de caminhada (9 metros) enquanto não estiver vestindo armadura média ou pesada."
+        },
+        {
+          "nome": "Garras",
+          "descricao": "Seus ataques desarmados causam 1d6 + modificador de Força de dano Cortante."
+        },
+        {
+          "nome": "Invocador dos Ventos",
+          "descricao": "A partir do nível 3, você pode conjurar Lufada de Vento (1/Descanso Longo sem espaço ou usando seus espaços de magia; INT, SAB ou CAR à escolha)."
+        }
+      ]
+    },
+    {
+      "nome": "Bugbear",
+      "nome_en": "Bugbear",
+      "fonte": "multiverse",
+      "descricao": "Goblinoides altos, silenciosos e letais em emboscadas (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Ataque Surpresa",
+          "descricao": "Se você acertar uma criatura que ainda não realizou um turno no combate atual, ela sofre 2d6 de dano extra do ataque."
+        },
+        {
+          "nome": "Membros Longos",
+          "descricao": "Ao realizar um ataque corpo a corpo no seu turno, seu alcance para esse ataque aumenta em 1,5 metro."
+        },
+        {
+          "nome": "Furtivo",
+          "descricao": "Você tem proficiência em Furtividade e pode mover-se ou espremer-se por espaços suficientes para uma criatura Pequena sem penalidade."
+        },
+        {
+          "nome": "Constituição Poderosa",
+          "descricao": "Você conta como um tamanho maior ao determinar sua capacidade de carga e o peso que pode empurrar, arrastar ou erguer."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    },
+    {
+      "nome": "Centauro",
+      "nome_en": "Centaur",
+      "fonte": "multiverse",
+      "descricao": "Criaturas feéricas de corpo equino e torso humanoide, famosas por suas investidas (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Tipo Feérico e Velocidade",
+          "descricao": "Seu tipo de criatura é Feérico e seu deslocamento base de caminhada é 12 metros."
+        },
+        {
+          "nome": "Investida",
+          "descricao": "Se você se mover pelo menos 9 metros em linha reta na direção de um alvo e acertá-lo com um ataque corpo a corpo no mesmo turno, pode usar sua Ação Bônus para fazer um ataque de Cascos (1d6 + mod. Força Contundente)."
+        },
+        {
+          "nome": "Constituição Equina",
+          "descricao": "Você conta como um tamanho maior para capacidade de carga; qualquer escalada que exija mãos e pés custa 1,2 m extra por 30 cm."
+        },
+        {
+          "nome": "Afinidade Natural",
+          "descricao": "Você ganha proficiência em uma perícia à sua escolha entre: Lidar com Animais, Medicina, Natureza ou Sobrevivência."
+        }
+      ]
+    },
+    {
+      "nome": "Duergar",
+      "nome_en": "Duergar",
+      "fonte": "multiverse",
+      "descricao": "Anões cinzentos do Subterrâneo forjados por magia psiônica (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Visão no Escuro Superior",
+          "descricao": "Você tem Visão no Escuro com alcance de 36 metros."
+        },
+        {
+          "nome": "Resiliência Anã",
+          "descricao": "Você tem Resistência a dano Venenoso e Vantagem em Salvaguardas para evitar ou encerrar a condição Envenenado."
+        },
+        {
+          "nome": "Fortitude Psiônica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar as condições Enfeitiçado e Atordoado."
+        },
+        {
+          "nome": "Magia Duergar",
+          "descricao": "No nível 3 você aprende Aumentar/Reduzir (em si mesmo) e no nível 5 aprende Invisibilidade (1/Descanso Longo sem espaço ou usando espaços de magia)."
+        }
+      ]
+    },
+    {
+      "nome": "Fada",
+      "nome_en": "Fairy",
+      "fonte": "multiverse",
+      "descricao": "Pequenos seres alados da Agrestia das Fadas infundidos de magia feérica (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Tipo Feérico e Tamanho",
+          "descricao": "Seu tipo de criatura é Feérico e seu tamanho é Pequeno."
+        },
+        {
+          "nome": "Voo",
+          "descricao": "Você possui deslocamento de voo igual ao seu deslocamento de caminhada (9 metros) enquanto não vestir armadura média ou pesada."
+        },
+        {
+          "nome": "Magia Feérica",
+          "descricao": "Você conhece o truque Druidismo. No nível 3 aprende Fogo das Fadas e no nível 5 aprende Aumentar/Reduzir (1/Descanso Longo sem espaço ou com espaços de magia)."
+        }
+      ]
+    },
+    {
+      "nome": "Firbolg",
+      "nome_en": "Firbolg",
+      "fonte": "multiverse",
+      "descricao": "Guardiões gentis das florestas ancestrais dotados de magia natural (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Magia Firbolg",
+          "descricao": "Você pode conjurar Detectar Magia e Disfarçar-se (1/Descanso Curto ou Longo sem espaço ou usando seus espaços de magia)."
+        },
+        {
+          "nome": "Passo Oculto",
+          "descricao": "Com uma Ação Bônus (usos = BP/Descanso Longo), você fica magicamente Invisível até o início do seu próximo turno ou até atacar/causar dano."
+        },
+        {
+          "nome": "Constituição Poderosa",
+          "descricao": "Você conta como um tamanho maior ao determinar capacidade de carga."
+        },
+        {
+          "nome": "Fala das Feras e Folhas",
+          "descricao": "Você pode comunicar ideias simples a feras, plantas e vegetação, e tem Vantagem em testes de Carisma para influenciá-las."
+        }
+      ]
+    },
+    {
+      "nome": "Githyanki",
+      "nome_en": "Githyanki",
+      "fonte": "multiverse",
+      "descricao": "Guerreiros psiônicos do Plano Astral treinados em combate e arcanismo (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Resiliência Psíquica",
+          "descricao": "Você tem Resistência a dano Psíquico."
+        },
+        {
+          "nome": "Conhecimento Astral",
+          "descricao": "Após um Descanso Longo, você escolhe 1 perícia e 1 arma ou ferramenta para ganhar proficiência até o fim do próximo Descanso Longo."
+        },
+        {
+          "nome": "Psiônica Githyanki",
+          "descricao": "Você conhece o truque Mãos Mágicas (mão invisível). No nível 3 aprende Salto e no nível 5 aprende Passo Nebuloso (1/Descanso Longo sem espaço ou com espaços de magia)."
+        }
+      ]
+    },
+    {
+      "nome": "Githzerai",
+      "nome_en": "Githzerai",
+      "fonte": "multiverse",
+      "descricao": "Monges psiônicos do Limbo focados em disciplina mental absoluta (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Resiliência Psíquica",
+          "descricao": "Você tem Resistência a dano Psíquico."
+        },
+        {
+          "nome": "Disciplina Mental",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar as condições Enfeitiçado e Amedrontado."
+        },
+        {
+          "nome": "Psiônica Githzerai",
+          "descricao": "Você conhece o truque Mãos Mágicas (mão invisível). No nível 3 aprende Escudo Arcano e no nível 5 aprende Detectar Pensamentos (1/Descanso Longo sem espaço ou com espaços de magia)."
+        }
+      ]
+    },
+    {
+      "nome": "Gnomo das Profundezas",
+      "nome_en": "Deep Gnome",
+      "fonte": "multiverse",
+      "descricao": "Svirfneblin furtivos do Subterrâneo dotados de camuflagem e magia protetora (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Visão no Escuro Superior",
+          "descricao": "Seu tamanho é Pequeno e você tem Visão no Escuro com alcance de 36 metros."
+        },
+        {
+          "nome": "Resistência Mágica Gnômica",
+          "descricao": "Você tem Vantagem em Salvaguardas de Inteligência, Sabedoria e Carisma contra magias."
+        },
+        {
+          "nome": "Camuflagem Svirfneblin",
+          "descricao": "Você pode dar a si mesmo Vantagem em um teste de Destreza (Furtividade) (usos = BP/Descanso Longo)."
+        },
+        {
+          "nome": "Dom dos Svirfneblin",
+          "descricao": "No nível 3 aprende Disfarçar-se e no nível 5 aprende Indetectável (1/Descanso Longo sem espaço ou com espaços de magia)."
+        }
+      ]
+    },
+    {
+      "nome": "Goblin",
+      "nome_en": "Goblin",
+      "fonte": "multiverse",
+      "descricao": "Criaturas feéricas astutas, velozes e surpreendentemente perigosas (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Seu tamanho é Pequeno e você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Fúria dos Pequenos",
+          "descricao": "Ao causar dano a uma criatura maior que você, adiciona seu Bônus de Proficiência como dano extra (usos = BP/Descanso Longo)."
+        },
+        {
+          "nome": "Escapada Ágil",
+          "descricao": "Você pode realizar a ação Desengajar ou Esconder-se como Ação Bônus em cada um dos seus turnos."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    },
+    {
+      "nome": "Hobgoblin",
+      "nome_en": "Hobgoblin",
+      "fonte": "multiverse",
+      "descricao": "Estrategistas marciais feéricos que coordenam aliados em batalha (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Dom Feérico",
+          "descricao": "Você pode usar a ação Ajudar como Ação Bônus (usos = BP/Descanso Longo). No nível 3, escolhe um efeito extra ao ajudar: Hospitalidade (+1d6+BP PV temp), Passagem (+3 m deslocamento) ou Despeito (desvantagem no próximo ataque do inimigo)."
+        },
+        {
+          "nome": "Fortuna dos Muitos",
+          "descricao": "Ao falhar em um teste d20, soma +1 para cada aliado visível em até 9 m (máximo +3; usos = BP/Descanso Longo)."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas contra Enfeitiçado."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    },
+    {
+      "nome": "Kenku",
+      "nome_en": "Kenku",
+      "fonte": "multiverse",
+      "descricao": "Humanoides corvídeos mestres em mimetismo, memória e falsificação (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Imitação Especialista",
+          "descricao": "Você pode imitar perfeitamente sons e vozes que já ouviu (CD 8 + BP + CAR para perceber a farsa)."
+        },
+        {
+          "nome": "Memória Kenku",
+          "descricao": "Quando faz um teste de atributo usando uma perícia na qual tem proficiência, pode conceder a si mesmo Vantagem (usos = BP/Descanso Longo)."
+        },
+        {
+          "nome": "Lembrança de Kenku",
+          "descricao": "Você ganha proficiência em duas perícias à sua escolha."
+        }
+      ]
+    },
+    {
+      "nome": "Kobold",
+      "nome_en": "Kobold",
+      "fonte": "multiverse",
+      "descricao": "Pequenos reptilianos engenhosos ligados ao sangue dracônico (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Grito Dracônico",
+          "descricao": "Seu tamanho é Pequeno. Com uma Ação Bônus (usos = BP/Descanso Longo), você solta um grito: até o início do seu próximo turno, você e seus aliados têm Vantagem em jogadas de ataque contra qualquer inimigo em até 3 metros de você que possa ouvi-lo."
+        },
+        {
+          "nome": "Legado Kobold",
+          "descricao": "Escolha um benefício de legado: Astúcia (1 perícia), Desafio (Vantagem contra Amedrontado) ou Feitiçaria Dracônica (1 truque de Feiticeiro)."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    },
+    {
+      "nome": "Lebrel",
+      "nome_en": "Harengon",
+      "fonte": "multiverse",
+      "descricao": "Humanoides leporinos da Agrestia das Fadas com reflexos relâmpago (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Gatilho de Lebre",
+          "descricao": "Você adiciona seu Bônus de Proficiência às suas jogadas de Iniciativa."
+        },
+        {
+          "nome": "Sentidos de Lebre",
+          "descricao": "Você tem proficiência na perícia Percepção."
+        },
+        {
+          "nome": "Trabalho de Pés Sortudo",
+          "descricao": "Quando falha em uma Salvaguarda de Destreza, pode usar sua Reação para rolar 1d4 e somar ao resultado."
+        },
+        {
+          "nome": "Salto de Coelho",
+          "descricao": "Com uma Ação Bônus (usos = BP/Descanso Longo), você salta até 1,5 m × seu Bônus de Proficiência sem provocar ataques de oportunidade."
+        }
+      ]
+    },
+    {
+      "nome": "Minotauro",
+      "nome_en": "Minotaur",
+      "fonte": "multiverse",
+      "descricao": "Guerreiros bovinos imponentes especializados em investidas devastadoras (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Chifres",
+          "descricao": "Seus chifres são armas naturais que causam 1d6 + modificador de Força de dano Perfurante em ataques desarmados."
+        },
+        {
+          "nome": "Investida Chifruda",
+          "descricao": "Imediatamente após usar a ação Disparada e mover-se pelo menos 6 metros, você pode fazer um ataque de Chifres como Ação Bônus."
+        },
+        {
+          "nome": "Chifres Martelantes",
+          "descricao": "Ao acertar uma criatura com um ataque corpo a corpo, pode usar Ação Bônus para tentar empurrá-la até 3 metros (Salvaguarda de Força CD 8 + BP + FOR)."
+        },
+        {
+          "nome": "Memória de Labirinto",
+          "descricao": "Você sempre sabe qual direção é o norte e tem Vantagem em testes de Sabedoria (Sobrevivência) para navegar ou rastrear."
+        }
+      ]
+    },
+    {
+      "nome": "Povo-Lagarto",
+      "nome_en": "Lizardfolk",
+      "fonte": "multiverse",
+      "descricao": "Reptilianos pragmáticos com escamas naturais resistentes e mordida feroz (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Armadura Natural",
+          "descricao": "Enquanto não vestir armadura, sua CA base é 13 + modificador de Destreza (você pode usar escudo normalmente)."
+        },
+        {
+          "nome": "Mordida",
+          "descricao": "Seus ataques desarmados com mandíbulas causam 1d6 + modificador de Força de dano Perfurante."
+        },
+        {
+          "nome": "Mandíbulas Famintas",
+          "descricao": "Com uma Ação Bônus (usos = BP/Descanso Longo), você faz um ataque especial de Mordida; se acertar, ganha PV Temporários iguais ao seu Bônus de Proficiência."
+        },
+        {
+          "nome": "Natação e Fôlego",
+          "descricao": "Você tem deslocamento de natação igual ao de caminhada (9 metros) e prende a respiração por até 15 minutos."
+        },
+        {
+          "nome": "Conhecimento da Natureza",
+          "descricao": "Você ganha proficiência em duas perícias entre: Lidar com Animais, Medicina, Natureza, Percepção, Furtividade ou Sobrevivência."
+        }
+      ]
+    },
+    {
+      "nome": "Sátiro",
+      "nome_en": "Satyr",
+      "fonte": "multiverse",
+      "descricao": "Foliões feéricos de Theros e da Agrestia das Fadas resistentes à magia (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Tipo Feérico e Velocidade",
+          "descricao": "Seu tipo de criatura é Feérico e seu deslocamento base de caminhada é 10,5 metros."
+        },
+        {
+          "nome": "Resistência à Magia",
+          "descricao": "Você tem Vantagem em Salvaguardas contra magias."
+        },
+        {
+          "nome": "Chifres",
+          "descricao": "Seus ataques desarmados causam 1d6 + modificador de Força de dano Contundente."
+        },
+        {
+          "nome": "Saltos Festivos",
+          "descricao": "Sempre que realiza um salto em distância ou altura, você rola 1d8 e adiciona esse número em pés (× 0,3 m) à distância percorrida."
+        },
+        {
+          "nome": "Folião",
+          "descricao": "Você tem proficiência nas perícias Atuação e Persuasão, além de um instrumento musical à sua escolha."
+        }
+      ]
+    },
+    {
+      "nome": "Tabaxi",
+      "nome_en": "Tabaxi",
+      "fonte": "multiverse",
+      "descricao": "Humanoides felinos curiosos, escaladores ágeis e velocistas natos (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Agilidade Felina",
+          "descricao": "Você pode dobrar seu deslocamento até o final do turno. Recarrega assim que você passar um turno sem se mover."
+        },
+        {
+          "nome": "Garras de Gato",
+          "descricao": "Você possui deslocamento de escalada igual ao de caminhada (9 m) e seus ataques desarmados causam 1d6 + mod. Força de dano Cortante."
+        },
+        {
+          "nome": "Talento Felino",
+          "descricao": "Você tem proficiência nas perícias Percepção e Furtividade."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    },
+    {
+      "nome": "Tortuga",
+      "nome_en": "Tortle",
+      "fonte": "multiverse",
+      "descricao": "Viajantes quelônios protegidos por uma carapaça natural impenetrável (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Armadura Natural",
+          "descricao": "Sua carapaça fixa sua CA base em 17 (você não soma modificador de Destreza e não pode vestir armaduras, mas pode usar escudo normalmente)."
+        },
+        {
+          "nome": "Garras",
+          "descricao": "Seus ataques desarmados causam 1d6 + modificador de Força de dano Cortante."
+        },
+        {
+          "nome": "Defesa na Carapaça",
+          "descricao": "Com uma Ação, você se recolhe na carapaça ganhando +4 na CA e Vantagem em Salvaguardas de Força e Constituição (deslocamento 0, desvantagem em Salvaguardas de Destreza)."
+        },
+        {
+          "nome": "Prender a Respiração",
+          "descricao": "Você pode prender a respiração por até 1 hora."
+        },
+        {
+          "nome": "Instinto da Natureza",
+          "descricao": "Você ganha proficiência em uma perícia entre: Lidar com Animais, Medicina, Natureza, Percepção, Furtividade ou Sobrevivência."
+        }
+      ]
+    },
+    {
+      "nome": "Tritão",
+      "nome_en": "Triton",
+      "fonte": "multiverse",
+      "descricao": "Nobres guardiões dos oceanos profundos que comandam água e ventos (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Anfíbio e Natação",
+          "descricao": "Você respira ar e água e possui deslocamento de natação igual ao de caminhada (9 metros)."
+        },
+        {
+          "nome": "Guardião das Profundezas",
+          "descricao": "Você tem Resistência a dano Gélido."
+        },
+        {
+          "nome": "Controlar Ar e Água",
+          "descricao": "Você pode conjurar Névoa Obscurecente (nv 1), Lufada de Vento (nv 3) e Andar na Água (nv 5) (1/Descanso Longo sem espaço ou usando espaços de magia)."
+        },
+        {
+          "nome": "Emissário do Mar",
+          "descricao": "Você comunica ideias simples a qualquer criatura que respire água."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    },
+    {
+      "nome": "Yuan-ti",
+      "nome_en": "Yuan-ti",
+      "fonte": "multiverse",
+      "descricao": "Serpentinos astutos abençoados com resistência arcana e resiliência a toxinas (Monsters of the Multiverse adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Resistência à Magia",
+          "descricao": "Você tem Vantagem em Salvaguardas contra magias."
+        },
+        {
+          "nome": "Resiliência a Veneno",
+          "descricao": "Você tem Resistência a dano Venenoso e Vantagem em Salvaguardas para evitar ou encerrar a condição Envenenado."
+        },
+        {
+          "nome": "Conjuração Serpentina",
+          "descricao": "Você conhece o truque Rajada de Veneno, conjura Amizade Animal (apenas serpentes) à vontade e aprende Sugestão no nível 3."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        }
+      ]
+    }
+  ]
+}

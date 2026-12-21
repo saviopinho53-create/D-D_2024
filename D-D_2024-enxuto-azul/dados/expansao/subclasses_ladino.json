@@ -1,0 +1,89 @@
+{
+  "classe": "Ladino",
+  "subclasses": [
+    {
+      "nome": "Lâmina Espiritual",
+      "nome_en": "Soulknife",
+      "fonte": "tasha",
+      "descricao": "Canaliza energia psiônica em Lâminas Psíquicas que não deixam rastros físicos (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Poder Psiônico e Lâminas Psíquicas",
+          "descricao": "Reserva de Dados de Energia Psiônica (2×BP d6, escala até d12) para aprimorar perícias e telepatia; manifesta Lâminas Psíquicas (1d6 Psíquico, Acuidade, Arremesso 18 m + ataque bônus 1d4 Psíquico)."
+        },
+        {
+          "nivel": 9,
+          "nome": "Lâminas da Alma",
+          "descricao": "Soma dado psiônico para acertar ataques que erraram; teleporta-se até 3 m × resultado do dado ao arremessar uma lâmina."
+        },
+        {
+          "nivel": 13,
+          "nome": "Véu Psíquico",
+          "descricao": "Com Ação (1/DL ou 1 dado psiônico), fica Invisível por 1 hora."
+        },
+        {
+          "nivel": 17,
+          "nome": "Rasgar a Mente",
+          "descricao": "Ao causar Ataque Furtivo com Lâmina Psíquica, força Salvaguarda de Sabedoria ou o alvo fica Atordoado por 1 minuto."
+        }
+      ]
+    },
+    {
+      "nome": "Espadachim",
+      "nome_en": "Swashbuckler",
+      "fonte": "xanathar",
+      "descricao": "Duelistas carismáticos que ativam Ataque Furtivo em duelos 1 contra 1 (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Jogo de Pés Elegante e Audácia Elegante",
+          "descricao": "Alvos que você atacou não podem fazer ataques de oportunidade contra você; soma mod. Carisma na Iniciativa e pode usar Ataque Furtivo em duelos 1v1 sem aliado adjacente."
+        },
+        {
+          "nivel": 9,
+          "nome": "Brio",
+          "descricao": "Com Ação, teste de Persuasão contra Intuição: provoca inimigo em combate ou enfeitiça fora de combate."
+        },
+        {
+          "nivel": 13,
+          "nome": "Mestre Duelista",
+          "descricao": "Ganha Vantagem em Acrobacia ou Atletismo como Ação Bônus."
+        },
+        {
+          "nivel": 17,
+          "nome": "Mestre da Esgrima",
+          "descricao": "Ao errar um ataque (1/DC ou DL), pode rerrolar a jogada com Vantagem."
+        }
+      ]
+    },
+    {
+      "nome": "Fantasma",
+      "nome_en": "Phantom",
+      "fonte": "tasha",
+      "descricao": "Ladinos sintonizados com a fronteira da morte que colhem Sussurros dos Mortos e Bugigangas da Alma (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Sussurros dos Mortos e Lamentos da Sepultura",
+          "descricao": "Após Descanso Curto/Longo ganha 1 proficiência temporária; ao causar Ataque Furtivo (BP/DL), causa metade dos dados de Ataque Furtivo como dano Necrótico a um 2º alvo a 9 m."
+        },
+        {
+          "nivel": 9,
+          "nome": "Símbolos dos Partidos",
+          "descricao": "Com Reação quando uma criatura morre a 9 m, captura uma Bugiganga da Alma para vantagem em Salv. contra Morte/CON, interrogar o espírito ou usar Lamentos gratuitamente."
+        },
+        {
+          "nivel": 13,
+          "nome": "Caminhada Fantasma",
+          "descricao": "Com Ação Bônus (1/DL ou 1 Bugiganga), ganha voo 3 m, atravessa paredes e inimigos têm desvantagem contra você."
+        },
+        {
+          "nivel": 17,
+          "nome": "Amigo da Morte",
+          "descricao": "Lamentos da Sepultura também afeta o alvo principal e você sempre começa após Descanso Longo com ao menos 1 Bugiganga."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "classe": "Mago",
+  "subclasses": [
+    {
+      "nome": "Magia de Cronurgia",
+      "nome_en": "Chronurgy Magic",
+      "fonte": "wildemount",
+      "descricao": "Dobra o fluxo do tempo para forçar rerrolagens e congelar magias em contas temporais (Wildemount adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Deslocamento Cronal e Consciência Temporal",
+          "descricao": "Com Reação (2/Descanso Longo), força uma criatura a 9 m a rerrolar um ataque, teste ou salvaguarda; soma mod. Inteligência na Iniciativa."
+        },
+        {
+          "nivel": 6,
+          "nome": "Estase Momentânea",
+          "descricao": "Com Ação (mod. INT/DL), encerra uma criatura Grande ou menor em campo de estase (Incapacitada, deslocamento 0 até sofrer dano ou fim do próximo turno)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Abstração Arcana",
+          "descricao": "Armazena uma magia de até 4º círculo em uma conta temporal por 1 hora para que você ou um aliado a libere depois."
+        },
+        {
+          "nivel": 14,
+          "nome": "Realidade Convergente",
+          "descricao": "Com Reação (sofre 1 nível de Exaustão), decide automaticamente se um ataque, teste ou salvaguarda a 18 m é sucesso ou falha."
+        }
+      ]
+    },
+    {
+      "nome": "Ordem dos Escribas",
+      "nome_en": "Order of Scribes",
+      "fonte": "tasha",
+      "descricao": "Desperta uma mente consciente no grimório capaz de alterar o tipo elemental de qualquer magia (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Pena de Mago e Grimório Desperto",
+          "descricao": "Copia magias em 2 min/círculo; pode trocar o tipo de dano de qualquer magia por outro tipo de dano presente em uma magia do mesmo círculo no seu grimório; 1/DL conjura ritual instantaneamente."
+        },
+        {
+          "nivel": 6,
+          "nome": "Mente Manifesta",
+          "descricao": "Com Ação Bônus manifesta a mente espectral do grimório a até 18 m e pode conjurar magias a partir do espaço dela (BP/DL)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Mestre Escriba",
+          "descricao": "Cria pergaminhos mágicos aprimorados após Descanso Longo."
+        },
+        {
+          "nivel": 14,
+          "nome": "Um com a Palavra",
+          "descricao": "Vantagem em Arcanismo; com Reação sacrifica magias do grimório para negar completamente um dano sofrido."
+        }
+      ]
+    },
+    {
+      "nome": "Magia de Guerra",
+      "nome_en": "War Magic",
+      "fonte": "xanathar",
+      "descricao": "Combina abjuração e evocação tática para reação defensiva constante no campo de batalha (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Deflexão Arcana e Perspicácia Tática",
+          "descricao": "Com Reação ao ser atingido ou falhar em salvaguarda, ganha +2 na CA ou +4 na salvaguarda (só conjura truques até o fim do próximo turno); soma mod. Inteligência na Iniciativa."
+        },
+        {
+          "nivel": 6,
+          "nome": "Surto de Poder",
+          "descricao": "Armazena cargas ao usar Contramágica/Dissipar Magia para somar metade do nível de Mago como dano de Energia."
+        },
+        {
+          "nivel": 10,
+          "nome": "Magia Duradoura",
+          "descricao": "Enquanto mantiver Concentração em uma magia, ganha +2 na CA e +2 em todas as Salvaguardas."
+        },
+        {
+          "nivel": 14,
+          "nome": "Manto Defletor",
+          "descricao": "Ao usar Deflexão Arcana, até 3 inimigos a 18 m sofrem metade do seu nível de Mago em dano de Energia."
+        }
+      ]
+    }
+  ]
+}

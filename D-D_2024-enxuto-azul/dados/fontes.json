@@ -1,0 +1,59 @@
+{
+  "fontes": [
+    {
+      "id": "tasha",
+      "nome": "Tasha's Cauldron of Everything (adaptado 5.5e)",
+      "sigla": "TCE"
+    },
+    {
+      "id": "xanathar",
+      "nome": "Xanathar's Guide to Everything (adaptado 5.5e)",
+      "sigla": "XGE"
+    },
+    {
+      "id": "eberron",
+      "nome": "Eberron: Forge of the Artificer (5.5e)",
+      "sigla": "EBR 24"
+    },
+    {
+      "id": "arcana-unleashed",
+      "nome": "Arcana Unleashed (5.5e)",
+      "sigla": "AU 24"
+    },
+    {
+      "id": "multiverse",
+      "nome": "Monsters of the Multiverse (adaptado 5.5e)",
+      "sigla": "MPMM"
+    },
+    {
+      "id": "fizban",
+      "nome": "Tesouro dos Dragões de Fizban (adaptado 5.5e)",
+      "sigla": "FTD"
+    },
+    {
+      "id": "bigby",
+      "nome": "Bigby Presents: Glory of the Giants (adaptado 5.5e)",
+      "sigla": "BGG"
+    },
+    {
+      "id": "theros",
+      "nome": "Odisseia Mítica de Theros (adaptado 5.5e)",
+      "sigla": "MOT"
+    },
+    {
+      "id": "wildemount",
+      "nome": "Explorer's Guide to Wildemount (adaptado 5.5e)",
+      "sigla": "EGW"
+    },
+    {
+      "id": "ravenloft",
+      "nome": "Ravenloft: Horrors Within (adaptado 5.5e)",
+      "sigla": "VRGR"
+    },
+    {
+      "id": "monstros",
+      "nome": "Manual dos Monstros (2024)",
+      "sigla": "MM 24"
+    }
+  ]
+}

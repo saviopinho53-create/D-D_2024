@@ -1,0 +1,94 @@
+{
+  "classe": "Druida",
+  "subclasses": [
+    {
+      "nome": "Círculo das Estrelas",
+      "nome_en": "Circle of Stars",
+      "fonte": "tasha",
+      "descricao": "Astrônomos druídicos que assumem Constelações Estelares usando Forma Selvagem (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Mapa Estelar",
+          "descricao": "Conhece Orientação e Raio Guiador (sempre preparada; conjura gratuitamente BP/Descanso Longo)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Forma Estrelada",
+          "descricao": "Usa Forma Selvagem como Ação Bônus para assumir uma constelação por 10 min: Arqueiro (ataque à distância 1d8+SAB Radiante bônus), Cálice (+1d8+SAB de cura extra) ou Dragão (mínimo 10 em testes de Concentração, INT e SAB)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Presságio Cósmico",
+          "descricao": "Após Descanso Longo, rola 1d6: par (Prosperidade: Reação +1d6 em d20 de aliado) ou ímpar (Infortúnio: Reação -1d6 em d20 inimigo; usos = BP/DL)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Constelações Cintilantes",
+          "descricao": "Arqueiro e Cálice sobem para 2d8; Dragão concede Voo 6 m; pode trocar de constelação todo turno."
+        },
+        {
+          "nivel": 14,
+          "nome": "Plenitude Estelar",
+          "descricao": "Em Forma Estrelada, ganha Resistência a dano Contundente, Cortante e Perfurante."
+        }
+      ]
+    },
+    {
+      "nome": "Círculo do Fogo Selvagem",
+      "nome_en": "Circle of Wildfire",
+      "fonte": "tasha",
+      "descricao": "Druidas ligados a um Espírito do Fogo Selvagem que traz destruição renovadora e cura (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Invocar Espírito do Fogo Selvagem",
+          "descricao": "Usa Forma Selvagem como Ação para invocar seu espírito flamejante (explosão 2d6 Ígneo ao surgir; teleporta aliados 4,5 m e causa 1d6+BP Ígneo com Ação Bônus)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Vínculo Aprimorado",
+          "descricao": "Adiciona +1d8 a uma rolagem de dano Ígneo ou cura de magia enquanto o espírito estiver ativo; pode conjurar magias a partir do espaço dele."
+        },
+        {
+          "nivel": 10,
+          "nome": "Chamas Cauterizantes",
+          "descricao": "Quando uma criatura morre a 9 m, cria uma chama espectral que cura ou causa 2d10+SAB de dano Ígneo."
+        },
+        {
+          "nivel": 14,
+          "nome": "Renascimento Flamejante",
+          "descricao": "Ao cair a 0 PV com o espírito próximo, sacrifica o espírito para recuperar metade dos seus PV máximos."
+        }
+      ]
+    },
+    {
+      "nome": "Círculo dos Esporos",
+      "nome_en": "Circle of Spores",
+      "fonte": "tasha",
+      "descricao": "Encontra beleza na decomposição, usando esporos necróticos e animando fungos (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Halo de Esporos e Entidade Simbiótica",
+          "descricao": "Reação causa 1d4 Necrótico (escala até 1d10); gasta Forma Selvagem para ganhar 4 × nível de Druida em PV Temporários, dobrar dano do Halo e somar +1d6 Necrótico em ataques corpo a corpo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Infestação Fúngica",
+          "descricao": "Com Reação (mod. SAB/Descanso Longo), reanima uma criatura recém-morta a 3 m como zumbi com 1 PV por 1 hora."
+        },
+        {
+          "nivel": 10,
+          "nome": "Esporos Espalhados",
+          "descricao": "Com Ação Bônus em Entidade Simbiótica, projeta nuvem de esporos em cubo de 3 m a até 9 m."
+        },
+        {
+          "nivel": 14,
+          "nome": "Corpo Fúngico",
+          "descricao": "Imune a Cego, Surdo, Amedrontado, Envenenado e acertos críticos (exceto incapacitado)."
+        }
+      ]
+    }
+  ]
+}

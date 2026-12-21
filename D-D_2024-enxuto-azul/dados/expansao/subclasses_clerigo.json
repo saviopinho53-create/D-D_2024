@@ -1,0 +1,117 @@
+{
+  "classe": "Clérigo",
+  "subclasses": [
+    {
+      "nome": "Domínio do Crepúsculo",
+      "nome_en": "Twilight Domain",
+      "fonte": "tasha",
+      "descricao": "Guardiões da transição entre luz e sombra que concedem visão noturna e escudo de PV temporários (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Olhos da Noite e Bênção Vigilante",
+          "descricao": "Visão no Escuro de 90 metros compartilhável com aliados; concede Vantagem na próxima Iniciativa de uma criatura tocada."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Santuário do Crepúsculo",
+          "descricao": "Cria uma esfera de 9 m por 1 min: aliados que terminam o turno nela ganham 1d6 + nível de Clérigo em PV Temporários ou encerram Enfeitiçado/Amedrontado."
+        },
+        {
+          "nivel": 6,
+          "nome": "Passos da Noite",
+          "descricao": "Com Ação Bônus em penumbra/escuridão (BP/Descanso Longo), ganha deslocamento de voo igual ao de caminhada por 1 minuto."
+        },
+        {
+          "nivel": 17,
+          "nome": "Mortalha do Crepúsculo",
+          "descricao": "Você e seus aliados ganham meia cobertura (+2 CA e salv. DES) dentro do Santuário do Crepúsculo."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Paz",
+      "nome_en": "Peace Domain",
+      "fonte": "tasha",
+      "descricao": "Emissários da harmonia que unem aliados em vínculos protetores (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Vínculo Encorajador",
+          "descricao": "Com Ação (BP/Descanso Longo), une até BP criaturas por 10 min: 1/turno cada criatura vinculada soma +1d4 em ataque, teste ou salvaguarda se a até 9 m de outro aliado vinculado."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Bálsamo da Paz",
+          "descricao": "Move-se sem provocar ataques de oportunidade e cura 2d6 + mod. SAB em cada aliado ao passar a até 1,5 m."
+        },
+        {
+          "nivel": 6,
+          "nome": "Vínculo Protetor",
+          "descricao": "Criaturas vinculadas podem usar Reação para teleportar-se até um aliado atacado e absorver o dano."
+        },
+        {
+          "nivel": 17,
+          "nome": "Vínculo Expansivo",
+          "descricao": "Alcance do vínculo aumenta para 18 m e quem absorve dano ganha Resistência a ele."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Forja",
+      "nome_en": "Forge Domain",
+      "fonte": "xanathar",
+      "descricao": "Artesãos divinos que abençoam armas e armaduras e resistem ao fogo (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Bênção da Forja",
+          "descricao": "Após Descanso Longo, transforma 1 arma ou armadura não-mágica em item mágico +1 até o próximo Descanso Longo."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Bênção do Artesão",
+          "descricao": "Ritual de 1 hora que forja qualquer item metálico de até 100 PO."
+        },
+        {
+          "nivel": 6,
+          "nome": "Alma da Forja",
+          "descricao": "Resistência a dano Ígneo e +1 na CA enquanto vestir armadura pesada."
+        },
+        {
+          "nivel": 17,
+          "nome": "Santo da Forja e do Fogo",
+          "descricao": "Imunidade a dano Ígneo e resistência a Contundente, Cortante e Perfurante não-mágicos enquanto vestir armadura pesada."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Sepultura",
+      "nome_en": "Grave Domain",
+      "fonte": "xanathar",
+      "descricao": "Sentinelas do limiar entre a vida e a morte que maximizam curas e anulam críticos (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Círculo da Mortalidade",
+          "descricao": "Ao curar uma criatura com 0 PV, usa o valor máximo nos dados de cura; conhece Estabilizar com alcance 9 m e Ação Bônus."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Caminho para o Túmulo",
+          "descricao": "Amaldiçoa uma criatura a até 9 m: ela ganha Vulnerabilidade a todo o dano do próximo ataque que sofrer."
+        },
+        {
+          "nivel": 6,
+          "nome": "Sentinela às Portas da Morte",
+          "descricao": "Com Reação (mod. SAB/Descanso Longo), transforma um Acerto Crítico contra você ou aliado a 9 m em acerto normal."
+        },
+        {
+          "nivel": 17,
+          "nome": "Guardião das Almas",
+          "descricao": "Quando um inimigo morre a até 18 m, cura você ou um aliado em dados de vida do inimigo."
+        }
+      ]
+    }
+  ]
+}

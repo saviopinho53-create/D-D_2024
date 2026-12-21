@@ -1,0 +1,33 @@
+{
+  "total": 1,
+  "especies": [
+    {
+      "nome": "Elfo Pálido",
+      "nome_en": "Pallid Elf",
+      "fonte": "wildemount",
+      "descricao": "Elfos perceptivos de Exandria abençoados pela Lua Tecelã (Explorer's Guide to Wildemount adaptado para 5.5e).",
+      "tracos": [
+        {
+          "nome": "Sentido Incisivo",
+          "descricao": "Você tem Vantagem em testes de Inteligência (Investigação) e Sabedoria (Intuição)."
+        },
+        {
+          "nome": "Bênção da Lua Tecelã",
+          "descricao": "Você conhece o truque Luz. No nível 3 aprende Sono e no nível 5 aprende Invisibilidade (1/Descanso Longo sem espaço ou usando espaços de magia)."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "descricao": "Você tem Visão no Escuro com alcance de 18 metros."
+        },
+        {
+          "nome": "Ancestralidade Feérica",
+          "descricao": "Você tem Vantagem em Salvaguardas para evitar ou encerrar a condição Enfeitiçado."
+        },
+        {
+          "nome": "Sentidos Aguçados",
+          "descricao": "Você tem proficiência na perícia Percepção."
+        }
+      ]
+    }
+  ]
+}

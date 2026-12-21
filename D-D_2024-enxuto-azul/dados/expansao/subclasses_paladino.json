@@ -1,0 +1,89 @@
+{
+  "classe": "Paladino",
+  "subclasses": [
+    {
+      "nome": "Juramento da Conquista",
+      "nome_en": "Oath of Conquest",
+      "fonte": "xanathar",
+      "descricao": "Paladinos implacáveis que esmagam inimigos amedrontados com aura paralisante (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Presença Conquistadora e Golpe Guiado",
+          "descricao": "Presença Conquistadora amedronta inimigos em até 9 m por 1 min; Golpe Guiado concede +10 em uma jogada de ataque."
+        },
+        {
+          "nivel": 7,
+          "nome": "Aura da Conquista",
+          "descricao": "Criaturas Amedrontadas por você dentro da sua Aura de Proteção têm deslocamento 0 e sofrem metade do seu nível de Paladino em dano Psíquico ao iniciar o turno."
+        },
+        {
+          "nivel": 15,
+          "nome": "Repreensão Desdenhosa",
+          "descricao": "Sempre que uma criatura te acerta com um ataque, ela sofre dano Psíquico igual ao seu mod. Carisma."
+        },
+        {
+          "nivel": 20,
+          "nome": "Conquistador Invencível",
+          "descricao": "Com Ação Bônus (1/DL ou espaço de 5º), por 1 min ganha resistência a todos os danos, +1 ataque extra e crítico em 19–20."
+        }
+      ]
+    },
+    {
+      "nome": "Juramento da Redenção",
+      "nome_en": "Oath of Redemption",
+      "fonte": "xanathar",
+      "descricao": "Defensores pacíficos que punem agressores devolvendo o próprio dano contra eles (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Emissário da Paz e Repreender o Violento",
+          "descricao": "Emissário da Paz concede +5 em Persuasão por 10 min; Repreender o Violento usa Reação para devolver em dano Radiante todo o dano que um inimigo causou a um aliado."
+        },
+        {
+          "nivel": 7,
+          "nome": "Aura do Guardião",
+          "descricao": "Com Reação, absorve magicamente o dano sofrido por um aliado dentro da sua aura."
+        },
+        {
+          "nivel": 15,
+          "nome": "Espírito Protetor",
+          "descricao": "Recupera 1d6 + metade do nível de Paladino no início do turno se estiver com menos da metade dos PV."
+        },
+        {
+          "nivel": 20,
+          "nome": "Emissário da Redenção",
+          "descricao": "Resistência a todos os danos de criaturas que você não atacou; atacantes sofrem metade do dano causado como Radiante."
+        }
+      ]
+    },
+    {
+      "nome": "Juramento dos Observadores",
+      "nome_en": "Oath of the Watchers",
+      "fonte": "tasha",
+      "descricao": "Sentinelas contra ameaças extraplanares que aceleram a iniciativa de todo o grupo (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Vontade do Observador e Abjurar o Extraplanar",
+          "descricao": "Concede vantagem em salv. de INT, SAB e CAR a aliados por 1 min; expulsa aberrações, celestiais, elementais, feéricos e ínferos."
+        },
+        {
+          "nivel": 7,
+          "nome": "Aura da Sentinela",
+          "descricao": "Você e aliados na sua aura somam seu Bônus de Proficiência às jogadas de Iniciativa!"
+        },
+        {
+          "nivel": 15,
+          "nome": "Repreensão Vigilante",
+          "descricao": "Com Reação quando você ou aliado passa em salv. INT/SAB/CAR, o conjurador sofre 2d8 + mod. CAR de dano de Energia."
+        },
+        {
+          "nivel": 20,
+          "nome": "Baluarte Mortal",
+          "descricao": "Com Ação Bônus (1/DL ou espaço de 5º), Visão Verdadeira 36 m, vantagem contra extraplanares e banimento ao acertar."
+        }
+      ]
+    }
+  ]
+}

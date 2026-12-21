@@ -1,0 +1,89 @@
+{
+  "classe": "Guardião",
+  "subclasses": [
+    {
+      "nome": "Protetor Dracônico",
+      "nome_en": "Drakewarden",
+      "fonte": "fizban",
+      "descricao": "Cria um vínculo com um Draco companheiro elemental que cresce até se tornar montaria alada (Fizban adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Dom Dracônico e Companheiro Draco",
+          "descricao": "Aprende Dracônico e Taumaturgia; invoca um Companheiro Draco (Ácido, Elétrico, Gélido, Ígneo ou Venenoso) que age logo após seu turno e concede +1d6 de dano elemental como Reação."
+        },
+        {
+          "nivel": 7,
+          "nome": "Vínculo de Presa e Escama",
+          "descricao": "Você ganha Resistência ao elemento do Draco; o Draco torna-se Médio, pode ser montado e causa +1d6 elemental em sua mordida."
+        },
+        {
+          "nivel": 11,
+          "nome": "Sopro do Draco",
+          "descricao": "Com Ação (1/Descanso Longo ou espaço de 3º+), você ou o Draco exalam um cone de 9 m causando 8d6 (10d6 nv15) de dano elemental."
+        },
+        {
+          "nivel": 15,
+          "nome": "Vínculo Aperfeiçoado",
+          "descricao": "O Draco torna-se Grande com voo de 12 m mesmo montado; Reação reduz dano a você ou ao Draco pela metade."
+        }
+      ]
+    },
+    {
+      "nome": "Andarilho Feérico",
+      "nome_en": "Fey Wanderer",
+      "fonte": "tasha",
+      "descricao": "Banhado pela magia da Agrestia das Fadas, combinando golpes psíquicos e carisma sobrenatural (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Golpes Pavorosos e Glamour de Outro Mundo",
+          "descricao": "Causa +1d4 Psíquico (1d6 nv11) em cada criatura diferente que acertar por turno; soma mod. Sabedoria em todos os testes de Carisma."
+        },
+        {
+          "nivel": 7,
+          "nome": "Torção Sedutora",
+          "descricao": "Vantagem contra Enfeitiçado/Amedrontado; com Reação redireciona essas condições para outro inimigo."
+        },
+        {
+          "nivel": 11,
+          "nome": "Reforços Feéricos",
+          "descricao": "Sempre tem Invocar Feérico preparada e pode conjurá-la 1/DL sem espaço ou sem Concentração (duração 1 min)."
+        },
+        {
+          "nivel": 15,
+          "nome": "Andarilho Nebuloso",
+          "descricao": "Conjura Passo Nebuloso (mod. SAB/Descanso Longo) podendo levar 1 aliado voluntário."
+        }
+      ]
+    },
+    {
+      "nome": "Andarilho do Horizonte",
+      "nome_en": "Horizon Walker",
+      "fonte": "xanathar",
+      "descricao": "Guardiões planares que detectam portais e desferem golpes de pura energia planar (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Guerreiro Planar",
+          "descricao": "Com Ação Bônus, converte todo o dano do próximo acerto em dano de Energia e soma +1d8 extra (+2d8 no nv11)."
+        },
+        {
+          "nivel": 7,
+          "nome": "Passo Etéreo",
+          "descricao": "Com Ação Bônus (1/Descanso Curto ou Longo), conjura Forma Etérea até o fim do turno."
+        },
+        {
+          "nivel": 11,
+          "nome": "Ataque Distante",
+          "descricao": "Antes de cada ataque, pode teleportar-se 3 m; ao atacar dois alvos diferentes, ganha um 3º ataque contra um 3º alvo."
+        },
+        {
+          "nivel": 15,
+          "nome": "Defesa Espectral",
+          "descricao": "Com Reação ao sofrer dano de um ataque, ganha Resistência a todo o dano daquele ataque."
+        }
+      ]
+    }
+  ]
+}

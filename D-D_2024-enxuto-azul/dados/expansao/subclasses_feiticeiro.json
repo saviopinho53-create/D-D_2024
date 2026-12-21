@@ -1,0 +1,89 @@
+{
+  "classe": "Feiticeiro",
+  "subclasses": [
+    {
+      "nome": "Mente Aberrante",
+      "nome_en": "Aberrant Mind",
+      "fonte": "tasha",
+      "descricao": "Mente tocada pelo Reino Distante, dominando telepatia e magia psiônica silenciosa (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias Psiônicas e Fala Telepática",
+          "descricao": "Lista expandida de 10 magias psiônicas sempre preparadas; com Ação Bônus estabelece telepatia com uma criatura a até 9 m."
+        },
+        {
+          "nivel": 6,
+          "nome": "Feitiçaria Psiônica",
+          "descricao": "Pode conjurar magias da lista psiônica gastando Pontos de Feitiçaria iguais ao círculo, sem componentes verbais ou somáticos."
+        },
+        {
+          "nivel": 14,
+          "nome": "Revelação na Carne",
+          "descricao": "Gasta Pontos de Feitiçaria para ganhar Voo, Visão no Escuro/Invisibilidade, Natação ou forma amorfa."
+        },
+        {
+          "nivel": 18,
+          "nome": "Implosão Distorcida",
+          "descricao": "Com Ação (1/Descanso Longo ou 5 PF), teleporta 36 m deixando um vórtex que puxa inimigos e causa 3d10 de dano de Energia."
+        }
+      ]
+    },
+    {
+      "nome": "Alma Mecânica",
+      "nome_en": "Clockwork Soul",
+      "fonte": "tasha",
+      "descricao": "Canaliza a ordem absoluta de Mechanus para cancelar vantagem/desvantagem e gerar baluartes (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias Mecânicas e Restaurar Equilíbrio",
+          "descricao": "Lista expandida de 10 magias sempre preparadas; com Reação (BP/Descanso Longo), impede uma criatura a 18 m de ter Vantagem ou Desvantagem em um d20."
+        },
+        {
+          "nivel": 6,
+          "nome": "Bastião da Lei",
+          "descricao": "Gasta 1 a 5 Pontos de Feitiçaria para criar um escudo mágico que reduz dano sofrido em 1d8 por ponto gasto."
+        },
+        {
+          "nivel": 14,
+          "nome": "Transe da Ordem",
+          "descricao": "Com Ação Bônus (1/DL ou 5 PF), por 1 min ataques contra você não têm vantagem e qualquer d20 seu menor que 10 conta como 10."
+        },
+        {
+          "nivel": 18,
+          "nome": "Cavalgada Mecânica",
+          "descricao": "Com Ação (1/DL ou 7 PF), restaura até 100 PV distribuídos, conserta objetos e encerra magias de até 6º círculo em cubo de 9 m."
+        }
+      ]
+    },
+    {
+      "nome": "Alma Divina",
+      "nome_en": "Divine Soul",
+      "fonte": "xanathar",
+      "descricao": "Sangue celestial que dá acesso completo à lista de magias de Clérigo (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magia Divina e Favorecido pelos Deuses",
+          "descricao": "Pode escolher magias da lista de Clérigo ao aprender magias de Feiticeiro; 1/Descanso Curto ou Longo soma +2d4 a uma salvaguarda ou ataque que falhou."
+        },
+        {
+          "nivel": 6,
+          "nome": "Cura Potencializada",
+          "descricao": "Gasta 1 Ponto de Feitiçaria para rerrolar dados de cura rolados por você ou aliado a 1,5 m."
+        },
+        {
+          "nivel": 14,
+          "nome": "Asas de Outro Mundo",
+          "descricao": "Com Ação Bônus, manifesta asas espectrais concedendo deslocamento de voo de 9 metros."
+        },
+        {
+          "nivel": 18,
+          "nome": "Recuperação Sobrenatural",
+          "descricao": "Com Ação Bônus (1/DL) se tiver menos da metade dos PV, recupera metade dos seus PV máximos."
+        }
+      ]
+    }
+  ]
+}

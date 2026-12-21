@@ -1,0 +1,89 @@
+{
+  "classe": "Monge",
+  "subclasses": [
+    {
+      "nome": "Caminho do Dragão Ascendente",
+      "nome_en": "Way of the Ascendant Dragon",
+      "fonte": "fizban",
+      "descricao": "Canaliza o poder elemental dos dragões em golpes, sopro e asas espectrais (Fizban adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Discípulo Dracônico e Sopro do Dragão",
+          "descricao": "Converte ataques desarmados em dano Ácido, Elétrico, Gélido, Ígneo ou Venenoso; substitui um ataque por um Sopro (cone 6 m ou linha 9 m, 2 dados de Artes Marciais, BP/DL ou 2 Pontos de Foco)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Asas Desfraldadas",
+          "descricao": "Ao usar Passo do Vento, manifesta asas dracônicas ganhando deslocamento de voo até o fim do turno (BP/DL)."
+        },
+        {
+          "nivel": 11,
+          "nome": "Aspecto da Serpe",
+          "descricao": "Com Ação Bônus (1/DL ou 3 Foco), aura de 3 m por 1 min concede Resistência elemental ou amedronta inimigos."
+        },
+        {
+          "nivel": 17,
+          "nome": "Aspecto Ascendente",
+          "descricao": "Percepção às Cegas 3 m, Sopro aumenta para 4 dados e causa 3d10 de dano explosivo ao ativar Aspecto da Serpe."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho do Eu Astral",
+      "nome_en": "Way of the Astral Self",
+      "fonte": "tasha",
+      "descricao": "Manifesta braços e semblante astrais usando Sabedoria para atacar a distância estendida (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Braços do Eu Astral",
+          "descricao": "Gasta 1 Ponto de Foco como Ação Bônus (10 min): alcance dos golpes desarmados aumenta em +1,5 m, causa dano de Energia e pode usar Sabedoria em vez de Força/Destreza para ataques, dano e testes de Força."
+        },
+        {
+          "nivel": 6,
+          "nome": "Semblante do Eu Astral",
+          "descricao": "Gasta 1 Ponto de Foco para Visão Astral (36 m, vê através de escuridão mágica) e vantagem em Intimidação/Intuição."
+        },
+        {
+          "nivel": 11,
+          "nome": "Corpo do Eu Astral",
+          "descricao": "Reação reduz dano elemental em 1d10+SAB e soma 1 dado de Artes Marciais extra 1/turno."
+        },
+        {
+          "nivel": 17,
+          "nome": "Eu Astral Desperto",
+          "descricao": "Gasta 5 Pontos de Foco para manifestar tudo de uma vez, ganhando +2 na CA e um 3º ataque na ação Atacar."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho do Kensei",
+      "nome_en": "Way of the Kensei",
+      "fonte": "xanathar",
+      "descricao": "Mestres de armas que estendem sua disciplina marcial a espadas e arcos (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Caminho do Kensei",
+          "descricao": "Escolhe 2 armas Kensei (1 corpo a corpo, 1 à distância) como armas de Monge; Aparar Ágil (+2 CA ao desarmar no turno) e Tiro Kensei (+1d4 dano à distância com Ação Bônus)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Um com a Lâmina",
+          "descricao": "Ataques com armas Kensei contam como mágicos; gasta 1 Ponto de Foco para somar dado de Artes Marciais ao dano."
+        },
+        {
+          "nivel": 11,
+          "nome": "Afiar a Lâmina",
+          "descricao": "Gasta 1 a 3 Pontos de Foco como Ação Bônus para conceder +1 a +3 em ataque e dano a uma arma Kensei não-mágica por 1 minuto."
+        },
+        {
+          "nivel": 17,
+          "nome": "Precisão Infalível",
+          "descricao": "1/turno ao errar um ataque com arma de Monge, pode rerrolar a jogada."
+        }
+      ]
+    }
+  ]
+}

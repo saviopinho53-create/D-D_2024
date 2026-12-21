@@ -1,0 +1,94 @@
+{
+  "classe": "Bruxo",
+  "subclasses": [
+    {
+      "nome": "O Gênio",
+      "nome_en": "The Genie",
+      "fonte": "tasha",
+      "descricao": "Pacto com um nobre Djinni, Efreeti, Marid ou Dao, carregando um Recipiente de Gênio mágico (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Recipiente do Gênio e Ira do Gênio",
+          "descricao": "Ganha um recipiente extradimensional para descanso e soma seu BP como dano elemental (1/turno) conforme o gênio (Dao: Contundente; Djinni: Trovejante; Efreeti: Ígneo; Marid: Gélido)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Presente Elemental",
+          "descricao": "Ganha Resistência ao elemento do seu patrono e pode voar 9 m (pairar) por 10 minutos com Ação Bônus (BP/Descanso Longo)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Recipiente Santuário",
+          "descricao": "Pode levar até 5 aliados para dentro do recipiente; Descanso Curto lá dentro leva apenas 10 minutos."
+        },
+        {
+          "nivel": 14,
+          "nome": "Desejo Limitado",
+          "descricao": "Com Ação (1/1d4 Descansos Longos), replica qualquer magia de até 6º círculo de qualquer lista com tempo de conjuração de 1 ação."
+        }
+      ]
+    },
+    {
+      "nome": "O Insondável",
+      "nome_en": "The Fathomless",
+      "fonte": "tasha",
+      "descricao": "Pacto com uma entidade abissal das profundezas oceânicas que conjura tentáculos espectrais (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Tentáculo das Profundezas",
+          "descricao": "Com Ação Bônus (BP/Descanso Longo), invoca um tentáculo de 3 m que ataca por 1d8 Gélido (2d8 no nv10) e reduz deslocamento em 3 m."
+        },
+        {
+          "nivel": 3,
+          "nome": "Dom do Mar",
+          "descricao": "Deslocamento de natação de 12 m e respira debaixo d'água."
+        },
+        {
+          "nivel": 6,
+          "nome": "Alma Oceânica e Espiral Guardiã",
+          "descricao": "Resistência a dano Gélido; seu tentáculo usa Reação para reduzir dano a aliados em 1d8 (2d8 no nv10)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Tentáculos Agarradores",
+          "descricao": "Sempre tem Tentáculos Negros de Evard preparada e pode conjurá-la 1/Descanso Longo sem espaço."
+        },
+        {
+          "nivel": 14,
+          "nome": "Mergulho Insondável",
+          "descricao": "Com Ação (1/Descanso Curto/Longo), teleporta você e até 5 aliados até 1,5 km para um corpo d'água conhecido."
+        }
+      ]
+    },
+    {
+      "nome": "O Morto-Vivo",
+      "nome_en": "The Undead",
+      "fonte": "ravenloft",
+      "descricao": "Pacto com um lich, vampiro ancestral ou senhor morto-vivo que concede Forma do Pavor (Ravenloft adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Forma do Pavor",
+          "descricao": "Com Ação Bônus (BP/Descanso Longo), assume aspecto aterrador por 1 min: ganha 1d10 + nv Bruxo PV temp, imune a Amedrontado e 1/turno ao acertar pode amedrontar o alvo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Tocado pelo Túmulo",
+          "descricao": "Não precisa comer, beber ou respirar; 1/turno converte dano de ataque em Necrótico (+1 dado extra em Forma do Pavor)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Casca Necrótica",
+          "descricao": "Resistência a Necrótico (imunidade em Forma do Pavor); ao cair a 0 PV, explode em 2d10+nv Necrótico e fica com 1 PV (1/1d4 DL)."
+        },
+        {
+          "nivel": 14,
+          "nome": "Projeção Espiritual",
+          "descricao": "Com Ação (1/Descanso Longo), projeta seu espírito incorpóreo com voo e resistência a danos físicos."
+        }
+      ]
+    }
+  ]
+}

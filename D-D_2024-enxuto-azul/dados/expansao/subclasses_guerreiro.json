@@ -1,0 +1,104 @@
+{
+  "classe": "Guerreiro",
+  "subclasses": [
+    {
+      "nome": "Cavaleiro do Eco",
+      "nome_en": "Echo Knight",
+      "fonte": "wildemount",
+      "descricao": "Manipula linhas temporais de Dunamancia para manifestar um Eco translúcido em combate (Wildemount adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Manifestar Eco e Liberar Encarnação",
+          "descricao": "Com Ação Bônus cria um Eco a até 4,5 m (CA 14+BP, 1 PV): pode trocar de lugar com ele (4,5 m mov.), atacar a partir do espaço dele e fazer ataques extras (mod. CON/Descanso Longo)."
+        },
+        {
+          "nivel": 7,
+          "nome": "Avatar do Eco",
+          "descricao": "Transfere seus sentidos para o Eco por até 10 minutos, podendo afastá-lo até 300 metros."
+        },
+        {
+          "nivel": 10,
+          "nome": "Mártir das Sombras",
+          "descricao": "Com Reação (1/DC ou DL), teleporta seu Eco para interceptar um ataque direcionado a um aliado."
+        },
+        {
+          "nivel": 15,
+          "nome": "Recuperar Potencial",
+          "descricao": "Quando seu Eco é destruído, ganha 2d6 + mod. CON PV Temporários (mod. CON/DL)."
+        },
+        {
+          "nivel": 18,
+          "nome": "Legião de Um",
+          "descricao": "Pode manter dois Ecos simultaneamente e recupera 1 uso de Liberar Encarnação na Iniciativa se não tiver nenhum."
+        }
+      ]
+    },
+    {
+      "nome": "Cavaleiro Rúnico",
+      "nome_en": "Rune Knight",
+      "fonte": "tasha",
+      "descricao": "Grava runas ancestrais dos gigantes em armas e armaduras e cresce em combate (Tasha adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Entalhador de Runas e Poder do Gigante",
+          "descricao": "Aprende 2 runas de gigante (Nuvem, Fogo, Gelo, Pedra) com efeitos passivos e ativos; com Ação Bônus (BP/DL) torna-se Grande por 1 min, vantagem em FOR e +1d6 de dano (1/turno)."
+        },
+        {
+          "nivel": 7,
+          "nome": "Escudo Rúnico",
+          "descricao": "Com Reação (BP/DL), força um atacante a 18 m a rerrolar um ataque que acertou um aliado."
+        },
+        {
+          "nivel": 10,
+          "nome": "Grande Estatura",
+          "descricao": "O dado bônus de Poder do Gigante sobe para 1d8; aprende 1 runa extra."
+        },
+        {
+          "nivel": 15,
+          "nome": "Mestre das Runas",
+          "descricao": "Pode invocar cada runa duas vezes por Descanso Curto ou Longo."
+        },
+        {
+          "nivel": 18,
+          "nome": "Colosso Rúnico",
+          "descricao": "Pode tornar-se Enorme em Poder do Gigante (+1,5 m alcance) e o dado bônus sobe para 1d10."
+        }
+      ]
+    },
+    {
+      "nome": "Samurai",
+      "nome_en": "Samurai",
+      "fonte": "xanathar",
+      "descricao": "Guerreiros de determinação inabalável que canalizam Espírito de Luta para golpes precisos (Xanathar adaptado para 5.5e).",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Espírito de Luta",
+          "descricao": "Com Ação Bônus (3/Descanso Longo), ganha Vantagem em todos os ataques com arma neste turno e 5 PV Temporários (10 nv10, 15 nv15)."
+        },
+        {
+          "nivel": 7,
+          "nome": "Cortesão Elegante",
+          "descricao": "Soma mod. Sabedoria em testes de Persuasão e ganha proficiência em Salvaguardas de Sabedoria."
+        },
+        {
+          "nivel": 10,
+          "nome": "Espírito Incansável",
+          "descricao": "Ao rolar Iniciativa sem usos de Espírito de Luta, recupera 1 uso."
+        },
+        {
+          "nivel": 15,
+          "nome": "Golpe Rápido",
+          "descricao": "Se tiver Vantagem em um ataque no seu turno, pode abrir mão dela para realizar um ataque adicional."
+        },
+        {
+          "nivel": 18,
+          "nome": "Força Diante da Morte",
+          "descricao": "Ao cair a 0 PV (1/DL), interrompe o turno atual e realiza um turno extra imediatamente."
+        }
+      ]
+    }
+  ]
+}
