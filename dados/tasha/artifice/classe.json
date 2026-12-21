@@ -554,6 +554,44 @@
           "descricao": "Seu Atlas do Aventureiro melhora, concedendo os benefícios a seguir.\n\n**Refúgio Seguro.** Quando um portador de mapa fosse reduzido a 0 Pontos de Vida mas não morto de imediato, essa criatura pode destruir o seu mapa. Em vez disso, os Pontos de Vida da criatura passam a ser um número igual ao dobro do seu nível de Artífice, e a criatura é teleportada para um espaço desocupado a até 1,5 metro de você ou de outro portador de mapa à escolha dela.\n\n**Caminho Infalível.** Se você for um dos portadores de mapa do seu Atlas do Aventureiro, você sempre tem a magia *Encontrar o Caminho* preparada e pode conjurá-la sem gastar um espaço de magia e sem precisar de componentes. Depois de usar este benefício, você não pode usá-lo novamente até terminar um Descanso Longo."
         }
       ]
+    },
+    {
+      "nome": "Reanimador",
+      "nome_en": "Reanimator",
+      "fonte": "ravenloft",
+      "descricao": "Cientistas macabros que unem alquimia, eletricidade e necromancia para costurar e animar um Companheiro Reanimado no campo de batalha.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Reanimador",
+          "descricao": "Sempre preparadas: Vitalidade Vazia, Raio de Bruxa, Cegueira/Surdez, Melhorar Habilidade, Animar Mortos, Relâmpago, Malogro, Proteção Contra a Morte, Reviver os Mortos e Dança Macabra."
+        },
+        {
+          "nivel": 3,
+          "nome": "Choque de Vida",
+          "descricao": "Você aprende Acudir os Moribundos e pode potenciá-lo para reanimar um aliado caído com 1 Ponto de Vida enquanto libera uma descarga de dano Elétrico em inimigos próximos."
+        },
+        {
+          "nivel": 3,
+          "nome": "Companheiro Reanimado",
+          "descricao": "Você cria um morto-vivo costurado leal que age sob seu comando, absorve dano Elétrico, impede Ataques de Oportunidade e explode em uma Rajada Mortal de dano Necrótico ao ser destruído."
+        },
+        {
+          "nivel": 5,
+          "nome": "Modificações Estranhas",
+          "descricao": "Você instala aprimoramentos experimentais no seu Companheiro Reanimado para aumentar a ferocidade dos golpes dele ou usá-lo como condutor arcano das suas magias."
+        },
+        {
+          "nivel": 9,
+          "nome": "Reanimação Aprimorada e Modificações Macabras",
+          "descricao": "Aumenta o poder da Rajada Mortal do companheiro e desbloqueia modificações macabras (aumentar tamanho e dano, deslocamento de escalada ou presença aterrorizante)."
+        },
+        {
+          "nivel": 15,
+          "nome": "Ressurreição Facilitada e Transferência Vital",
+          "descricao": "Facilita trazer mortos de volta à vida, instala até três modificações simultâneas no companheiro e pode drenar PV do companheiro para se curar sob ataque."
+        }
+      ]
     }
   ],
   "lista_magias": {

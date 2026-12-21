@@ -88,28 +88,297 @@
     {
       "nome": "Domínio da Sepultura",
       "nome_en": "Grave Domain",
-      "fonte": "xanathar",
-      "descricao": "Sentinelas do limiar entre a vida e a morte que maximizam curas e anulam críticos (Xanathar adaptado para 5.5e).",
+      "fonte": "ravenloft",
+      "descricao": "Guardiões da fronteira entre a vida e a morte que estabilizam aliados caídos, anulam golpes críticos e marcam inimigos para o túmulo.",
       "caracteristicas": [
         {
           "nivel": 3,
-          "nome": "Círculo da Mortalidade",
-          "descricao": "Ao curar uma criatura com 0 PV, usa o valor máximo nos dados de cura; conhece Estabilizar com alcance 9 m e Ação Bônus."
+          "nome": "Magias de Domínio da Sepultura",
+          "descricao": "Sempre preparadas: Perdição, Vitalidade Vazia, Repouso Tranquilo, Raio do Enfraquecimento, Revivificar, Toque Vampírico, Malogro, Proteção Contra a Morte, Cúpula Antivida e Reviver os Mortos."
         },
         {
           "nivel": 3,
-          "nome": "Canalizar Divindade: Caminho para o Túmulo",
-          "descricao": "Amaldiçoa uma criatura a até 9 m: ela ganha Vulnerabilidade a todo o dano do próximo ataque que sofrer."
+          "nome": "Círculo da Mortalidade",
+          "descricao": "Ao curar uma criatura com 0 PV usando magia, usa o valor MÁXIMO nos dados de cura. Aprende Acudir os Moribundos com alcance de 9 metros e Ação Bônus."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Caminho para a Sepultura",
+          "descricao": "Amaldiçoa um inimigo a 9 metros, impondo Desvantagem em rolagens e tornando-o vulnerável a uma explosão devastadora de dano extra no próximo ataque."
         },
         {
           "nivel": 6,
           "nome": "Sentinela às Portas da Morte",
-          "descricao": "Com Reação (mod. SAB/Descanso Longo), transforma um Acerto Crítico contra você ou aliado a 9 m em acerto normal."
+          "descricao": "Usa sua Reação para reduzir pela metade o dano de um ataque contra você ou um aliado Sangrando próximo (e anular acertos críticos)."
         },
         {
           "nivel": 17,
           "nome": "Guardião das Almas",
-          "descricao": "Quando um inimigo morre a até 18 m, cura você ou um aliado em dados de vida do inimigo."
+          "descricao": "Quando um inimigo morre a 18 metros, você aproveita a energia vital remanescente para curar a si mesmo ou a um aliado próximo."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Ordem",
+      "nome_en": "Order Domain",
+      "fonte": "tasha",
+      "descricao": "Clérigos dedicados à lei, disciplina e autoridade absoluta que comandam aliados em batalha.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio da Ordem",
+          "descricao": "Sempre preparadas: Comando, Heroísmo, Paralisar Pessoa, Zona da Verdade, Palavra Curativa em Massa, Lentidão, Compulsão, Localizar Criatura, Comunhão e Dominar Pessoa."
+        },
+        {
+          "nivel": 3,
+          "nome": "Voz da Autoridade",
+          "descricao": "Quando conjura uma magia de 1º+ círculo visando um aliado, esse aliado pode usar a Reação dele imediatamente para fazer um ataque com arma contra um alvo à sua escolha."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Demanda da Ordem",
+          "descricao": "Criaturas à escolha a 9 metros fazem salvaguarda de Sabedoria ou ficam Enfeitiçadas até o fim do seu próximo turno e largam o que estiverem segurando."
+        },
+        {
+          "nivel": 6,
+          "nome": "Personificação da Lei",
+          "descricao": "Quando conjura uma magia de Encantamento de 1º+ círculo, pode alterar o tempo de conjuração de Ação para Ação Bônus (usos iguais ao modificador de Sabedoria por Descanso Longo)."
+        },
+        {
+          "nivel": 17,
+          "nome": "Ira da Ordem",
+          "descricao": "Quando causa dano com Golpe Divino, amaldiçoa o alvo: da próxima vez que um aliado acertar o alvo antes do seu próximo turno, causa +2d8 de dano Psíquico."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio Arcano",
+      "nome_en": "Arcana Domain",
+      "fonte": "arcana-unleashed",
+      "descricao": "Clérigos que canalizam a Trama diretamente de divindades da magia, unindo milagres divinos, contramagia e grandes feitiços de Mago.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio Arcano",
+          "descricao": "Sempre preparadas: Detectar Magia, Mísseis Mágicos, Arma Mágica, Aura Mágica de Nystul, Dissipar Magia, Círculo Mágico, Olho Arcano, Arca Secreta de Leomund, Âncora Planar e Círculo de Teleporte."
+        },
+        {
+          "nivel": 3,
+          "nome": "Estudante do Arcano",
+          "descricao": "Você adquire proficiência em Arcanismo e aprende dois truques de Mago (contam como truques de Clérigo)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Modificar Magia",
+          "descricao": "Ao conjurar uma magia, usa Canalizar Divindade para conceder Pontos de Vida temporários a um alvo da magia OU impor penalidade de -1d6 na salvaguarda de um inimigo contra a magia."
+        },
+        {
+          "nivel": 6,
+          "nome": "Recuperação Dissipadora",
+          "descricao": "Sempre que conjurar uma magia com espaço de magia que restaure PV ou encerre uma condição, pode conjurar Dissipar Magia na mesma ação sem gastar espaço adicional."
+        },
+        {
+          "nivel": 17,
+          "nome": "Maestria Arcana",
+          "descricao": "Escolha quatro magias de Mago — uma de 6º, 7º, 8º e 9º círculo — que passam a ficar sempre preparadas como magias de Clérigo."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Tempestade",
+      "nome_en": "Tempest Domain",
+      "fonte": "phb14",
+      "descricao": "Sacerdotes dos céus furiosos e mares revoltos que descarregam raios e trovões devastadores.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio da Tempestade",
+          "descricao": "Sempre preparadas: Névoa Obscurecente, Onda Trovejante, Lufada de Vento, Despedaçar, Convocar Relâmpagos, Nevasca, Controlar Água, Tempestade Glacial, Onda Destrutiva e Praga de Insetos."
+        },
+        {
+          "nivel": 3,
+          "nome": "Ira da Tempestade",
+          "descricao": "Quando atingido por ataque corpo a corpo a 1,5 m, usa Reação para causar 2d8 Elétrico ou Trovejante (Destreza metade; usos = mod. Sabedoria por Descanso Longo)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Ira Destrutiva",
+          "descricao": "Quando rolar dano Elétrico ou Trovejante, gasta Canalizar Divindade para causar o dano MÁXIMO em vez de rolar os dados."
+        },
+        {
+          "nivel": 6,
+          "nome": "Golpe do Relâmpago",
+          "descricao": "Sempre que causar dano Elétrico a uma criatura Grande ou menor, pode empurrá-la 3 metros para longe de você."
+        },
+        {
+          "nivel": 17,
+          "nome": "Nascido da Tempestade",
+          "descricao": "Você ganha deslocamento de voo igual ao seu deslocamento de caminhada sempre que estiver ao ar livre."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio do Conhecimento",
+      "nome_en": "Knowledge Domain",
+      "fonte": "phb14",
+      "descricao": "Eruditos sagrados que buscam sabedoria oculta, línguas perdidas e visões do passado.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio do Conhecimento",
+          "descricao": "Sempre preparadas: Comando, Identificar, Augúrio, Sugestão, Indetectável, Falar com Mortos, Olho Arcano, Confusão, Lendas e Histórias e Vidência."
+        },
+        {
+          "nivel": 3,
+          "nome": "Bênçãos do Conhecimento",
+          "descricao": "Aprende 2 idiomas e ganha proficiência + Especialização (dobro do BP) em duas perícias entre Arcanismo, História, Natureza e Religião."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Conhecimento das Eras",
+          "descricao": "Com uma Ação, ganha proficiência em qualquer perícia ou ferramenta por 10 minutos."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalizar Divindade: Ler Pensamentos",
+          "descricao": "Lê os pensamentos superficiais de uma criatura a 18 metros (Sabedoria nega) e pode conjurar Sugestão nela sem gastar espaço."
+        },
+        {
+          "nivel": 17,
+          "nome": "Visões do Passado",
+          "descricao": "Medita por 1 minuto para ver visões precisas do passado de um objeto segurado ou do ambiente ao seu redor."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Natureza",
+      "nome_en": "Nature Domain",
+      "fonte": "phb14",
+      "descricao": "Guardiões divinos das florestas, feras e ciclos naturais.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio da Natureza",
+          "descricao": "Sempre preparadas: Amizade Animal, Falar com Animais, Pele-Casca, Crescer Espinhos, Crescimento de Plantas, Muralha de Vento, Dominar Fera, Vinha Agarradora, Praga de Insetos e Passo Arbóreo."
+        },
+        {
+          "nivel": 3,
+          "nome": "Acólito da Natureza",
+          "descricao": "Aprende 1 truque de Druida e proficiência em Adestrar Animais, Natureza ou Sobrevivência."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Encantar Animais e Plantas",
+          "descricao": "Feras e plantas a 9 metros fazem salvaguarda de Sabedoria ou ficam Enfeitiçadas por você por 1 minuto."
+        },
+        {
+          "nivel": 6,
+          "nome": "Amortecer Elementos",
+          "descricao": "Quando você ou uma criatura a 9 metros sofrer dano Ácido, Frio, Fogo, Elétrico ou Trovejante, usa Reação para conceder Resistência àquela instância de dano."
+        },
+        {
+          "nivel": 17,
+          "nome": "Mestre da Natureza",
+          "descricao": "Com Ação Bônus, comanda verbalmente criaturas Enfeitiçadas pelo seu Encantar Animais e Plantas."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Morte",
+      "nome_en": "Death Domain",
+      "fonte": "dmg",
+      "descricao": "Clérigos focados nas forças da mortalidade, entropia e energia necrótica.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio da Morte",
+          "descricao": "Sempre preparadas: Vitalidade Vazia, Raio Nauseante, Cegueira/Surdez, Raio do Enfraquecimento, Animar Mortos, Toque Vampírico, Malogro, Proteção Contra a Morte, Cúpula Antivida e Névoa Mortal."
+        },
+        {
+          "nivel": 3,
+          "nome": "Ceifador",
+          "descricao": "Aprende 1 truque de Necromancia de qualquer lista; seus truques de Necromancia de alvo único podem atingir duas criaturas adjacentes a até 1,5 m uma da outra."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Toque da Morte",
+          "descricao": "Ao acertar um ataque corpo a corpo, gasta Canalizar Divindade para causar 5 + dobro do nível de Clérigo em dano Necrótico extra."
+        },
+        {
+          "nivel": 6,
+          "nome": "Destruição Inescapável",
+          "descricao": "Dano Necrótico causado por suas magias de Clérigo e Canalizar Divindade ignora Resistência a dano Necrótico."
+        },
+        {
+          "nivel": 17,
+          "nome": "Ceifador Aprimorado",
+          "descricao": "Magias de Necromancia de 1º a 5º círculo de alvo único podem atingir uma segunda criatura a até 1,5 metro do alvo original."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio do Sangue",
+      "nome_en": "Blood Domain",
+      "fonte": "taldorei",
+      "descricao": "Clérigos que dominam a hemocromancia, usando o sangue como condutor de poder divino para fortalecer magias e controlar corpos.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio do Sangue",
+          "descricao": "Sempre preparadas: Vitalidade Vazia, Sono, Paralisar Pessoa, Raio do Enfraquecimento, Celeridade, Lentidão, Malogro, Pele-Rocha, Dominar Pessoa e Paralisar Monstro."
+        },
+        {
+          "nivel": 3,
+          "nome": "Foco Sanguinário",
+          "descricao": "Proficiência em armas marciais. Quando conjura uma magia de dano de 1º+ círculo de duração instantânea, qualquer criatura com sangue que sofra dano sofre dano Necrótico extra igual a 2 + círculo da magia."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Vínculo Carmesim",
+          "descricao": "Cria um laço sobrenatural por 1 hora (Concentração) com uma criatura visível ou de quem tenha uma amostra de sangue: sabe distância, direção, PV e condições a até 16 km, e pode sofrer 2d6 Necrótico para tentar enxergar/ouvir pelos sentidos dela (Constituição nega)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalizar Divindade: Marionete de Sangue e Recordação Sanguínea",
+          "descricao": "Marionete de Sangue: controla uma criatura Grande ou menor (ou cadáver) a 18 m por 1 minuto (Sabedoria nega; Enorme no nível 17) para movê-la e atacar. Recordação Sanguínea (1x/DL): recupera espaços de magia cuja soma seja até metade do nível de Clérigo (máx. 5º círculo), sofrendo 1d8 Necrótico por nível de espaço recuperado."
+        },
+        {
+          "nivel": 17,
+          "nome": "Aura de Corrupção Vascular",
+          "descricao": "Com uma Ação (1x/Descanso Longo) por 1 minuto: inimigos com sangue que entrem ou iniciem o turno a 9 metros sofrem 3d6 Necrótico e recuperam apenas metade de qualquer cura recebida."
+        }
+      ]
+    },
+    {
+      "nome": "Domínio da Lua",
+      "nome_en": "Moon Domain",
+      "fonte": "taldorei",
+      "descricao": "Clérigos guiados pelas duas luas de Exandria — Catha e Ruidus — manipulando luz lunar, ilusões e dupla concentração arcana.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias de Domínio da Lua",
+          "descricao": "Sempre preparadas: Fogo das Fadas, Imagem Silenciosa, Invisibilidade, Raio Lunar, Padrão Hipnótico, Imagem Maior, Invisibilidade Maior, Terreno Alucinatório, Sonho e Criar Passagem."
+        },
+        {
+          "nivel": 3,
+          "nome": "Clareza de Catha",
+          "descricao": "Quando uma criatura visível a 9 metros fizer uma salvaguarda de Sabedoria, usa Reação para conceder Vantagem na salvaguarda (usos iguais ao Bônus de Proficiência por Descanso Longo)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Bênção da Lua Cheia",
+          "descricao": "Com uma Ação, abençoa um aliado a 9 metros: Lua Vigilante (+3 m deslocamento e Vantagem em Percepção/Sobrevivência por faro/rastro por 1 hora) OU Lua Ensanguentada (Vantagem em ataques contra alvos adjacentes a um aliado por 10 minutos)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalizar Divindade: Mente das Duas Luas",
+          "descricao": "Gasta Canalizar Divindade para manter Concentração em DUAS magias simultaneamente, desde que ambas sejam da sua lista de Magias de Domínio da Lua (salvaguardas de Concentração feitas com Desvantagem; falha encerra ambas)."
+        },
+        {
+          "nivel": 17,
+          "nome": "Eclipse do Mau Presságio",
+          "descricao": "Com Ação Bônus (1x/DL, Concentração até 1 minuto), cria penumbra avermelhada de 18 m de raio: criaturas não escolhidas têm Desvantagem em salvaguardas, e 1x/turno ao causar dano Radiante na área você reduz pela metade o deslocamento do alvo e impede que ele recupere PV."
         }
       ]
     }

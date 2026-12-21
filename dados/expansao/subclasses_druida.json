@@ -2,39 +2,6 @@
   "classe": "Druida",
   "subclasses": [
     {
-      "nome": "Círculo das Estrelas",
-      "nome_en": "Circle of Stars",
-      "fonte": "tasha",
-      "descricao": "Astrônomos druídicos que assumem Constelações Estelares usando Forma Selvagem (Tasha adaptado para 5.5e).",
-      "caracteristicas": [
-        {
-          "nivel": 3,
-          "nome": "Mapa Estelar",
-          "descricao": "Conhece Orientação e Raio Guiador (sempre preparada; conjura gratuitamente BP/Descanso Longo)."
-        },
-        {
-          "nivel": 3,
-          "nome": "Forma Estrelada",
-          "descricao": "Usa Forma Selvagem como Ação Bônus para assumir uma constelação por 10 min: Arqueiro (ataque à distância 1d8+SAB Radiante bônus), Cálice (+1d8+SAB de cura extra) ou Dragão (mínimo 10 em testes de Concentração, INT e SAB)."
-        },
-        {
-          "nivel": 6,
-          "nome": "Presságio Cósmico",
-          "descricao": "Após Descanso Longo, rola 1d6: par (Prosperidade: Reação +1d6 em d20 de aliado) ou ímpar (Infortúnio: Reação -1d6 em d20 inimigo; usos = BP/DL)."
-        },
-        {
-          "nivel": 10,
-          "nome": "Constelações Cintilantes",
-          "descricao": "Arqueiro e Cálice sobem para 2d8; Dragão concede Voo 6 m; pode trocar de constelação todo turno."
-        },
-        {
-          "nivel": 14,
-          "nome": "Plenitude Estelar",
-          "descricao": "Em Forma Estrelada, ganha Resistência a dano Contundente, Cortante e Perfurante."
-        }
-      ]
-    },
-    {
       "nome": "Círculo do Fogo Selvagem",
       "nome_en": "Circle of Wildfire",
       "fonte": "tasha",
@@ -87,6 +54,100 @@
           "nivel": 14,
           "nome": "Corpo Fúngico",
           "descricao": "Imune a Cego, Surdo, Amedrontado, Envenenado e acertos críticos (exceto incapacitado)."
+        }
+      ]
+    },
+    {
+      "nome": "Círculo dos Sonhos",
+      "nome_en": "Circle of Dreams",
+      "fonte": "xanathar",
+      "descricao": "Druidas ligados à Agrestia das Fadas, mestres em cura suave, proteção em acampamentos e atalhos feéricos.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Bálsamo da Corte de Verão",
+          "descricao": "Reserva de dados d6 igual ao seu nível de Druida. Com Ação Bônus, cura um aliado a 36 metros gastando até metade do seu nível em dados (cada dado também concede +1 PV temporário). Recupera em Descanso Longo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Lareira do Luar e Sombras",
+          "descricao": "Durante um Descanso Curto ou Longo, cria uma esfera invisível de 9 m de raio que concede +5 em Furtividade e Percepção e oculta luzes de fogueiras do exterior."
+        },
+        {
+          "nivel": 10,
+          "nome": "Caminhos Ocultos",
+          "descricao": "Com Ação Bônus, teleporta-se até 18 metros (ou teleporta um aliado voluntário tocado até 9 metros). Usos iguais ao modificador de Sabedoria por Descanso Longo."
+        },
+        {
+          "nivel": 14,
+          "nome": "Caminhante dos Sonhos",
+          "descricao": "Ao terminar um Descanso Curto, pode conjurar Sonho, Vidência ou Círculo de Teleporte (para seu último Descanso Longo) sem gastar espaço (1x/Descanso Longo)."
+        }
+      ]
+    },
+    {
+      "nome": "Círculo do Pastor",
+      "nome_en": "Circle of the Shepherd",
+      "fonte": "xanathar",
+      "descricao": "Protetores dos espíritos naturais que fortalecem feras, fadas e aliados com totens espirituais.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Fala das Matas",
+          "descricao": "Você aprende Silvestre e pode se comunicar livremente com feras."
+        },
+        {
+          "nivel": 3,
+          "nome": "Totem Espiritual",
+          "descricao": "Com Ação Bônus (1x/Descanso Curto ou Longo), invoca um espírito em 9 m de raio por 1 minuto: Urso (PV temporários 5 + nível e Vantagem em Força), Falcão (Reação dá Vantagem em ataque e Vantagem em Percepção) ou Unicórnio (Vantagem para detectar criaturas e curas extras iguais ao nível de Druida quando você cura com magia)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Invocador Poderoso",
+          "descricao": "Feras e fadas invocadas por suas magias têm +2 PV por Dado de Vida e ataques contam como mágicos."
+        },
+        {
+          "nivel": 10,
+          "nome": "Espírito Guardião",
+          "descricao": "Feras e fadas invocadas que terminem o turno na área do seu Totem Espiritual recuperam PV iguais à metade do seu nível de Druida."
+        },
+        {
+          "nivel": 14,
+          "nome": "Invocações Fiéis",
+          "descricao": "Se ficar Incapacitado ou reduzido a 0 PV, conjura automaticamente Invocar Animais (9º círculo) para proteger você (1x/Descanso Longo)."
+        }
+      ]
+    },
+    {
+      "nome": "Círculo dos Corrompidos",
+      "nome_en": "Circle of the Blighted",
+      "fonte": "taldorei",
+      "descricao": "Druidas ligados a terras amaldiçoadas que canalizam decomposição, espinhos venenosos e brotos corrompidos.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Profanar o Solo",
+          "descricao": "Com Ação Bônus (1x/Descanso Curto ou Longo), corrompe uma área de 3 m de raio (6 m no nível 10) a 18 m por 1 minuto: Terreno Difícil para inimigos e, da primeira vez por turno que um alvo sofrer dano lá, sofre +1d4 Necrótico (1d6 no nível 10, 1d8 no 14). Pode mover a área 9 m com Ação Bônus."
+        },
+        {
+          "nivel": 3,
+          "nome": "Forma Corrompida",
+          "descricao": "Proficiência em Intimidação. Em Forma Selvagem, ganha +2 CA e Visão no Escuro de 18 m (ou +18 m se já possuir)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Chamado das Sementes Sombrias",
+          "descricao": "Quando uma criatura (não construto/morto-vivo) sofre dano na área de Profanar o Solo, usa Reação (BP vezes/DL) para invocar um Broto Corrompido adjacente que ataca imediatamente e age na sua iniciativa."
+        },
+        {
+          "nivel": 10,
+          "nome": "Conjuração Pútrida",
+          "descricao": "Feras, fadas e plantas que você invocar (incluindo o Broto Corrompido) ganham imunidade a dano Necrótico, Venenoso e à condição Envenenado, e explodem em dano Necrótico ao cair a 0 PV."
+        },
+        {
+          "nivel": 14,
+          "nome": "Encarnação da Corrupção",
+          "descricao": "Ganha Resistência a dano Necrótico e +2 na CA permanentemente. Ao iniciar seu turno dentro do seu Profanar o Solo, pode usar Ação Bônus para ganhar PV temporários iguais ao seu Bônus de Proficiência."
         }
       ]
     }

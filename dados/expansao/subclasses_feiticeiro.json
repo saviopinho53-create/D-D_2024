@@ -2,62 +2,6 @@
   "classe": "Feiticeiro",
   "subclasses": [
     {
-      "nome": "Mente Aberrante",
-      "nome_en": "Aberrant Mind",
-      "fonte": "tasha",
-      "descricao": "Mente tocada pelo Reino Distante, dominando telepatia e magia psiônica silenciosa (Tasha adaptado para 5.5e).",
-      "caracteristicas": [
-        {
-          "nivel": 3,
-          "nome": "Magias Psiônicas e Fala Telepática",
-          "descricao": "Lista expandida de 10 magias psiônicas sempre preparadas; com Ação Bônus estabelece telepatia com uma criatura a até 9 m."
-        },
-        {
-          "nivel": 6,
-          "nome": "Feitiçaria Psiônica",
-          "descricao": "Pode conjurar magias da lista psiônica gastando Pontos de Feitiçaria iguais ao círculo, sem componentes verbais ou somáticos."
-        },
-        {
-          "nivel": 14,
-          "nome": "Revelação na Carne",
-          "descricao": "Gasta Pontos de Feitiçaria para ganhar Voo, Visão no Escuro/Invisibilidade, Natação ou forma amorfa."
-        },
-        {
-          "nivel": 18,
-          "nome": "Implosão Distorcida",
-          "descricao": "Com Ação (1/Descanso Longo ou 5 PF), teleporta 36 m deixando um vórtex que puxa inimigos e causa 3d10 de dano de Energia."
-        }
-      ]
-    },
-    {
-      "nome": "Alma Mecânica",
-      "nome_en": "Clockwork Soul",
-      "fonte": "tasha",
-      "descricao": "Canaliza a ordem absoluta de Mechanus para cancelar vantagem/desvantagem e gerar baluartes (Tasha adaptado para 5.5e).",
-      "caracteristicas": [
-        {
-          "nivel": 3,
-          "nome": "Magias Mecânicas e Restaurar Equilíbrio",
-          "descricao": "Lista expandida de 10 magias sempre preparadas; com Reação (BP/Descanso Longo), impede uma criatura a 18 m de ter Vantagem ou Desvantagem em um d20."
-        },
-        {
-          "nivel": 6,
-          "nome": "Bastião da Lei",
-          "descricao": "Gasta 1 a 5 Pontos de Feitiçaria para criar um escudo mágico que reduz dano sofrido em 1d8 por ponto gasto."
-        },
-        {
-          "nivel": 14,
-          "nome": "Transe da Ordem",
-          "descricao": "Com Ação Bônus (1/DL ou 5 PF), por 1 min ataques contra você não têm vantagem e qualquer d20 seu menor que 10 conta como 10."
-        },
-        {
-          "nivel": 18,
-          "nome": "Cavalgada Mecânica",
-          "descricao": "Com Ação (1/DL ou 7 PF), restaura até 100 PV distribuídos, conserta objetos e encerra magias de até 6º círculo em cubo de 9 m."
-        }
-      ]
-    },
-    {
       "nome": "Alma Divina",
       "nome_en": "Divine Soul",
       "fonte": "xanathar",
@@ -82,6 +26,133 @@
           "nivel": 18,
           "nome": "Recuperação Sobrenatural",
           "descricao": "Com Ação Bônus (1/DL) se tiver menos da metade dos PV, recupera metade dos seus PV máximos."
+        }
+      ]
+    },
+    {
+      "nome": "Feitiçaria das Sombras",
+      "nome_en": "Shadow Sorcery",
+      "fonte": "ravenloft",
+      "descricao": "Feiticeiros tocados pelo Pendor das Sombras que enxergam na escuridão mágica, invocam espíritos de mau agouro e caminham pelas sombras.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Olhos da Escuridão",
+          "descricao": "Visão no Escuro de 36 metros; aprende Escuridão e pode enxergar através da escuridão que conjurar com Pontos de Feitiçaria."
+        },
+        {
+          "nivel": 3,
+          "nome": "Força da Sepultura",
+          "descricao": "Ao cair a 0 PV, faz salvaguarda de Carisma para permanecer com 1 PV (1x/Descanso Longo)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Espíritos de Mau Agouro",
+          "descricao": "Você sempre tem Invocar Morto-Vivo preparada, pode conjurá-la sem gastar espaço de magia (1x/DL) e pode modificá-la para durar sem exigir sua Concentração."
+        },
+        {
+          "nivel": 14,
+          "nome": "Caminhada nas Sombras",
+          "descricao": "Em Penumbra ou Escuridão, usa Ação Bônus para se teleportar até 36 metros para outra área de Penumbra ou Escuridão."
+        },
+        {
+          "nivel": 18,
+          "nome": "Forma Umbral",
+          "descricao": "Assume forma de sombra viva por 1 minuto, ganhando Resistência a quase todos os tipos de dano e atravessando objetos sólidos."
+        }
+      ]
+    },
+    {
+      "nome": "Feitiçaria da Tempestade",
+      "nome_en": "Storm Sorcery",
+      "fonte": "xanathar",
+      "descricao": "O poder dos furacões, ventos e raios corre em seu sangue, impulsionando você pelo ar ao conjurar.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magia Tempestuosa",
+          "descricao": "Antes ou depois de conjurar uma magia de 1º+ círculo, usa Ação Bônus para voar até 3 metros sem provocar Ataques de Oportunidade."
+        },
+        {
+          "nivel": 6,
+          "nome": "Coração da Tempestade",
+          "descricao": "Ganha Resistência a dano Elétrico e Trovejante. Ao conjurar magia de 1º+ círculo que cause Elétrico ou Trovejante, criaturas à escolha a 3 m sofrem metade do seu nível de Feiticeiro nesse dano."
+        },
+        {
+          "nivel": 6,
+          "nome": "Guia da Tempestade",
+          "descricao": "Pode interromper chuva em 6 metros ao seu redor ou alterar a direção do vento num raio de 30 metros."
+        },
+        {
+          "nivel": 14,
+          "nome": "Fúria da Tempestade",
+          "descricao": "Quando atingido por ataque corpo a corpo, usa Reação para causar seu nível de Feiticeiro em dano Elétrico e empurrar o atacante 6 metros (Força nega empurrão)."
+        },
+        {
+          "nivel": 18,
+          "nome": "Alma do Vento",
+          "descricao": "Imunidade a Elétrico e Trovejante e deslocamento de voo de 18 metros (pode compartilhar 9 m de voo com aliados por 1 hora)."
+        }
+      ]
+    },
+    {
+      "nome": "Feitiçaria Lunar",
+      "nome_en": "Lunar Sorcery",
+      "fonte": "tasha",
+      "descricao": "Você canaliza o poder cíclico das três fases da lua — Cheia, Nova e Crescente — adaptando suas magias a cada amanhecer.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Encarnação Lunar",
+          "descricao": "Aprende Chama Sagrada (pode atingir 2 alvos adjacentes) e uma lista de magias extras que varia conforme a fase lunar ativa (Cheia: Escudo Arcano/Esfera Flamejante/Dissipar Magia; Nova: Raio Nauseante/Cegueira/Rogar Maldição; Crescente: Disfarçar-se/Alterar-se/Forma Gasosa). Pode trocar a fase ao terminar um Descanso Longo."
+        },
+        {
+          "nivel": 6,
+          "nome": "Bênçãos Lunares",
+          "descricao": "Reduz em 1 o custo em Pontos de Feitiçaria de Metamagia aplicada a magias de uma escola ligada à sua fase lunar atual (usos = BP/Descanso Longo). Pode gastar 1 Ponto de Feitiçaria com Ação Bônus para trocar de fase."
+        },
+        {
+          "nivel": 14,
+          "nome": "Crescimento e Minguante",
+          "descricao": "Ganha Resistência a dano Radiante ou Necrótico conforme a fase ativa e Vantagem em testes de Arcanismo ou Investigação/Furtividade."
+        },
+        {
+          "nivel": 18,
+          "nome": "Fenômeno Lunar",
+          "descricao": "Com Ação Bônus (1x/Descanso Longo ou 5 PF), libera explosão lunar em 9 m conforme a fase: cegar e curar aliados (Cheia), 3d10 Necrótico e reduzir deslocamento (Nova) ou teleportar-se 18 m e ficar Invisível (Crescente)."
+        }
+      ]
+    },
+    {
+      "nome": "Filho das Runas",
+      "nome_en": "Runechild",
+      "fonte": "taldorei",
+      "descricao": "Feiticeiros cuja pele manifesta runas arcanas vivas que armazenam energia mágica para escudos, fortalecimento físico e explosões de Energia.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Runas de Essência e Magia Rúnica",
+          "descricao": "Você possui um número de Runas de Essência igual ao seu nível de Feiticeiro. Sempre que gasta Pontos de Feitiçaria, igual número de runas fica carregado (ou 1 PF com Ação Bônus carrega 2 runas). Magias Rúnicas sempre preparadas: Passos Largos, Proteção Contra o Bem e o Mal, Restauração Menor, Proteção Contra Veneno, Glifo de Proteção, Círculo Mágico, Proteção Contra a Morte, Movimentação Livre, Restauração Maior e Telecinese."
+        },
+        {
+          "nivel": 3,
+          "nome": "Glifo de Égide",
+          "descricao": "Quando sofrer dano, gasta qualquer número de runas carregadas com Reação e rola 1d6 por runa (1d8 no nível 14) para reduzir o dano. A partir do nível 6, pode transferir até 3 runas carregadas para proteger um aliado por 1 hora."
+        },
+        {
+          "nivel": 6,
+          "nome": "Aumento Sigílico e Manifestar Inscrições",
+          "descricao": "Usa Reação e 1 runa carregada para ganhar Vantagem em teste de For/Des/Con (ou 1x/DL em salvaguarda de For/Des/Con). Com Ação e 1 runa, revela glifos, armadilhas e inscrições mágicas ocultas em 18 m por 1 minuto."
+        },
+        {
+          "nivel": 14,
+          "nome": "Torrente Rúnica",
+          "descricao": "Ao conjurar uma magia (1x/Descanso Curto ou Longo), gasta 2 runas carregadas para mudar todo o dano da magia para Energia e forçar os alvos a passar em salvaguarda de Força ou cair Caídos / ser empurrados 4,5 m."
+        },
+        {
+          "nivel": 18,
+          "nome": "Exemplar Arcano",
+          "descricao": "Com Ação Bônus (1x/DL), gasta 1 runa carregada (pode estender gastando 1 runa/turno): voo de 18 m, inimigos têm Desvantagem contra suas magias, Resistência a dano de magias e recupera PV iguais ao círculo de toda magia que conjurar (fica Atordoado por 1 turno ao encerrar)."
         }
       ]
     }

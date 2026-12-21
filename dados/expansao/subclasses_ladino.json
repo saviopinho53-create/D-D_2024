@@ -2,34 +2,6 @@
   "classe": "Ladino",
   "subclasses": [
     {
-      "nome": "Lâmina Espiritual",
-      "nome_en": "Soulknife",
-      "fonte": "tasha",
-      "descricao": "Canaliza energia psiônica em Lâminas Psíquicas que não deixam rastros físicos (Tasha adaptado para 5.5e).",
-      "caracteristicas": [
-        {
-          "nivel": 3,
-          "nome": "Poder Psiônico e Lâminas Psíquicas",
-          "descricao": "Reserva de Dados de Energia Psiônica (2×BP d6, escala até d12) para aprimorar perícias e telepatia; manifesta Lâminas Psíquicas (1d6 Psíquico, Acuidade, Arremesso 18 m + ataque bônus 1d4 Psíquico)."
-        },
-        {
-          "nivel": 9,
-          "nome": "Lâminas da Alma",
-          "descricao": "Soma dado psiônico para acertar ataques que erraram; teleporta-se até 3 m × resultado do dado ao arremessar uma lâmina."
-        },
-        {
-          "nivel": 13,
-          "nome": "Véu Psíquico",
-          "descricao": "Com Ação (1/DL ou 1 dado psiônico), fica Invisível por 1 hora."
-        },
-        {
-          "nivel": 17,
-          "nome": "Rasgar a Mente",
-          "descricao": "Ao causar Ataque Furtivo com Lâmina Psíquica, força Salvaguarda de Sabedoria ou o alvo fica Atordoado por 1 minuto."
-        }
-      ]
-    },
-    {
       "nome": "Espadachim",
       "nome_en": "Swashbuckler",
       "fonte": "xanathar",
@@ -60,28 +32,137 @@
     {
       "nome": "Fantasma",
       "nome_en": "Phantom",
-      "fonte": "tasha",
-      "descricao": "Ladinos sintonizados com a fronteira da morte que colhem Sussurros dos Mortos e Bugigangas da Alma (Tasha adaptado para 5.5e).",
+      "fonte": "ravenloft",
+      "descricao": "Ladinos que caminham pelo véu entre vivos e mortos, colhendo ecos de almas caídas e assumindo forma espectral.",
       "caracteristicas": [
         {
           "nivel": 3,
-          "nome": "Sussurros dos Mortos e Lamentos da Sepultura",
-          "descricao": "Após Descanso Curto/Longo ganha 1 proficiência temporária; ao causar Ataque Furtivo (BP/DL), causa metade dos dados de Ataque Furtivo como dano Necrótico a um 2º alvo a 9 m."
+          "nome": "Sussurros dos Mortos",
+          "descricao": "Ao terminar um Descanso Curto ou Longo, ganha proficiência em uma perícia ou ferramenta à sua escolha inspirada pelos espíritos."
+        },
+        {
+          "nivel": 3,
+          "nome": "Lamentos do Túmulo",
+          "descricao": "Ao causar Ataque Furtivo, pode direcionar energia necrótica para uma segunda criatura a 9 metros (metade dos dados de Ataque Furtivo em dano Necrótico; usos = BP/DL)."
         },
         {
           "nivel": 9,
-          "nome": "Símbolos dos Partidos",
-          "descricao": "Com Reação quando uma criatura morre a 9 m, captura uma Bugiganga da Alma para vantagem em Salv. contra Morte/CON, interrogar o espírito ou usar Lamentos gratuitamente."
+          "nome": "Símbolos dos Partidos e Voz da Morte",
+          "descricao": "Colhe fichas espirituais de criaturas que morrem a 9 metros para ganhar Vantagem em salvaguardas contra morte/Constituição, usar Lamentos do Túmulo sem gastar uso ou conjurar Falar com Mortos sem gastar espaço."
         },
         {
           "nivel": 13,
-          "nome": "Caminhada Fantasma",
-          "descricao": "Com Ação Bônus (1/DL ou 1 Bugiganga), ganha voo 3 m, atravessa paredes e inimigos têm desvantagem contra você."
+          "nome": "Caminhada Fantasmagórica",
+          "descricao": "Com Ação Bônus, assume forma espectral por 10 minutos: deslocamento de voo de 3 m, ataques contra você têm Desvantagem e você atravessa objetos sólidos."
         },
         {
           "nivel": 17,
           "nome": "Amigo da Morte",
-          "descricao": "Lamentos da Sepultura também afeta o alvo principal e você sempre começa após Descanso Longo com ao menos 1 Bugiganga."
+          "descricao": "Lamentos do Túmulo causa dano necrótico tanto ao alvo principal quanto ao segundo alvo, e você recupera uma ficha espiritual ao terminar um Descanso Longo sem nenhuma."
+        }
+      ]
+    },
+    {
+      "nome": "Batedor",
+      "nome_en": "Scout",
+      "fonte": "xanathar",
+      "descricao": "Sobreviventes ágeis e exploradores furtivos, letais em emboscadas e impossíveis de encurralar.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Escaramuçador",
+          "descricao": "Quando um inimigo termina o turno a até 1,5 metro de você, usa Reação para se mover até metade do seu deslocamento sem provocar Ataques de Oportunidade."
+        },
+        {
+          "nivel": 3,
+          "nome": "Sobrevivente",
+          "descricao": "Ganha proficiência e Especialização (dobro do BP) em Natureza e Sobrevivência."
+        },
+        {
+          "nivel": 9,
+          "nome": "Mobilidade Superior",
+          "descricao": "Seu deslocamento aumenta em 3 metros (inclusive natação e escalada)."
+        },
+        {
+          "nivel": 13,
+          "nome": "Mestre da Emboscada",
+          "descricao": "Vantagem em Iniciativa; a primeira criatura que você atingir na primeira rodada faz com que todos os ataques contra ela tenham Vantagem até seu próximo turno."
+        },
+        {
+          "nivel": 17,
+          "nome": "Golpe Súbito",
+          "descricao": "Ao usar a ação Atacar, pode fazer um segundo ataque com Ação Bônus e aplicar Ataque Furtivo nele também (desde que seja em um alvo diferente)."
+        }
+      ]
+    },
+    {
+      "nome": "Inquisitivo",
+      "nome_en": "Inquisitive",
+      "fonte": "xanathar",
+      "descricao": "Detetives implacáveis que desmascaram mentiras e exploram brechas sutis nos inimigos.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Ouvido para Enganação",
+          "descricao": "Em testes de Intuição para detectar mentiras, trata qualquer resultado 7 ou menor no d20 como 8."
+        },
+        {
+          "nivel": 3,
+          "nome": "Olho para Detalhes",
+          "descricao": "Com Ação Bônus, pode fazer testes de Percepção ou Investigação para achar objetos escondidos ou armadilhas."
+        },
+        {
+          "nivel": 3,
+          "nome": "Combate Perspicaz",
+          "descricao": "Com Ação Bônus, faz Intuição contra Enganação de um alvo a 9 m: se vencer, pode aplicar Ataque Furtivo contra ele por 1 minuto mesmo sem Vantagem ou aliado adjacente."
+        },
+        {
+          "nivel": 9,
+          "nome": "Olho Firme",
+          "descricao": "Tem Vantagem em Percepção e Investigação se não se mover mais que metade do deslocamento no turno."
+        },
+        {
+          "nivel": 13,
+          "nome": "Olho Infalível",
+          "descricao": "Com uma Ação (usos = mod. Sabedoria/DL), percebe ilusões, metamorfos e magias ocultas em 9 metros."
+        },
+        {
+          "nivel": 17,
+          "nome": "Olho para Fraqueza",
+          "descricao": "Enquanto Combate Perspicaz estiver ativo no alvo, seu Ataque Furtivo contra ele causa +3d6 de dano extra."
+        }
+      ]
+    },
+    {
+      "nome": "Mentor",
+      "nome_en": "Mastermind",
+      "fonte": "xanathar",
+      "descricao": "Estrategistas e mestres da intriga que manipulam o campo de batalha e coordenam ataques de aliados à distância.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Mestre da Intriga",
+          "descricao": "Proficiência com Kit de Disfarce, Kit de Falsificação, 1 Kit de Jogos, 2 idiomas e imita sotaques perfeitamente."
+        },
+        {
+          "nivel": 3,
+          "nome": "Mestre da Tática",
+          "descricao": "Você pode usar a ação Ajudar com Ação Bônus e a uma distância de até 9 metros para dar Vantagem ao ataque de um aliado."
+        },
+        {
+          "nivel": 9,
+          "nome": "Manipulador Perspicaz",
+          "descricao": "Estudando uma criatura por 1 minuto fora de combate, descobre informações comparativas de Int, Sab, Car ou níveis de classe."
+        },
+        {
+          "nivel": 13,
+          "nome": "Desvio",
+          "descricao": "Quando é alvo de um ataque enquanto há outra criatura a 1,5 m fornecendo cobertura, usa Reação para redirecionar o ataque para ela."
+        },
+        {
+          "nivel": 17,
+          "nome": "Alma do Engano",
+          "descricao": "Seus pensamentos não podem ser lidos telepaticamente e você pode projetar mentiras indetectáveis até contra magia."
         }
       ]
     }

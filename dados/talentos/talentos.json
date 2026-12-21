@@ -1,5 +1,5 @@
 {
-  "total": 103,
+  "total": 110,
   "por_categoria": {
     "de Origem": [
       {
@@ -1537,6 +1537,113 @@
         ],
         "descricao": "Você domina a técnica ancestral élfica da cimitarra de lâmina dupla.",
         "fonte": "eberron"
+      },
+      {
+        "nome": "Cruel",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Dados de Crueldade",
+            "descricao": "Você ganha um número de dados de crueldade (d6) igual ao seu Bônus de Proficiência (recuperados em Descanso Longo; máx. 1 por turno). Pode gastar 1 dado para: causar +1d6 de dano extra ao ferir uma criatura; ganhar 1d6 PV temporários ao acertar um crítico; ou somar +1d6 em um teste de Carisma (Intimidação)."
+          }
+        ],
+        "descricao": "Você canaliza ferocidade e sadismo calculado em batalha.",
+        "fonte": "taldorei"
+      },
+      {
+        "nome": "Lembrança Instantânea",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+, característica Conjuração de classe que prepara magias",
+        "beneficios": [
+          {
+            "nome": "Preparação Relâmpago",
+            "descricao": "Com Ação Bônus (1x/Descanso Curto ou Longo), prepara uma magia de 1º+ círculo do seu grimório ou lista de classe (para a qual tenha espaço), substituindo outra magia preparada de círculo igual ou superior."
+          }
+        ],
+        "descricao": "Você desenvolveu a capacidade de lembrar instantaneamente uma magia não preparada em momentos de urgência.",
+        "fonte": "taldorei"
+      },
+      {
+        "nome": "Confluência Mística",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Quarta Sintonização",
+            "descricao": "Você pode se sintonizar com até quatro itens mágicos simultaneamente."
+          },
+          {
+            "nome": "Identificação Inata",
+            "descricao": "Você pode conjurar Identificar uma vez por Descanso Longo sem gastar espaço de magia nem componentes materiais."
+          }
+        ],
+        "descricao": "Você possui compreensão intuitiva dos fluxos mágicos em itens encantados.",
+        "fonte": "taldorei"
+      },
+      {
+        "nome": "Recuperação Notável",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Constituição em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Recuperação Acelerada",
+            "descricao": "Ao ser estabilizado enquanto morre, recupera PV iguais ao seu modificador de Constituição (mínimo 1). Além disso, sempre que recuperar PV por magia, poção ou característica de classe, recupera PV extras iguais ao seu modificador de Constituição (mínimo 1)."
+          }
+        ],
+        "descricao": "Seu corpo se recupera rapidamente de ferimentos graves e responde excepcionalmente bem à cura mágica.",
+        "fonte": "taldorei"
+      },
+      {
+        "nome": "Condutor de Magias",
+        "categoria": "Geral",
+        "prerequisito": "Nível 11+, característica Conjuração ou Magia de Pacto",
+        "beneficios": [
+          {
+            "nome": "Conjuração Dupla",
+            "descricao": "Quando usar sua Ação Bônus para conjurar uma magia de 1º+ círculo, você também pode usar sua Ação para conjurar outra magia de 1º+ círculo no mesmo turno — porém apenas uma delas pode ser de 3º círculo ou superior."
+          }
+        ],
+        "descricao": "Por meio de foco intenso, você domina a conjuração rápida de múltiplas magias no mesmo turno.",
+        "fonte": "taldorei"
+      },
+      {
+        "nome": "Mestre em Armas de Arremesso",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Aumento no Valor de Atributo",
+            "descricao": "Aumente sua Força ou Destreza em 1, até o máximo de 20."
+          },
+          {
+            "nome": "Arremesso Universal",
+            "descricao": "Armas corpo a corpo sem a propriedade Arremesso ganham Arremesso (6/18 m para uma mão; 4,5/9 m para duas mãos). Armas que já tinham Arremesso ganham +6 m no alcance normal e +12 m no alcance longo."
+          },
+          {
+            "nome": "Retorno Bumerangue",
+            "descricao": "Quando errar um ataque à distância com uma arma Leve arremessada, ela retorna à sua mão no fim do seu turno."
+          }
+        ],
+        "descricao": "Você aprimorou a arte de arremessar qualquer armamento com precisão mortal.",
+        "fonte": "taldorei"
+      },
+      {
+        "nome": "Sacrifício Vital",
+        "categoria": "Geral",
+        "prerequisito": "Nível 4+",
+        "beneficios": [
+          {
+            "nome": "Dádiva de Sangue",
+            "descricao": "Com Ação Bônus, sofre 1d6 de dano Necrótico (não reduzível) para ganhar uma Dádiva de Sangue por 1 hora. Você pode gastá-la para: somar +1d6 em uma jogada de ataque; causar +2d6 de dano Necrótico extra em um acerto de ataque ou magia; ou subtrair 1d4 da salvaguarda de Força, Destreza ou Constituição de um alvo contra um efeito seu."
+          }
+        ],
+        "descricao": "Você aprendeu segredos de hemocromancia para trocar força vital por poder bruto.",
+        "fonte": "taldorei"
       }
     ],
     "de Estilo de Luta": [

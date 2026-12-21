@@ -30,34 +30,6 @@
       ]
     },
     {
-      "nome": "Andarilho Feérico",
-      "nome_en": "Fey Wanderer",
-      "fonte": "tasha",
-      "descricao": "Banhado pela magia da Agrestia das Fadas, combinando golpes psíquicos e carisma sobrenatural (Tasha adaptado para 5.5e).",
-      "caracteristicas": [
-        {
-          "nivel": 3,
-          "nome": "Golpes Pavorosos e Glamour de Outro Mundo",
-          "descricao": "Causa +1d4 Psíquico (1d6 nv11) em cada criatura diferente que acertar por turno; soma mod. Sabedoria em todos os testes de Carisma."
-        },
-        {
-          "nivel": 7,
-          "nome": "Torção Sedutora",
-          "descricao": "Vantagem contra Enfeitiçado/Amedrontado; com Reação redireciona essas condições para outro inimigo."
-        },
-        {
-          "nivel": 11,
-          "nome": "Reforços Feéricos",
-          "descricao": "Sempre tem Invocar Feérico preparada e pode conjurá-la 1/DL sem espaço ou sem Concentração (duração 1 min)."
-        },
-        {
-          "nivel": 15,
-          "nome": "Andarilho Nebuloso",
-          "descricao": "Conjura Passo Nebuloso (mod. SAB/Descanso Longo) podendo levar 1 aliado voluntário."
-        }
-      ]
-    },
-    {
       "nome": "Andarilho do Horizonte",
       "nome_en": "Horizon Walker",
       "fonte": "xanathar",
@@ -82,6 +54,110 @@
           "nivel": 15,
           "nome": "Defesa Espectral",
           "descricao": "Com Reação ao sofrer dano de um ataque, ganha Resistência a todo o dano daquele ataque."
+        }
+      ]
+    },
+    {
+      "nome": "Exterminador de Monstros",
+      "nome_en": "Monster Slayer",
+      "fonte": "xanathar",
+      "descricao": "Caçadores especializados em abater vampiros, dragões, demônios e conjuradores sobrenaturais.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Exterminador",
+          "descricao": "Sempre preparadas: Proteção Contra o Bem e o Mal, Zona da Verdade, Círculo Mágico, Banimento e Imobilizar Monstro."
+        },
+        {
+          "nivel": 3,
+          "nome": "Sentido do Caçador",
+          "descricao": "Com uma Ação (usos = mod. Sabedoria/DL), descobre todas as imunidades, resistências e vulnerabilidades de uma criatura a 18 metros."
+        },
+        {
+          "nivel": 3,
+          "nome": "Presa do Exterminador",
+          "descricao": "Com Ação Bônus, marca uma criatura a 18 metros: da primeira vez que a acertar com arma em cada turno, causa +1d6 de dano extra."
+        },
+        {
+          "nivel": 7,
+          "nome": "Defesa Sobrenatural",
+          "descricao": "Sempre que sua Presa do Exterminador forçar você a fazer uma salvaguarda ou teste para escapar de agarrão, soma 1d6 ao resultado."
+        },
+        {
+          "nivel": 11,
+          "nome": "Nêmesis do Conjurador",
+          "descricao": "Com Reação (1x/Descanso Curto ou Longo), tenta interromper uma magia ou teleporte de uma criatura a 18 metros (Sabedoria nega)."
+        },
+        {
+          "nivel": 15,
+          "nome": "Contra-ataque do Exterminador",
+          "descricao": "Quando sua Presa do Exterminador forçar você a fazer uma salvaguarda, usa Reação para fazer um ataque com arma contra ela; se acertar, você passa automaticamente na salvaguarda."
+        }
+      ]
+    },
+    {
+      "nome": "Guardião do Enxame",
+      "nome_en": "Swarmkeeper",
+      "fonte": "tasha",
+      "descricao": "Você formou um vínculo místico com um enxame de espíritos naturais (insetos, pássaros, fadas ou flores) que luta ao seu lado.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Enxame Reunido",
+          "descricao": "Uma vez por turno ao acertar um ataque, o enxame concede um efeito: +1d6 Perfurante; empurrar o alvo 4,5 metros (Força nega); ou mover você 1,5 metro horizontalmente sem provocar Ataques de Oportunidade."
+        },
+        {
+          "nivel": 3,
+          "nome": "Magias do Guardião do Enxame",
+          "descricao": "Aprende Mãos Mágicas e prepara sempre Fogo das Fadas, Teia, Forma Gasosa, Olho Arcano e Praga de Insetos."
+        },
+        {
+          "nivel": 7,
+          "nome": "Maré Contorcente",
+          "descricao": "Com Ação Bônus (BP vezes/Descanso Longo), ganha deslocamento de voo de 3 metros (pairando) por 1 minuto."
+        },
+        {
+          "nivel": 11,
+          "nome": "Enxame Poderoso",
+          "descricao": "O dano extra sobe para 1d8, o empurrão pode derrubar o alvo Caído e mover você concede Meia Cobertura (+2 CA) até o início do seu próximo turno."
+        },
+        {
+          "nivel": 15,
+          "nome": "Dispersão do Enxame",
+          "descricao": "Ao sofrer dano, usa Reação (BP vezes/DL) para ganhar Resistência àquele dano e se teleportar até 9 metros em uma nuvem do enxame."
+        }
+      ]
+    },
+    {
+      "nome": "Guardião Oco",
+      "nome_en": "Hollow Warden",
+      "fonte": "ravenloft",
+      "descricao": "Caçadores que extraem poder de horrores antigos das profundezas da terra, assumindo aspectos monstruosos para rasgar monstros e sobreviver a qualquer ferimento.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Guardião Oco",
+          "descricao": "Sempre preparadas: Destruição Colérica, Crescer Espinhos, Medo, Malogro e Contágio."
+        },
+        {
+          "nivel": 3,
+          "nome": "Ira dos Antigos",
+          "descricao": "Ao ativar sua Marca do Caçador ou entrar em combate, manifesta traços monstruosos que aumentam sua CA, espalham a condição Amedrontado em inimigos próximos e fortalecem seus golpes corpo a corpo."
+        },
+        {
+          "nivel": 7,
+          "nome": "Força Faminta",
+          "descricao": "Você ganha bônus em salvaguardas de Constituição e recupera Pontos de Vida ao acertar ataques contra inimigos enquanto estiver Sangrando."
+        },
+        {
+          "nivel": 11,
+          "nome": "Podridão e Terror",
+          "descricao": "Seus ataques impõem terror persistente e punem inimigos que tentem fugir com Ataques de Oportunidade mais fáceis e letais."
+        },
+        {
+          "nivel": 15,
+          "nome": "Avatar das Profundezas",
+          "descricao": "Você abraça completamente sua transformação monstruosa, ganhando resistência sombria e regeneração implacável no calor da batalha."
         }
       ]
     }

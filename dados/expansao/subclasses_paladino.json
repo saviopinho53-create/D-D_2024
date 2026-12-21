@@ -84,6 +84,105 @@
           "descricao": "Com Ação Bônus (1/DL ou espaço de 5º), Visão Verdadeira 36 m, vantagem contra extraplanares e banimento ao acertar."
         }
       ]
+    },
+    {
+      "nome": "Juramento da Coroa",
+      "nome_en": "Oath of the Crown",
+      "fonte": "scag",
+      "descricao": "Paladinos juramentados a defender a civilização, a lei e seus aliados com sacrifício pessoal.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Juramento da Coroa",
+          "descricao": "Sempre preparadas: Comando, Duelo Compelido, Vínculo de Proteção, Zona da Verdade, Aura de Vitalidade, Guardiões Espirituais, Banimento, Defensor da Fé, Círculo de Poder e Missão."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Desafio do Campeão / Virar a Maré",
+          "descricao": "Desafio do Campeão: inimigos a 9 m falham em Sabedoria e não podem se afastar a mais de 9 m de você. Virar a Maré: Ação Bônus cura 1d6 + Carisma em aliados feridos (até metade dos PV) a 9 m."
+        },
+        {
+          "nivel": 7,
+          "nome": "Lealdade Divina",
+          "descricao": "Quando uma criatura a 1,5 metro sofre dano, você pode usar sua Reação para absorver magicamente esse dano no lugar dela."
+        },
+        {
+          "nivel": 15,
+          "nome": "Espírito Inflexível",
+          "descricao": "Você tem Vantagem em salvaguardas para evitar ficar Paralisado ou Atordoado."
+        },
+        {
+          "nivel": 20,
+          "nome": "Campeão Exaltado",
+          "descricao": "Com uma Ação por 1 hora: Resistência a Contundente, Perfurante e Cortante não mágicos, aliados a 9 m têm Vantagem em salvaguardas contra morte e Sabedoria."
+        }
+      ]
+    },
+    {
+      "nome": "Juramento do Quebrador de Juramentos",
+      "nome_en": "Oathbreaker",
+      "fonte": "dmg",
+      "descricao": "Paladinos que romperam seus votos sagrados para abraçar ambições sombrias e comandar mortos-vivos.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Quebrador de Juramentos",
+          "descricao": "Sempre preparadas: Repreensão Diabólica, Infligir Ferimentos, Coroa da Loucura, Escuridão, Animar Mortos, Rogar Maldição, Malogro, Confusão, Contágio e Dominar Pessoa."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Controlar Morto-Vivo / Aspecto Terrível",
+          "descricao": "Controlar Morto-Vivo: um morto-vivo a 9 m (ND menor que seu nível) falha em Sabedoria e obedece você por 24 h. Aspecto Terrível: inimigos a 9 m falham em Sabedoria e ficam Amedrontados por 1 minuto."
+        },
+        {
+          "nivel": 7,
+          "nome": "Aura de Ódio",
+          "descricao": "Você e quaisquer ínferos ou mortos-vivos a até 3 metros (9 m no nível 18) somam seu modificador de Carisma ao dano de ataques corpo a corpo com armas."
+        },
+        {
+          "nivel": 15,
+          "nome": "Resistência Sobrenatural",
+          "descricao": "Ganha Resistência a dano Contundente, Perfurante e Cortante de ataques não mágicos."
+        },
+        {
+          "nivel": 20,
+          "nome": "Senhor do Terror",
+          "descricao": "Com uma Ação por 1 minuto, emite aura sombria de 9 m: inimigos Amedrontados sofrem 4d10 Psíquico no início do turno e você pode fazer um ataque sombrio com Ação Bônus (3d10 + Carisma Necrótico)."
+        }
+      ]
+    },
+    {
+      "nome": "Juramento do Mar Aberto",
+      "nome_en": "Oath of the Open Sea",
+      "fonte": "taldorei",
+      "descricao": "Paladinos navegadores e defensores da liberdade absoluta que invocam névoas marítimas, marés furiosas e ventos indomáveis.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Juramento do Mar Aberto",
+          "descricao": "Sempre preparadas: Criar ou Destruir Água, Retirada Acelerada, Augúrio, Passo Nebuloso, Convocar Relâmpagos, Liberdade das Ondas, Controlar Água, Movimentação Livre, Comunhão com a Natureza e Liberdade dos Ventos."
+        },
+        {
+          "nivel": 3,
+          "nome": "Canalizar Divindade: Camada Marinha / Fúria das Marés",
+          "descricao": "Camada Marinha: cria nuvem de névoa de 6 m ao seu redor por 10 minutos (fortemente obscurecida para outros, levemente para você e aliados a 1,5 m). Fúria das Marés (Ação Bônus, 1 min): 1x/turno ao acertar com arma, empurra o alvo 3 m (se bater em obstáculo/criatura, sofre mod. Carisma de dano Contundente)."
+        },
+        {
+          "nivel": 7,
+          "nome": "Aura de Libertação",
+          "descricao": "Você e aliados a 3 metros (9 m no nível 18) não podem ser agarrados nem contidos, ignoram penalidades de combate subaquático e escapam automaticamente de agarrões/contenção não mágicos gastando 1,5 m de movimento."
+        },
+        {
+          "nivel": 15,
+          "nome": "Águas Tempestuosas",
+          "descricao": "Com Reação quando uma criatura entra ou sai do seu alcance, causa 1d12 de dano Contundente e força salvaguarda de Força ou o alvo fica Caído."
+        },
+        {
+          "nivel": 20,
+          "nome": "Espadachim Mítico",
+          "descricao": "Com uma Ação (1x/DL) por 1 minuto: Vantagem em Atletismo e escalada igual ao deslocamento; Vantagem em ataques corpo a corpo em duelos 1v1; Disparada ou Desengajar com Ação Bônus; Vantagem em testes e salvaguardas de Destreza contra efeitos visíveis."
+        }
+      ]
     }
   ]
 }

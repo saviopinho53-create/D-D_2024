@@ -47,8 +47,8 @@
     },
     {
       "id": "ravenloft",
-      "nome": "Ravenloft: Horrors Within (adaptado 5.5e)",
-      "sigla": "VRGR"
+      "nome": "Ravenloft: The Horrors Within (5.5e)",
+      "sigla": "RTHW 24"
     },
     {
       "id": "monstros",
@@ -64,6 +64,21 @@
       "id": "scag",
       "nome": "Costa da Espada: Guia para Aventureiros (adaptado 5.5e)",
       "sigla": "SCAG"
+    },
+    {
+      "id": "phb14",
+      "nome": "Livro do Jogador 2014 (adaptado 5.5e)",
+      "sigla": "PHB 14"
+    },
+    {
+      "id": "dmg",
+      "nome": "Guia do Mestre (adaptado 5.5e)",
+      "sigla": "DMG"
+    },
+    {
+      "id": "taldorei",
+      "nome": "Tal'Dorei Campaign Setting Reborn (adaptado 5.5e)",
+      "sigla": "TDCSR"
     }
   ]
 }

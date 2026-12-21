@@ -84,6 +84,166 @@
           "descricao": "Ao usar Deflexão Arcana, até 3 inimigos a 18 m sofrem metade do seu nível de Mago em dano de Energia."
         }
       ]
+    },
+    {
+      "nome": "Magia de Graviturgia",
+      "nome_en": "Graviturgy Magic",
+      "fonte": "wildemount",
+      "descricao": "Estudiosos da dunamancia gravitacional que aumentam ou reduzem o peso e puxam inimigos pelo campo de batalha.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Ajustar Densidade",
+          "descricao": "Com uma Ação (Concentração, até 1 minuto), dobra ou reduz pela metade o peso de uma criatura ou objeto a 9 metros: metade do peso (+3 m deslocamento, salto dobrado, Desvantagem em Força) ou dobro do peso (-3 m deslocamento, Vantagem em Força)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Poço Gravitacional",
+          "descricao": "Sempre que conjurar uma magia em uma criatura e ela acertar ou falhar na salvaguarda, pode movê-la 1,5 metro para um espaço desocupado à sua escolha."
+        },
+        {
+          "nivel": 10,
+          "nome": "Atração Violenta",
+          "descricao": "Quando um aliado a 18 m acerta um ataque com arma, usa Reação para somar +1d10 de dano de Energia (ou ao cair, causar +2d10 de dano de queda). Usos = mod. Inteligência/DL."
+        },
+        {
+          "nivel": 14,
+          "nome": "Horizonte de Eventos",
+          "descricao": "Com uma Ação (1x/Descanso Longo ou espaço de 3º+ círculo), emite campo gravitacional de 9 m por 1 minuto: inimigos na área fazem salvaguarda de Força ou sofrem 2d10 Energia e têm deslocamento 0."
+        }
+      ]
+    },
+    {
+      "nome": "Conjurador",
+      "nome_en": "Conjurer",
+      "fonte": "arcana-unleashed",
+      "descricao": "Mestres em invocação, criação de objetos e teleporte tático, capazes de reposicionar aliados e sustentar invocações em meio ao caos da batalha.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Versado em Conjuração",
+          "descricao": "Adiciona gratuitamente duas magias de Conjuração ao grimório (e mais uma sempre que desbloquear um novo círculo)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Transposição Benigna",
+          "descricao": "Teleporta-se pelo campo de batalha ou troca de posição com um aliado voluntário, recarregando ao conjurar magias de Conjuração."
+        },
+        {
+          "nivel": 6,
+          "nome": "Conjuração Focada",
+          "descricao": "Sofrer dano não faz você perder a Concentração em magias da escola de Conjuração."
+        },
+        {
+          "nivel": 10,
+          "nome": "Invocações Duráveis",
+          "descricao": "Criaturas que você invocar ou criar com magias de Conjuração entram em combate fortalecidas com Pontos de Vida temporários extras."
+        },
+        {
+          "nivel": 14,
+          "nome": "Mestre da Conjuração",
+          "descricao": "Seus teleportes e invocações atingem máxima eficiência tática, permitindo puxar inimigos e reposicionar aliados com maestria."
+        }
+      ]
+    },
+    {
+      "nome": "Encantador",
+      "nome_en": "Enchanter",
+      "fonte": "arcana-unleashed",
+      "descricao": "Arcanistas especializados em charme, persuasão mágica e controle mental, virando inimigos uns contra os outros.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Versado em Encantamento",
+          "descricao": "Adiciona gratuitamente duas magias de Encantamento ao grimório (e mais uma a cada novo círculo desbloqueado)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Orador Encantador",
+          "descricao": "Você adiciona seu modificador de Inteligência aos seus testes de Carisma e domina técnicas para enfeitiçar e distrair alvos próximos."
+        },
+        {
+          "nivel": 6,
+          "nome": "Charme Instintivo",
+          "descricao": "Quando uma criatura ataca você, usa Reação para desviar a mente dela e forçá-la a atacar outro alvo ao alcance."
+        },
+        {
+          "nivel": 10,
+          "nome": "Encantamento Dividido",
+          "descricao": "Quando conjura uma magia de Encantamento de alvo único, pode dividir a magia para afetar uma segunda criatura no alcance."
+        },
+        {
+          "nivel": 14,
+          "nome": "Alterar Memórias",
+          "descricao": "Criaturas enfeitiçadas por suas magias não percebem a manipulação e você pode apagar memórias recentes delas."
+        }
+      ]
+    },
+    {
+      "nome": "Transmutador",
+      "nome_en": "Transmuter",
+      "fonte": "arcana-unleashed",
+      "descricao": "Mestres da metamorfose e da alquimia arcana que moldam matéria, forjam a Pedra do Transmutador e transformam a si mesmos e aos inimigos.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Versado em Transmutação",
+          "descricao": "Adiciona gratuitamente duas magias de Transmutação ao grimório (e mais uma a cada novo círculo desbloqueado)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Alquimia Menor",
+          "descricao": "Altera temporariamente a composição física de materiais não mágicos (madeira, pedra, ferro, cobre ou prata)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Pedra do Transmutador",
+          "descricao": "Cria uma pedra mágica portátil que concede Visão no Escuro, bônus de deslocamento, proficiência em salvaguardas de Constituição ou Resistência elemental."
+        },
+        {
+          "nivel": 10,
+          "nome": "Metamorfo",
+          "descricao": "Mantém Polimorfia sempre preparada e pode se transformar em feras sem gastar espaço de magia."
+        },
+        {
+          "nivel": 14,
+          "nome": "Mestre Transmutador",
+          "descricao": "Pode consumir sua Pedra do Transmutador para remodelar objetos em grande escala, curar completamente aliados, restaurar juventude ou reviver os mortos."
+        }
+      ]
+    },
+    {
+      "nome": "Magia de Sangue",
+      "nome_en": "Blood Magic",
+      "fonte": "taldorei",
+      "descricao": "Magos hemocromantes que canalizam a própria vitalidade para potencializar danos, ignorar componentes custosos e devolver ferimentos aos agressores.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Canalização Sanguínea",
+          "descricao": "Enquanto estiver abaixo dos seus PV máximos, seu próprio corpo serve como foco arcano. Ao conjurar magia de Mago com componente material custoso, pode substituí-lo sofrendo 1d10 de dano Necrótico para cada 50 PO de custo (mínimo 1d10, não reduzível)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Explosão Sanguínea",
+          "descricao": "Ao rolar dano de uma magia de 1º+ círculo, pode sofrer dano Necrótico igual ao círculo da magia (não reduzível) para rerrolar até seu modificador de Inteligência em dados de dano."
+        },
+        {
+          "nivel": 6,
+          "nome": "Vínculo de Sofrimento Mútuo",
+          "descricao": "Quando uma criatura visível acertar um ataque em você (exceto construtos/mortos-vivos), usa Reação para fazer o atacante sofrer dano Necrótico igual ao dano que você recebeu (1x/Descanso Curto ou Longo; 2x no nível 14)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Glifo da Hemorragia",
+          "descricao": "Ao causar dano com magia a uma criatura (não construto/morto-vivo, 1x/DC ou DL), amaldiçoa o alvo por 1 minuto: sempre que ele for atingido por um ataque, sofre +1d6 de dano Necrótico extra (salvaguarda de Constituição no fim do turno encerra)."
+        },
+        {
+          "nivel": 14,
+          "nome": "Mais Espesso que Água",
+          "descricao": "Sempre que uma magia ou efeito mágico restaurar seus PV, você recupera PV extras iguais ao seu Bônus de Proficiência. Enquanto mantiver Concentração em uma magia, ganha Resistência a dano Contundente, Perfurante e Cortante de ataques não mágicos."
+        }
+      ]
     }
   ]
 }

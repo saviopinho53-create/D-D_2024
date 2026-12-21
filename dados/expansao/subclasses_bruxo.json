@@ -89,6 +89,72 @@
           "descricao": "Com Ação (1/Descanso Longo), projeta seu espírito incorpóreo com voo e resistência a danos físicos."
         }
       ]
+    },
+    {
+      "nome": "O Imortal",
+      "nome_en": "The Undying",
+      "fonte": "scag",
+      "descricao": "Você firmou pacto com um ser que derrotou a própria morte — um lich antigo, vampiro ancestral ou entidade imortal.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Lista de Magias Expandida",
+          "descricao": "Adiciona Vitalidade Vazia, Raio Nauseante, Cegueira/Surdez, Silêncio, Simular Morte, Falar com Mortos, Aura de Vida, Proteção Contra a Morte, Contágio e Lendas e Histórias."
+        },
+        {
+          "nivel": 3,
+          "nome": "Entre os Mortos",
+          "descricao": "Aprende Acudir os Moribundos, tem Vantagem em salvaguardas contra doenças e mortos-vivos precisam passar em salvaguarda de Sabedoria para mirar você diretamente."
+        },
+        {
+          "nivel": 6,
+          "nome": "Desafiar a Morte",
+          "descricao": "Recupera 1d8 + modificador de Constituição em PV quando passa em uma salvaguarda contra a morte ou estabiliza alguém com Acudir os Moribundos (1x/Descanso Longo)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Natureza Imortal",
+          "descricao": "Você não precisa mais respirar, comer, beber ou dormir, e envelhece 10 vezes mais devagar."
+        },
+        {
+          "nivel": 14,
+          "nome": "Vida Indestrutível",
+          "descricao": "Com Ação Bônus (1x/Descanso Curto ou Longo), recupera 1d8 + nível de Bruxo em PV e pode recolocar membros decepados."
+        }
+      ]
+    },
+    {
+      "nome": "Patrono Vestígio",
+      "nome_en": "Vestige Patron",
+      "fonte": "arcana-unleashed",
+      "descricao": "Seu pacto foi firmado com o eco remanescente de uma divindade esquecida ou moribunda, concedendo magias divinas, auras protetoras e manifestações espectrais.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Magias do Vestígio",
+          "descricao": "Você sempre tem preparadas magias temáticas de domínio divino e invocação concedidas pelo vestígio do seu patrono."
+        },
+        {
+          "nivel": 3,
+          "nome": "Eco da Divindade",
+          "descricao": "Você canaliza fragmentos do poder divino remanescente do seu patrono para proteger aliados, fortalecer invocações e sustentar companheiros à beira da morte."
+        },
+        {
+          "nivel": 6,
+          "nome": "Aura do Vestígio",
+          "descricao": "Você projeta uma aura sagrada/espectral ao seu redor que protege aliados contra efeitos nocivos e potencializa suas criaturas invocadas."
+        },
+        {
+          "nivel": 10,
+          "nome": "Égide do Esquecido",
+          "descricao": "Você pode recorrer ao poder do seu patrono para evitar a morte de aliados e conceder escudos protetores no momento crítico."
+        },
+        {
+          "nivel": 14,
+          "nome": "Forma do Vestígio",
+          "descricao": "Você assume temporariamente a forma gloriosa e assombrosa de uma entidade invocada do seu patrono, canalizando todo o poder remanescente da divindade."
+        }
+      ]
     }
   ]
 }

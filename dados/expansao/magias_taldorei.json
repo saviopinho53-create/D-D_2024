@@ -1,0 +1,39 @@
+{
+  "fonte": "taldorei",
+  "magias": [
+    {
+      "nome": "Liberdade das Ondas",
+      "circulo": 3,
+      "escola": "Conjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "36 metros",
+      "componentes": "V, S, M (um fio de cabelo molhado)",
+      "duracao": "Instantânea",
+      "descricao": "Você conjura um dilúvio de água do mar em um cilindro de 4,5 metros de raio e 3 metros de altura no alcance. Cada criatura na área faz salvaguarda de Força; em uma falha, sofre 2d8 de dano Contundente e fica Caída (você pode escolher um número de criaturas igual ao seu modificador de conjuração para passar automaticamente). Se você estiver dentro da área da magia, pode desaparecer nas águas como parte da mesma ação e se teleportar para qualquer espaço desocupado visível dentro da área.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Guardião",
+        "Paladino"
+      ],
+      "fonte": "taldorei"
+    },
+    {
+      "nome": "Liberdade dos Ventos",
+      "circulo": 5,
+      "escola": "Abjuração",
+      "tempo_conjuracao": "Ação",
+      "alcance": "Pessoal",
+      "componentes": "V, S, M (um retalho de lona de vela)",
+      "duracao": "Concentração, até 10 minutos",
+      "descricao": "Ventos envolvem seu corpo: você ganha deslocamento de voo de 18 metros e Vantagem em testes para evitar ser agarrado e em salvaguardas contra ficar Contido ou Paralisado. Quando você for alvo de um ataque ou magia durante a duração, pode usar sua Reação para se teleportar até 18 metros para um espaço desocupado visível; se isso tirar você do alcance do ataque ou magia, você não é afetado e a magia termina ao reaparecer.",
+      "classes": [
+        "Druida",
+        "Feiticeiro",
+        "Guardião",
+        "Paladino"
+      ],
+      "fonte": "taldorei"
+    }
+  ]
+}

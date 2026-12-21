@@ -99,6 +99,110 @@
           "descricao": "Ao cair a 0 PV (1/DL), interrompe o turno atual e realiza um turno extra imediatamente."
         }
       ]
+    },
+    {
+      "nome": "Arqueiro Arcano",
+      "nome_en": "Arcane Archer",
+      "fonte": "arcana-unleashed",
+      "descricao": "Mestres de armas à distância (arcos, bestas e armas de fogo) que imbuem seus disparos com efeitos arcanos devastadores e mobilidade mágica.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Tradição do Arqueiro Arcano",
+          "descricao": "Proficiência em Arcanismo e Natureza, além de aprender Arte Druídica ou Prestidigitação Arcana."
+        },
+        {
+          "nivel": 3,
+          "nome": "Tiro Arcano",
+          "descricao": "Ao acertar com qualquer arma à distância, imbuí o disparo com um efeito mágico especial (Flecha Banidora, Explosiva, Sombria, Agarradora, Perfurante, Teleguiada, etc.). Recupera usos em Descanso Curto ou Longo e escala com o nível."
+        },
+        {
+          "nivel": 7,
+          "nome": "Tiro Curvo e Munição Mágica",
+          "descricao": "Ao errar um ataque à distância, usa Ação Bônus para redirecionar o disparo a outro alvo. Também pode infundir munições com magia utilitária para escapar, destrancar fechaduras não mágicas ou escalar obstáculos."
+        },
+        {
+          "nivel": 10,
+          "nome": "Tiro Sempre Pronto",
+          "descricao": "Sempre que rolar Iniciativa sem usos restantes de Tiro Arcano, você recupera um uso imediatamente."
+        },
+        {
+          "nivel": 15,
+          "nome": "Salto Indomável",
+          "descricao": "Sempre que usar Indomável e obtiver sucesso na salvaguarda, pode se teleportar até 18 metros para um espaço desocupado visível."
+        },
+        {
+          "nivel": 18,
+          "nome": "Contra-Disparo Arcano",
+          "descricao": "Quando um inimigo erra um ataque contra você, você pode reposicionar-se num piscar de olhos e disparar um ataque à distância de Reação."
+        }
+      ]
+    },
+    {
+      "nome": "Cavaleiro",
+      "nome_en": "Cavalier",
+      "fonte": "xanathar",
+      "descricao": "Defensores nobres e guardas de linha de frente especializados em combate montado e proteção de aliados.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Nascido na Sela",
+          "descricao": "Vantagem contra cair da montaria, cai de pé até 3 m e montar/desmontar custa apenas 1,5 metro de deslocamento."
+        },
+        {
+          "nivel": 3,
+          "nome": "Marca Inabalável",
+          "descricao": "Ao acertar corpo a corpo, marca o inimigo até o fim do seu próximo turno: ele tem Desvantagem em ataques contra outros aliados a 1,5 m de você. Se ele causar dano a outro, você faz um ataque bônus com Vantagem e +metade do nível em dano (usos = mod. Força/DL)."
+        },
+        {
+          "nivel": 7,
+          "nome": "Manobra Protetora",
+          "descricao": "Com Reação (usos = mod. Constituição/DL), soma 1d8 à CA de você ou aliado a 1,5 m; se o ataque ainda acertar, o alvo ganha Resistência ao dano."
+        },
+        {
+          "nivel": 10,
+          "nome": "Manter a Linha",
+          "descricao": "Criaturas provocam Ataque de Oportunidade ao se mover 1,5 m dentro do seu alcance, e acertar reduz o deslocamento delas a 0."
+        },
+        {
+          "nivel": 15,
+          "nome": "Investida Feroz",
+          "descricao": "Ao mover 3 metros em linha reta antes de acertar, o alvo faz salvaguarda de Força ou fica Caído."
+        },
+        {
+          "nivel": 18,
+          "nome": "Defensor Vigilante",
+          "descricao": "Você ganha uma Reação especial em todo turno de combate exclusivamente para fazer Ataques de Oportunidade."
+        }
+      ]
+    },
+    {
+      "nome": "Cavaleiro do Dragão Púrpura",
+      "nome_en": "Banneret / Purple Dragon Knight",
+      "fonte": "scag",
+      "descricao": "Comandantes inspiradores que compartilham seus próprios recursos de Guerreiro com os aliados no campo de batalha.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Grito de Guerra",
+          "descricao": "Quando usa Retomar o Fôlego, até 3 aliados a 18 metros que possam ver ou ouvir você recuperam PV iguais ao seu nível de Guerreiro."
+        },
+        {
+          "nivel": 7,
+          "nome": "Enviado Real",
+          "descricao": "Ganha proficiência em Persuasão (ou outra perícia) e dobra seu Bônus de Proficiência em testes de Persuasão."
+        },
+        {
+          "nivel": 10,
+          "nome": "Surto Inspirador",
+          "descricao": "Quando usa Surto de Ação, um aliado a 18 metros pode usar a Reação dele para fazer um ataque com arma (dois aliados no nível 18)."
+        },
+        {
+          "nivel": 15,
+          "nome": "Bastião",
+          "descricao": "Quando usa Indomável para rerrolar uma salvaguarda de Int, Sab ou Car, um aliado a 18 metros que também falhou no mesmo efeito pode rerrolar com a Reação dele."
+        }
+      ]
     }
   ]
 }

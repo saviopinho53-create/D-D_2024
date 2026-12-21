@@ -228,7 +228,8 @@ const MAGIAS_DE_LIVRO = [
   'expansao/magias_xanathar.json',
   'expansao/magias_fizban.json',
   'expansao/magias_strixhaven.json',
-  'expansao/magias_wildemount.json'
+  'expansao/magias_wildemount.json',
+  'expansao/magias_taldorei.json'
 ];
 
 /** Fonte (livro de origem) das magias de expansão já carregadas, por nome. */

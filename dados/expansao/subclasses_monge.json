@@ -84,6 +84,151 @@
           "descricao": "1/turno ao errar um ataque com arma de Monge, pode rerrolar a jogada."
         }
       ]
+    },
+    {
+      "nome": "Caminho do Mestre Bêbado",
+      "nome_en": "Way of the Drunken Master",
+      "fonte": "xanathar",
+      "descricao": "Artistas marciais que fingem passos cambaleantes e imprevisíveis para confundir inimigos e desviar golpes.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Técnica do Bêbado",
+          "descricao": "Proficiência em Atuação e Suprimentos de Cervejeiro. Sempre que usar Rajada de Golpes, ganha os benefícios da ação Desengajar e +3 metros de deslocamento até o fim do turno."
+        },
+        {
+          "nivel": 6,
+          "nome": "Oscilação Embriagada",
+          "descricao": "Levantar-se de Caído custa apenas 1,5 metro. Quando um inimigo erra um ataque corpo a corpo contra você, gasta 1 Ponto de Foco e usa Reação para redirecionar o ataque para outra criatura a 1,5 m."
+        },
+        {
+          "nivel": 11,
+          "nome": "Sorte do Bêbado",
+          "descricao": "Ao ter Desvantagem em um teste, ataque ou salvaguarda, gasta 2 Pontos de Foco para cancelar a Desvantagem."
+        },
+        {
+          "nivel": 17,
+          "nome": "Frenesi Intoxicado",
+          "descricao": "Ao usar Rajada de Golpes, pode fazer até 3 ataques extras (5 ataques bônus no total) desde que cada ataque atinja uma criatura diferente."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho da Alma Solar",
+      "nome_en": "Way of the Sun Soul",
+      "fonte": "xanathar",
+      "descricao": "Monges que transformam sua energia interior em rajadas e explosões de luz radiante pura.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Raio Solar Radiante",
+          "descricao": "Ganha um ataque mágico à distância especial (9 m) que usa Destreza e causa seu dado de Artes Marciais em dano Radiante; pode gastar 1 Ponto de Foco com Ação Bônus para disparar 2 raios extras."
+        },
+        {
+          "nivel": 6,
+          "nome": "Golpe de Arco Abrasador",
+          "descricao": "Logo após a ação Atacar, gasta 2 Pontos de Foco com Ação Bônus para conjurar Mãos Flamejantes (pode gastar pontos extras para aumentar o círculo)."
+        },
+        {
+          "nivel": 11,
+          "nome": "Explosão Solar Abrasadora",
+          "descricao": "Com uma Ação, lança uma esfera radiante até 45 metros (6 m de raio): 2d6 Radiante (Constituição nega); pode gastar até 3 Pontos de Foco para somar +2d6 por ponto (máx. 8d6)."
+        },
+        {
+          "nivel": 17,
+          "nome": "Escudo Solar",
+          "descricao": "Emite luz plena em 9 m; quando atingido corpo a corpo, usa Reação para causar 5 + modificador de Sabedoria em dano Radiante ao atacante."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho da Morte Longa",
+      "nome_en": "Way of the Long Death",
+      "fonte": "scag",
+      "descricao": "Estudiosos implacáveis da mortalidade que drenam vitalidade dos caídos e se recusam a morrer.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Toque da Morte",
+          "descricao": "Sempre que reduzir uma criatura a 1,5 metro a 0 PV, ganha Pontos de Vida temporários iguais ao seu modificador de Sabedoria + nível de Monge."
+        },
+        {
+          "nivel": 6,
+          "nome": "Hora da Colheita",
+          "descricao": "Com uma Ação, criaturas à escolha a 9 metros que vejam você fazem salvaguarda de Sabedoria ou ficam Amedrontadas até o fim do seu próximo turno."
+        },
+        {
+          "nivel": 11,
+          "nome": "Maestria da Morte",
+          "descricao": "Quando for reduzido a 0 PV, pode gastar 1 Ponto de Foco para cair para 1 PV em vez de 0."
+        },
+        {
+          "nivel": 17,
+          "nome": "Toque da Morte Longa",
+          "descricao": "Com uma Ação, gasta de 1 a 10 Pontos de Foco contra uma criatura a 1,5 m: salvaguarda de Constituição ou sofre 2d10 de dano Necrótico por ponto gasto (metade em sucesso)."
+        }
+      ]
+    },
+    {
+      "nome": "Combatente das Artes Místicas",
+      "nome_en": "Warrior of the Mystic Arts",
+      "fonte": "arcana-unleashed",
+      "descricao": "Monges que entrelaçam foco marcial e magia arcana, convertendo Pontos de Foco em espaços de magia e tecendo truques diretamente em seus golpes.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Conjuração Mística",
+          "descricao": "Você aprende truques e magias da lista de Mago (Sabedoria como atributo de conjuração), ganhando espaços de magia de conjurador 1/3 (até 4º círculo no nível 19)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Foco Místico",
+          "descricao": "Você pode converter Pontos de Foco em espaços de magia e vice-versa, garantindo flexibilidade constante entre artes marciais e conjuração."
+        },
+        {
+          "nivel": 6,
+          "nome": "Estilo de Luta Místico",
+          "descricao": "Ao usar a ação Atacar, você pode substituir um dos seus ataques por um truque ou magia de conjuração rápida, tecendo magia diretamente nos seus golpes corpo a corpo."
+        },
+        {
+          "nivel": 11,
+          "nome": "Fluxo Arcano Aprimorado",
+          "descricao": "Suas magias e ataques desarmados se potencializam mutuamente, concedendo mobilidade e defesa arcana ao gastar Pontos de Foco ou espaços de magia."
+        },
+        {
+          "nivel": 17,
+          "nome": "Mestre das Artes Místicas",
+          "descricao": "Você atinge o ápice da fusão entre disciplina marcial e Trama Arcana, podendo encadear magias poderosas junto com sua Rajada de Golpes."
+        }
+      ]
+    },
+    {
+      "nome": "Caminho da Alma de Cobalto",
+      "nome_en": "Way of the Cobalt Soul",
+      "fonte": "taldorei",
+      "descricao": "Monges eruditos e expositores da verdade que golpeiam pontos de pressão para ler fraquezas inimigas e arrancar confissões.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Extrair Aspectos",
+          "descricao": "Ao acertar um inimigo com Rajada de Golpes, você o analisa até seu próximo Descanso Curto/Longo: descobre todas as vulnerabilidades, resistências e imunidades dele, e sempre que ele errar um ataque contra você, pode usar sua Reação para fazer um ataque desarmado contra ele."
+        },
+        {
+          "nivel": 6,
+          "nome": "Extorquir a Verdade e Erudição Mística",
+          "descricao": "Extorquir a Verdade: ao acertar desarmado, gasta 1 Ponto de Foco (Carisma nega) para impedir o alvo de mentir deliberadamente por 10 minutos e dar Vantagem em testes de Carisma contra ele. Erudição Mística: aprende 1 idioma e proficiência (ou Especialização) em Arcanismo, História, Investigação, Natureza ou Religião (repete nos níveis 11 e 17)."
+        },
+        {
+          "nivel": 11,
+          "nome": "Mente de Mercúrio",
+          "descricao": "Uma vez por turno, se já tiver usado sua Reação, pode gastar 1 Ponto de Foco para realizar uma Reação adicional (máximo uma por gatilho)."
+        },
+        {
+          "nivel": 17,
+          "nome": "Barragem Debilitante",
+          "descricao": "Ao acertar um ataque desarmado, gasta 3 Pontos de Foco para impor Vulnerabilidade a um tipo de dano à escolha por 1 minuto (ou suprimir Resistência àquele dano; sem efeito contra Imunidade)."
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "total": 32,
+  "total": 37,
   "antecedentes": [
     {
       "nome": "Acólito",
@@ -769,6 +769,132 @@
       "equipamento": "*Escolha A ou B:* (A) Kit de Envenenamento, Roupas Comuns Escuras, Capuz, 15 PO; ou (B) 50 PO",
       "descricao": "Treinado em segredo como agente de operações ocultas, você executa missões de infiltração, espionagem e eliminação de ameaças políticas sem deixar rastros.",
       "fonte": "wildemount"
+    },
+    {
+      "nome": "Ashari",
+      "valores_atributo": "Constituição, Sabedoria, Carisma",
+      "talento": "Iniciado em Magia (Druida) (veja o capítulo 5)",
+      "pericias": "Natureza, Sobrevivência",
+      "ferramentas": "Kit de Herbalismo",
+      "idiomas_obrigatorios": [
+        "Comum",
+        "Primordial"
+      ],
+      "idiomas_adicionais": 1,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Roupas de Viajante, Cajado entalhado com símbolos da tribo, Kit de Herbalismo, 10 PO; ou (B) 50 PO",
+      "descricao": "Membro de uma das quatro ordens elementais dos Ashari (Pyrah, Vesrah, Terrah ou Zephrah), criado para vigiar fendas planares e proteger o equilíbrio elemental de Exandria.",
+      "fonte": "taldorei"
+    },
+    {
+      "nome": "Membro da Garra",
+      "valores_atributo": "Destreza, Inteligência, Carisma",
+      "talento": "Sortudo (veja o capítulo 5)",
+      "pericias": "Enganação, Furtividade",
+      "ferramentas": "Ferramentas de Ladrão",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Roupas Comuns discretas, Ferramentas de Ladrão, 10 PO; ou (B) 50 PO",
+      "descricao": "Operativo marcado pelo sindicato secreto da Garra (ou variante Operativo da Miríade), especialista em espionagem, contrabando e favores perigosos no submundo de Tal'Dorei.",
+      "fonte": "taldorei"
+    },
+    {
+      "nome": "Estudioso do Liceu",
+      "valores_atributo": "Inteligência, Sabedoria, Carisma",
+      "talento": "Iniciado em Magia (Mago) (veja o capítulo 5)",
+      "pericias": "Arcanismo, História",
+      "ferramentas": "Suprimentos de Calígrafo",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Roupas Finas, Uniforme do Liceu, Suprimentos de Calígrafo, 10 PO; ou (B) 50 PO",
+      "descricao": "Aluno ou graduado do prestigioso Liceu de Alabastro de Emon, com acesso a arquivos acadêmicos e descontos em serviços arcanos universitários.",
+      "fonte": "taldorei"
+    },
+    {
+      "nome": "Cultista Reformado",
+      "valores_atributo": "Constituição, Sabedoria, Carisma",
+      "talento": "Vigoroso (veja o capítulo 5)",
+      "pericias": "Enganação, Religião",
+      "ferramentas": "Kit de Disfarce",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Vestes e símbolo antigo do culto, Roupas Comuns, Kit de Disfarce, 15 PO; ou (B) 50 PO",
+      "descricao": "Você escapou das garras de um culto dedicado aos Deuses Traidores, carregando conhecimentos proibidos sobre seus antigos mestres enquanto foge de sua vingança.",
+      "fonte": "taldorei"
+    },
+    {
+      "nome": "Corpo de Fuzileiros de Whitestone",
+      "valores_atributo": "Força, Destreza, Sabedoria",
+      "talento": "Alerta (veja o capítulo 5)",
+      "pericias": "Atletismo, Percepção",
+      "ferramentas": "Ferramentas de Funileiro",
+      "idiomas_obrigatorios": [
+        "Comum"
+      ],
+      "idiomas_adicionais": 2,
+      "idiomas_opcoes": [
+        "Língua de Sinais Comum",
+        "Dracônico",
+        "Anão",
+        "Élfico",
+        "Gigante",
+        "Gnômico",
+        "Goblin",
+        "Pequenino",
+        "Orc"
+      ],
+      "equipamento": "*Escolha A ou B:* (A) Mosquete ou Pistola (proficiência em Armas de Fogo), Roupas Comuns, Ferramentas de Funileiro, 10 PO; ou (B) 50 PO",
+      "descricao": "Treinado na guarda de elite da cidade-estado de Whitestone para empunhar e proteger os segredos das armas de fogo criadas pela família de Rolo.",
+      "fonte": "taldorei"
     }
   ]
 }

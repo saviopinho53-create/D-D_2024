@@ -122,6 +122,95 @@
           "descricao": "Ao usar Escudo Espiritual, o atacante sofre dano de Energia igual ao dano reduzido."
         }
       ]
+    },
+    {
+      "nome": "Trilha do Arauto da Tempestade",
+      "nome_en": "Path of the Storm Herald",
+      "fonte": "xanathar",
+      "descricao": "Você canaliza a fúria primordial do deserto, do mar ou da tundra em uma aura elemental ao entrar em Fúria.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Aura da Tempestade",
+          "descricao": "Enquanto estiver em Fúria, emana uma aura de 3 metros. Escolha Deserto (2 de Fogo em todas as criaturas na aura; escala até 6), Mar (1d6 Elétrico em um alvo, Destreza metade; escala até 4d6) ou Tundra (2 PV temporários para aliados na aura; escala até 6). Ativada ao entrar em Fúria e com Ação Bônus."
+        },
+        {
+          "nivel": 6,
+          "nome": "Alma da Tempestade",
+          "descricao": "Ganha resistência elemental e benefício utilitário conforme o ambiente escolhido (Fogo/ignorar calor; Elétrico/respirar na água e natação 9 m; Frio/ignorar frio e congelar água)."
+        },
+        {
+          "nivel": 10,
+          "nome": "Tempestade Protetora",
+          "descricao": "Aliados dentro da sua Aura da Tempestade recebem a mesma resistência elemental da sua Alma da Tempestade."
+        },
+        {
+          "nivel": 14,
+          "nome": "Tempestade Furiosa",
+          "descricao": "Sua aura ganha efeito extra: Deserto (Reação causa metade do nível de Bárbaro em Fogo a quem acertar você), Mar (alvo que falhar na salvaguarda fica Caído) ou Tundra (um inimigo na aura faz salvaguarda de Força ou tem deslocamento 0 até o próximo turno)."
+        }
+      ]
+    },
+    {
+      "nome": "Trilha do Furioso de Batalha",
+      "nome_en": "Path of the Battlerager",
+      "fonte": "scag",
+      "descricao": "Guerreiros implacáveis que lutam revestidos de armadura com espinhos, usando o próprio corpo como arma em combate corpo a corpo.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Armadura de Furioso de Batalha",
+          "descricao": "Enquanto estiver em Fúria usando armadura com espinhos, pode usar Ação Bônus para fazer um ataque corpo a corpo com os espinhos (1d4 + Força Perfurante). Ao agarrar uma criatura, causa 3 de dano Perfurante."
+        },
+        {
+          "nivel": 6,
+          "nome": "Abandono Imprudente",
+          "descricao": "Ao usar Ataque Descuidado durante a Fúria, ganha Pontos de Vida temporários iguais ao seu modificador de Constituição."
+        },
+        {
+          "nivel": 10,
+          "nome": "Investida do Furioso",
+          "descricao": "Pode usar a ação Disparada com Ação Bônus enquanto estiver em Fúria."
+        },
+        {
+          "nivel": 14,
+          "nome": "Retribuição com Espinhos",
+          "descricao": "Em Fúria e usando armadura com espinhos, sempre que uma criatura a 1,5 metro acertar um ataque corpo a corpo em você, ela sofre 3 de dano Perfurante."
+        }
+      ]
+    },
+    {
+      "nome": "Trilha do Juggernaut",
+      "nome_en": "Path of the Juggernaut",
+      "fonte": "taldorei",
+      "descricao": "Bárbaros inabaláveis que arremessam inimigos pelo campo de batalha e se tornam uma força imparável durante a Fúria.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Golpes Trovejantes",
+          "descricao": "Em Fúria, ao acertar um ataque corpo a corpo, você pode empurrar o alvo até 1,5 metro (3 metros no nível 10) na direção escolhida (criaturas Enormes ou maiores fazem salvaguarda de Força contra CD 8 + BP + Força para resistir)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Espírito da Montanha",
+          "descricao": "Enquanto estiver em Fúria, você não pode ser derrubado Caído nem movido pelo solo contra sua vontade."
+        },
+        {
+          "nivel": 6,
+          "nome": "Poder Demolidor e Postura Resoluta",
+          "descricao": "Seus ataques corpo a corpo causam +1d8 de dano contra Construtos e dano dobrado contra objetos e estruturas. No início do turno, pode assumir Postura Resoluta até seu próximo turno: não pode ser agarrado, ataques contra você têm Desvantagem e seus ataques com arma têm Desvantagem."
+        },
+        {
+          "nivel": 10,
+          "nome": "Golpe Furacão",
+          "descricao": "Com Reação ao empurrar um inimigo ao menos 1,5 metro, pode saltar para um espaço adjacente a ele (sem custo de movimento nem Ataque de Oportunidade) e forçá-lo a passar em salvaguarda de Força ou ficar Caído. Além disso, se empurrar um inimigo para a 1,5 metro de um aliado, esse aliado pode usar a Reação para atacá-lo."
+        },
+        {
+          "nivel": 14,
+          "nome": "Imparável",
+          "descricao": "Enquanto estiver em Fúria, seu deslocamento não pode ser reduzido e você é imune às condições Amedrontado, Paralisado, Caído e Atordoado (pode entrar em Fúria com Ação Bônus mesmo sob essas condições)."
+        }
+      ]
     }
   ]
 }

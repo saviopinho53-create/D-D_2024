@@ -89,6 +89,95 @@
           "descricao": "Pode usar 1d6 em vez de gastar um dado de Inspiração de Bardo nos Floreios."
         }
       ]
+    },
+    {
+      "nome": "Colégio dos Sussurros",
+      "nome_en": "College of Whispers",
+      "fonte": "xanathar",
+      "descricao": "Espiões e manipuladores que usam segredos, medo e disfarces sombrios para derrubar inimigos por dentro.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Lâminas Psíquicas",
+          "descricao": "Quando acerta um ataque com arma, pode gastar 1 uso de Inspiração de Bardo para causar 2d6 de dano Psíquico extra (3d6 no nível 5, 5d6 no 10, 8d6 no 15)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Palavras de Terror",
+          "descricao": "Conversando 1 minuto com um humanoide, ele faz salvaguarda de Sabedoria ou fica Amedrontado de você ou de outro alvo escolhido por 1 hora (1x/Descanso Curto ou Longo)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Manto dos Sussurros",
+          "descricao": "Quando um humanoide morre a 9 metros, você captura a sombra dele com sua Reação e pode assumir sua aparência e memórias superficiais por 1 hora."
+        },
+        {
+          "nivel": 14,
+          "nome": "Conhecimento das Sombras",
+          "descricao": "Com uma Ação, sussurra para uma criatura a 9 metros: falha em Sabedoria a deixa Enfeitiçada por 8 horas, convencida de que você conhece seu pior segredo."
+        }
+      ]
+    },
+    {
+      "nome": "Colégio dos Espíritos",
+      "nome_en": "College of Spirits",
+      "fonte": "ravenloft",
+      "descricao": "Médiuns e contadores de histórias que canalizam espíritos imprevisíveis do além usando baralhos de tarokka e focos espirituais.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Canalizador",
+          "descricao": "Você aprende o truque Orientação com alcance de 18 metros e ganha proficiência com baralho de cartas (que pode usar como foco de conjuração)."
+        },
+        {
+          "nivel": 3,
+          "nome": "Espíritos do Além",
+          "descricao": "Ao conceder Inspiração de Bardo (ou gastando um uso), você invoca um espírito da tabela Espíritos do Além (como Atirador, Brutamontes, Amada, Sacerdote, Cartomante, Covarde ou Trapaceiro) para causar dano, curar, conceder Vantagem ou impor Amedrontado/Enfeitiçado."
+        },
+        {
+          "nivel": 6,
+          "nome": "Canalização Potencializada",
+          "descricao": "Você soma +1d6 às jogadas de dano ou cura das suas magias de Bardo e pode conjurar uma versão aprimorada de Guardiões Espirituais que concede Meia Cobertura aos aliados."
+        },
+        {
+          "nivel": 14,
+          "nome": "Conexão Mística",
+          "descricao": "Sempre que rolar na tabela Espíritos do Além, você rola duas vezes e escolhe qual dos dois espíritos deseja manifestar."
+        }
+      ]
+    },
+    {
+      "nome": "Colégio da Tragédia",
+      "nome_en": "College of Tragedy",
+      "fonte": "taldorei",
+      "descricao": "Bardos que extraem beleza e poder arcano do fracasso, da tristeza e do destino trágico de heróis e vilões.",
+      "caracteristicas": [
+        {
+          "nivel": 3,
+          "nome": "Poesia na Miséria",
+          "descricao": "Quando você ou um aliado a até 9 metros rolar 1 no d20 em um ataque, teste de atributo ou salvaguarda, usa sua Reação para recitar um solilóquio e recuperar 1 uso gasto de Inspiração de Bardo."
+        },
+        {
+          "nivel": 3,
+          "nome": "Destino Doloroso",
+          "descricao": "Quando você ou um aliado forçar uma criatura a fazer uma salvaguarda, gasta 1 Inspiração de Bardo para mudar o tipo de salvaguarda para Carisma (1x/Descanso Curto ou Longo). Em uma falha, o alvo sofre dano Psíquico igual ao dado de Inspiração e fica atormentado por 1 minuto."
+        },
+        {
+          "nivel": 6,
+          "nome": "Conto de Húbris",
+          "descricao": "Quando um inimigo a 18 metros acertar um crítico contra você ou um aliado, usa Reação e 1 Inspiração de Bardo: por 1 minuto (ou até o alvo sofrer um crítico), ataques contra ele acertam crítico em 18–20 (17–20 no nível 14)."
+        },
+        {
+          "nivel": 6,
+          "nome": "Infortúnio Iminente",
+          "descricao": "Ao fazer um ataque ou salvaguarda, pode somar +10 à rolagem, mas seu próximo ataque ou salvaguarda sofre -10 (1x/Descanso Curto ou Longo ou até cair a 0 PV)."
+        },
+        {
+          "nivel": 14,
+          "nome": "Nimbo de Pathos",
+          "descricao": "Com uma Ação (1x/Descanso Longo), concede heroísmo trágico a uma criatura voluntária por 1 minuto: +4 CA, Vantagem em ataques e salvaguardas, +1d10 Radiante em acertos e crítico em 18–20 — mas ao terminar o minuto, a criatura cai imediatamente a 0 PV."
+        }
+      ]
     }
   ]
 }
